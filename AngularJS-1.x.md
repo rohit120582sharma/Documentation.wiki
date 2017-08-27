@@ -4,6 +4,7 @@
 * In Angular application, the view is DOM, the controllers are JavaScript classes, and model data is stored in object properties.
 
 ### Reference
+* [http://techcbt.blogspot.in/](http://techcbt.blogspot.in/)
 
 
 
