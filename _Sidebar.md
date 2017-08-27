@@ -5,7 +5,7 @@
 
 
 # ES6
-* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+* [Module Bundler - Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
 
 
 # AngularJS 1.x
