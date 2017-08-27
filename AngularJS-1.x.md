@@ -14,7 +14,7 @@
 ## Bootstrapping
 Bootstrapping AngularJS applications automatically using the `ngApp` directive is very easy and suitable for most cases. In advanced cases, such as when using script loaders, you can use the imperative/manual way to bootstrap the application.
 
-### Coding
+### Setup
 __`ng-app` attribute__:
 ```
 <html ng-app>
