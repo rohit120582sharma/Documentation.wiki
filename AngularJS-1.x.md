@@ -32,6 +32,8 @@ This code downloads the `angular.js` script which creates `angular` global objec
 * The injector will then create the `root scope` that will become the context for the model of our application.
 * AngularJS will then "compile" the DOM starting at the `ngApp` root element, processing any directives and bindings found along the way.
 
+![html](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/concepts-startup.png)
+
 Once an application is bootstrapped, it will then wait for incoming browser events (such as mouse clicks, key presses or incoming HTTP responses) that might change the model. Once such an event occurs, AngularJS detects if it caused any model changes and if changes are found, AngularJS will reflect them in the view by updating all of the affected bindings.
 
 
