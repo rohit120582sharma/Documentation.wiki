@@ -21,6 +21,7 @@
 
 
 # Angular 2.0
+* [Modules & NgModules]
 * [Components & Databinding]
 * [Directives]
 * [Services & Dependency Injection]
@@ -30,7 +31,7 @@
 * [Pipes]
 * [Http]
 * [Authentication]
-* [Optimizations & NgModules]
+* [Optimizations]
 * [Deployment]
 
 
