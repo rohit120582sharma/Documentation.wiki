@@ -4,9 +4,6 @@
 * In Angular application, the view is DOM, the controllers are JavaScript classes, and model data is stored in object properties.
 
 ### Reference
-* [https://github.com/toddmotto/angularjs-styleguide](https://github.com/toddmotto/angularjs-styleguide)
-* [https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
-* [https://github.com/mgechev/angularjs-style-guide](https://github.com/mgechev/angularjs-style-guide)
 
 
 
