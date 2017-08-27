@@ -18,7 +18,7 @@
 
 
 ------------------------------------------------------------------------------------------------
-## __Architecture__
+## Architecture
 
 ### Purpose
 * Architecture is very important to increase the readability and maintainability of a project
@@ -46,7 +46,7 @@ First, consider AngularJS file‐naming conventions. Using hyphen‐delimited fi
 
 
 ------------------------------------------------------------------------------------------------
-## __Dependency Injection__
+## Dependency Injection
 
 Each web application you build is composed of objects that collaborate to get stuff done. These objects need to be instantiated and wired together for the app to work. Dependency Injection is a software design pattern in which components are given their dependencies instead of hard coding them within the component.
 
@@ -88,7 +88,7 @@ Each web application you build is composed of objects that collaborate to get st
 
 
 ------------------------------------------------------------------------------------------------
-## __Module__
+## Module
 
 ### Introduction
 * Modules are AngularJS highest level organisational unit.
@@ -152,7 +152,7 @@ angular.module(“myModule”).run(function(<any services, factories>){
 
 
 ------------------------------------------------------------------------------------------------
-## __Service__
+## Service
 
 ### Purpose
 * They are responsible for fetching, storing, and processing data from remote servers
@@ -213,7 +213,7 @@ angular.module(“myModule”).run(function(<any services, factories>){
 
 
 ------------------------------------------------------------------------------------------------
-## __Controller__
+## Controller
 
 ### Purpose
 * They are built on top of services to provide data and functionality to AngularJS's scope hierarchy
@@ -248,7 +248,7 @@ angular.module(“myModule”).run(function(<any services, factories>){
 
 
 ------------------------------------------------------------------------------------------------
-## __Data Binding__
+## Data Binding
 
 ### Purpose
 Data-binding in Angular apps is the automatic synchronization of data between model and view components. It allows you to tie your view to your model directly from your HTML using directives. Your model will consist of simple strings, numbers, and other primitive JavaScript types. Using data binding, your view defines how to render the model.
@@ -297,7 +297,7 @@ There are three common use cases for filters:
 
 
 ------------------------------------------------------------------------------------------------
-## __Server Communication__
+## Server Communication
 
 ### REST API
 It stands for Representational State Transfer, is a paradigm for designing APIs that are accessed via HTTP using methods to describe specific actions on resources. Using the POST method tells the server to create a resource, GET to read an existing resource, PUT to update an existing resource, and DELETE to delete an existing resource.
@@ -467,7 +467,7 @@ function httpInterceptorFun($log, $q, $window, $injector){
 
 
 ------------------------------------------------------------------------------------------------
-## __Routing__
+## Routing
 
 The general idea behind an SPA in AngularJS is that modify the hash portion of the URL rather than linking to a new page.
 
