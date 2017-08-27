@@ -1,4 +1,4 @@
-## How Does a Website Work
+## :file_folder: How Does a Website Work
 Websites require two key components to function: a client and a web server. Clients are any web browser or device that’s used to view and interact with a website. All of the files and data associated with displaying a website on a client are stored on a web server.
 
 ### References
