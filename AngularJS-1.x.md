@@ -11,24 +11,22 @@
 
 
 ------------------------------------------------------------------------------------------------
-## Bootstrapping AngularJS Applications
-
+## Bootstrapping
 Bootstrapping AngularJS applications automatically using the `ngApp` directive is very easy and suitable for most cases. In advanced cases, such as when using script loaders, you can use the imperative/manual way to bootstrap the application.
 
-### Code for Bootstrapping
-* __`ng-app` attribute__:
+### Coding
+__`ng-app` attribute__:
 ```
 <html ng-app>
 ```
-The `ng-app` attribute represents an AngularJS directive, named `ngApp`. This directive is used to flag the HTML element that AngularJS should consider to be the root element of our application. This gives application developers the freedom to tell AngularJS if the entire HTML page or only a portion of it should be treated as the AngularJS application.
+The `ng-app` attribute represents an AngularJS directive, named `ngApp`. This directive is used to flag the HTML element that AngularJS should consider to be the root element of our application.
 
-* __`angular.js` script tag__:
+__`angular.js` script tag__:
 ```
 <script src="node_modules/angular/angular.js"></script>
 ```
-This code downloads the `angular.js` script which registers a callback that will be executed by the browser and create `angular` global object when the containing HTML page is fully downloaded. When the callback is executed, AngularJS looks for the ngApp directive. If AngularJS finds the directive, it will bootstrap the application with the root of the application DOM being the element on which the `ngApp` directive was defined. Next, AngularJS executes the controller functions. It then renders the views with data from the model populated by the controller.
-
-There are 4 important things that happen during the bootstrap phase:
+This code downloads the `angular.js` script which creates `angular` global object when the containing HTML page is fully downloaded. Then following important things that happen during the bootstrap phase:
+* AngularJS looks for the ngApp directive. If AngularJS finds the directive, it will bootstrap the application with the root of the application DOM being the element on which the `ngApp` directive was defined.
 * load the `module` associated with the directive.
 * The `injector` that will be used for dependency injection is created.
 * The injector will then create the `root scope` that will become the context for the model of our application.
