@@ -7,7 +7,6 @@
 
 # AngularJS 1.x
 [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x)
-
 [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#architecture)
 [Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
 [Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
