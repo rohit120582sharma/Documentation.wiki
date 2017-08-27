@@ -3,15 +3,41 @@
 * With client-side templating and heavy use of JavaScript; creating and maintaining large application can be very tedious. AngularJS removes this cruft.
 * In Angular application, the view is DOM, the controllers are JavaScript classes, and model data is stored in object properties.
 
-### MVC
-* Model-View-Controller is a design pattern to organize the code to make it modular, reusable, readable, and easy testable.
-* The core idea is that you have clear separation in code between managing its data, application logic and presenting data to user.
-* _View_ gets data from _Model_ to display to user. When user interacts with application, _Controller_ responds by changing the data/state in _Model_. Finally, _Model_ notifies the _View_ for updates.
-
 ### Reference
 * [https://github.com/toddmotto/angularjs-styleguide](https://github.com/toddmotto/angularjs-styleguide)
 * [https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
 * [https://github.com/mgechev/angularjs-style-guide](https://github.com/mgechev/angularjs-style-guide)
+
+
+
+
+
+------------------------------------------------------------------------------------------------
+## MVC
+
+Model-View-Controller is a design pattern to organize the code to make it modular, reusable, readable, and easy testable. It promotes loose coupling between components by separating the functionality of displaying and maintaining of the data. The core idea is that you have clear separation in code between managing its data, application logic and presenting data to user.
+
+In other terms, MVC is a way of developing apps by keeping the data (model) used in the program, and the visual (view) component separate from one another, each interacting only with a controller containing the logic. The view and the model interact only with the controller NEVER with each other.
+
+### Model
+A model represents the core business logic and state
+* Manages the app data and state
+* Not concerned with UI or presentation
+* Often persists somewhere
+* Same model should be reusable, unchanged in different interfaces
+
+### View
+A view renders the contents of a model. A view accesses the data from the model and adds display logic to present the data.
+* Present the Model to the user in an appropriate interface
+* Allows user to manipulate data
+* Does not store any data
+* Easily reusable & configurable to display different data
+
+### Controller
+A controller acts as the glue between a model and a view. A controller translates interactions with the view into actions to be performed by the model.
+* Intermediary between Model & View
+* Updates the view when the model changes
+* Updates the model when the user manipulates the view
 
 
 
