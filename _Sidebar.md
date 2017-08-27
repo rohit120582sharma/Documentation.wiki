@@ -1,5 +1,6 @@
 # Web Development
 * [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
+* [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
 
 
 # ES6
@@ -16,6 +17,20 @@
 * [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
 * [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
+
+
+# Angular 2.0
+* [Components & Databinding]
+* [Directives]
+* [Services & Dependency Injection]
+* [Routing]
+* [Observables]
+* [Forms]
+* [Pipes]
+* [Http]
+* [Authentication]
+* [Optimizations & NgModules]
+* [Deployment]
 
 
 # 3-Party Modules
