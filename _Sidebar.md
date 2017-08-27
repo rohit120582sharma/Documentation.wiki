@@ -19,7 +19,7 @@
 * [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
 ### Standard Practice
-* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-Architecture)
+* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
 ### 3-Party Modules
 * [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
 
