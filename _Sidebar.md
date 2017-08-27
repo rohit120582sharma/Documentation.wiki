@@ -11,7 +11,6 @@
 # AngularJS 1.x
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x)
 * [MVC](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#mvc)
-* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#architecture)
 * [Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
 * [Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
 * [Service](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#service)
@@ -19,6 +18,8 @@
 * [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
 * [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
+
+* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-Architecture)
 
 
 # Angular 2.0
