@@ -19,6 +19,8 @@ Model-View-Controller is a design pattern to organize the code to make it modula
 
 In other terms, MVC is a way of developing apps by keeping the data (model) used in the program, and the visual (view) component separate from one another, each interacting only with a controller containing the logic. The view and the model interact only with the controller NEVER with each other.
 
+![html](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/MVC.png)
+
 ### Model
 A model represents the core business logic and state
 * Manages the app data and state
