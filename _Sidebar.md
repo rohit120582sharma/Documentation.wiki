@@ -1,19 +1,19 @@
 # Web Development
-[Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
+* [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
 
 
 # ES6
-[Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
 
 # AngularJS 1.x
-[Introduction](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x)
-[Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#architecture)
-[Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
-[Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
-[Service](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#service)
-[Controller](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#controller)
-[Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
-[Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
-[Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
+* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x)
+* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#architecture)
+* [Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
+* [Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
+* [Service](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#service)
+* [Controller](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#controller)
+* [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
+* [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
+* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
 # 3-Party Modules/Library
-[UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
+* [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
