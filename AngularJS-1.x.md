@@ -11,6 +11,36 @@
 
 
 ------------------------------------------------------------------------------------------------
+## Bootstrapping AngularJS Applications
+
+Bootstrapping AngularJS applications automatically using the `ngApp` directive is very easy and suitable for most cases. In advanced cases, such as when using script loaders, you can use the imperative/manual way to bootstrap the application.
+
+### Code for Bootstrapping
+* __`ng-app` attribute__:
+```
+<html ng-app>
+```
+The `ng-app` attribute represents an AngularJS directive, named `ngApp`. This directive is used to flag the HTML element that AngularJS should consider to be the root element of our application. This gives application developers the freedom to tell AngularJS if the entire HTML page or only a portion of it should be treated as the AngularJS application.
+
+* __`angular.js` script tag__:
+```
+<script src="node_modules/angular/angular.js"></script>
+```
+This code downloads the `angular.js` script which registers a callback that will be executed by the browser and create `angular` global object when the containing HTML page is fully downloaded. When the callback is executed, AngularJS looks for the ngApp directive. If AngularJS finds the directive, it will bootstrap the application with the root of the application DOM being the element on which the `ngApp` directive was defined. Next, AngularJS executes the controller functions. It then renders the views with data from the model populated by the controller.
+
+There are 4 important things that happen during the bootstrap phase:
+* load the `module` associated with the directive.
+* The `injector` that will be used for dependency injection is created.
+* The injector will then create the `root scope` that will become the context for the model of our application.
+* AngularJS will then "compile" the DOM starting at the `ngApp` root element, processing any directives and bindings found along the way.
+
+Once an application is bootstrapped, it will then wait for incoming browser events (such as mouse clicks, key presses or incoming HTTP responses) that might change the model. Once such an event occurs, AngularJS detects if it caused any model changes and if changes are found, AngularJS will reflect them in the view by updating all of the affected bindings.
+
+
+
+
+
+------------------------------------------------------------------------------------------------
 ## MVC
 
 Model-View-Controller is a design pattern to organize the code to make it modular, reusable, readable, and easy testable. It promotes loose coupling between components by separating the functionality of displaying and maintaining of the data. The core idea is that you have clear separation in code between managing its data, application logic and presenting data to user.
