@@ -7,13 +7,14 @@
 
 # AngularJS 1.x
 [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x)
-[Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#-Architecture)
-[Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#-Dependency-Injection)
-[Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#-Module)
-[Service](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#-Service)
-[Controller](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#-Controller)
-[Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#-Data-Binding)
-[Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#-Server-Communication)
-[Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#-Routing)
-## 3rd Party Library
+
+[Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#architecture)
+[Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
+[Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
+[Service](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#service)
+[Controller](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#controller)
+[Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
+[Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
+[Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
+# 3-Party Modules/Library
 [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
