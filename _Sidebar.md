@@ -5,6 +5,7 @@
 # ES6
 * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
 
+
 # AngularJS 1.x
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x)
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#architecture)
@@ -15,5 +16,7 @@
 * [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
 * [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
-# 3-Party Modules/Library
+
+
+# 3-Party Modules
 * [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
