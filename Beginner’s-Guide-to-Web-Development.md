@@ -27,7 +27,7 @@ HTML (Hypertext Markup Language) is a markup language that was created solely fo
 
 HTML is used for arranging content like text, images etc on a page. HTML code is stored within documents with the file type .html that your web browser uses to know precisely how to display a web page. Collectively, the HTML documents and images used to create a website are sometimes referred to as assets.
 
-![html](https://raw.githubusercontent.com/rohit120582sharma/AngularJS-1.x/master/images/html_example.png)
+![html](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/html_example.png)
 
 ### Styling the Page
 While HTML is a markup language used for arranging content on a page, CSS is a separate language for changing the style of how those tags are displayed.
@@ -50,7 +50,7 @@ For ex:- Server-side languages are used to compare the login information you pro
 ## Making Web Pages More Interactive With JavaScript
 Nowadays, web pages are considered more “dynamic,” since they’re capable of responding to user input in real time. Things like the ability to “favorite” social media posts or update the inventory in a shopping cart in an online shop are examples of dynamic content — they don’t require the browser to re-download the page to display changes.
 
-![javascript](https://raw.githubusercontent.com/rohit120582sharma/AngularJS-1.x/master/images/js_example.gif)
+![javascript](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/js_example.gif)
 
 The language capable of providing much of this interactivity and responsiveness is called JavaScript, and it runs directly inside of the web browser. All modern web browsers are capable of interpreting the JavaScript language.
 
