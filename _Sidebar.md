@@ -19,7 +19,7 @@
 * [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
 * [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
-### Standard Practice
+### Application Structure & Style Guides
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
 ### 3-Party Modules
 * [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
