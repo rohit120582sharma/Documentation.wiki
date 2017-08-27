@@ -461,3 +461,28 @@ function httpInterceptorFun($log, $q, $window, $injector){
             };
         }]);
 ```
+
+
+
+
+
+------------------------------------------------------------------------------------------------
+## __Routing__
+
+The general idea behind an SPA in AngularJS is that modify the hash portion of the URL rather than linking to a new page.
+
+### Deep linking
+* The hash portion/tag is typically used for deep linking functionality. For ex:- http://www.google.com/foo?bar=baz#qux.
+* The path (/foo) and query string (?bar=baz) communicate to the server for the precise resource which means changing the path or the query string triggers a page reload.
+* Whereas, the browser does not send the hash portion to the server; thus, the hash component can be modified without triggering a page reload.
+
+### AngularJS’s templating system
+AngularJS templates bring the notion of including external HTML into your page to the client side. The ngInclude directive is the simplest way to utilize client‐side templating. This directive replaces the associated DOM element’s inner HTML with a given template’s HTML. AngularJS templates are static HTML, they can be cached by the browser, leading to reduced bandwidth usage and better performance.
+
+### $location
+$location service provides a convenient interface for reading and modifying the current URL (hash portion) without reloading the page. The $location service exposes four important functions: url(), path(), search(), and hash() to operate on the hash portion of the URL. You cannot use the $location service to redirect your user to an entirely new page.
+
+#### Routing
+* Introduction
+    * The term routing in web development means mapping the path portion of a hash pseudo‐URL to a handler for that particular route.
+    * In AngularJS, a route handler is typically an object that defines the template URL that should be rendered and the controller for the template.
