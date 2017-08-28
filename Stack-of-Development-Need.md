@@ -15,7 +15,7 @@
 * __Notes__: You will use babel-loader, a Webpack loader
 
 ### Linting
-* __Problem__: There’s a zillion ways of writing JavaScript and consistency is hard to achieve. Coding standard needs to be maintained and some bugs can be prevented with a linter.
+* __Problem__: There’s a zillion ways of writing JavaScript and consistency is hard to achieve. Coding standards need to be maintained and some bugs can be prevented with a linter.
 * __Solution__: `ESLint`
 * __Reason__: Great code insight and very configurable.
 
@@ -29,6 +29,10 @@
 * __Problem__: This is one of the big ones. SPAs have grown more and more complex. Mutable state is particularly troublesome.
 * __Solution__: `Angular and Redux`
 * __Reason__: Instead of separating by technology "HTML/CSS/JavaScript" you break things up by their functionality "cohesive components". Your UI is a pure function of your state.
+
+### Unit testing
+* __Problem__: 
+* __Solution__: `Karma & Jasmine`
 
 ### Styling
 * __Problem__: Now that you have proper modules, you want them to be self-contained, reusable pieces of software that you can move around. Component styles should be as portable as the components themselves.
