@@ -15,7 +15,7 @@
 * __Notes__: You will use babel-loader, a Webpack loader
 
 ### Linting
-* __Problem__: There’s a zillion ways of writing JavaScript and consistency is hard to achieve. Some bugs can be prevented with a linter.
+* __Problem__: There’s a zillion ways of writing JavaScript and consistency is hard to achieve. Coding standard needs to be maintained and some bugs can be prevented with a linter.
 * __Solution__: `ESLint`
 * __Reason__: Great code insight and very configurable.
 
