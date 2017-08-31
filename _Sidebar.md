@@ -11,7 +11,9 @@
 
 # AngularJS 1.x
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x)
-* [Setup & Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#setup--bootstrap)
+* [Setup of Dev Environment]()
+* [Project Structure & Style Guides](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
+* [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#bootstrap)
 * [MVC](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#mvc)
 * [Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
 * [Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
@@ -20,8 +22,6 @@
 * [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
 * [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
-### Application Structure & Style Guides
-* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
 ### 3-Party Modules
 * [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
 
