@@ -14,15 +14,25 @@
 ## Bootstrap
 Bootstrapping AngularJS applications automatically using the `ngApp` directive is very easy and suitable for most cases. In advanced cases, such as when using script loaders, you can use the imperative/manual way to bootstrap the application.
 
-__`ng-app` attribute__:
+This example shows the recommended path for integrating Angular with what we call automatic initialization.
+```
+<!doctype html>
+<html ng-app>
+  <body>
+    ...
+    <script src="angular.js"></script>
+  </body>
+</html>
+```
+
 ```
 <html ng-app>
 ```
+This code ask angular to auto-bootstrap your application. Place `ng-app` typically on the `html` tag.
 The `ng-app` attribute represents an AngularJS directive, named `ngApp`. This directive is used to flag the HTML element that AngularJS should consider to be the root element of our application.
 
-__`angular.js` script tag__:
 ```
-<script src="node_modules/angular/angular.js"></script>
+<script src="angular.js"></script>
 ```
 This code downloads the `angular.js` script which creates `angular` global object when the containing HTML page is fully downloaded. Then following important things that happen during the bootstrap phase:
 * AngularJS looks for the ngApp directive. If AngularJS finds the directive, it will bootstrap the application with the root of the application DOM being the element on which the `ngApp` directive was defined.
