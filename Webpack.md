@@ -11,6 +11,7 @@ Webpack is a module bundling system which means a bundler compiles JavaScript wr
 ### Steps
 ```sh
 npm install --save-dev webpack
+npm install --save-dev typescript ts-loader
 npm install --save-dev babel-core babel-loader babel-preset-es2015
 npm install --save-dev url-loader raw-loader file-loader
 npm install --save-dev style-loader css-loader
