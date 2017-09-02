@@ -11,6 +11,42 @@
 
 
 ------------------------------------------------------------------------------------------------
+## Setup of development environment
+You need to set up your development environment before you can do anything.
+### Step 1: Install stack of development need
+* Install `Node.js®` and `npm` if they are not already on your machine. Verify that you are running at least `node 6.9.x` and `npm 3.x.x` by running node -v and npm -v in a terminal/console window. Older versions produce errors, but newer versions are fine.
+* Install some other required tools
+```
+npm install -g webpack
+```
+
+### Step 2: Create a new project
+#### Manage development/production dependencies:
+Using below command, Node.js initialize a new project and creates `package.json` which is configuration listing the third party packages your project uses.
+```
+npm init
+```
+Node.js creates `node_modules/` and puts all third party modules inside of it.
+```
+npm install angular --save
+npm install bootstrap --save
+npm install bootstrap --save
+npm install angular-material --save
+npm install angular-ui-bootstrap --save
+npm install @uirouter/angularjs --save
+```
+#### Code build
+Structure code build and create `index.html` to browse the application
+
+### Step 3: Serve the application
+Go to the project directory and run `npm start` to launch the application.
+
+
+
+
+
+
+------------------------------------------------------------------------------------------------
 ## Bootstrap
 Bootstrapping AngularJS applications automatically using the `ngApp` directive is very easy and suitable for most cases. In advanced cases, such as when using script loaders, you can use the imperative/manual way to bootstrap the application.
 
