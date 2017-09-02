@@ -30,7 +30,6 @@ Node.js creates `node_modules/` and puts all third party modules inside of it.
 ```
 npm install angular --save
 npm install bootstrap --save
-npm install bootstrap --save
 npm install angular-material --save
 npm install angular-ui-bootstrap --save
 npm install @uirouter/angularjs --save
