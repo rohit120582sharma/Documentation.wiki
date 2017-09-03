@@ -38,7 +38,7 @@ npm install @uirouter/angularjs --save
 Structure code build and create `index.html` to browse the application
 
 ### Step 3: Serve the application
-Go to the project directory and run `npm start` to launch the application.
+Go to the project directory and run `webpack-dev-server --open` to launch the application.
 
 
 
