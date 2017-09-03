@@ -19,6 +19,7 @@ npm install --save-dev sass-loader node-sass
 npm install --save-dev extract-text-webpack-plugin
 npm install --save-dev html-webpack-plugin
 npm install --save-dev rimraf
+npm install --save-dev webpack-dev-server
 ```
 
 ### Configuration
@@ -44,6 +45,10 @@ const extractHTML = new HtmlWebpackPlugin({
 module.exports = function(env){
 	return {
 		entry: './app/modules/app.module.js',
+                devtool: 'inline-source-map',
+		devServer: {
+			contentBase: './'
+		},
 		output: {
 			path: path.resolve(__dirname, 'app'),
 			filename: 'assets/js/script.bundle.js'
