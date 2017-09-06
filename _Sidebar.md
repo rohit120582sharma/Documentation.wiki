@@ -23,7 +23,7 @@
 * [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
 * [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
-### External AngularJS Resources
+### External Resources
 * [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
 
 
