@@ -27,8 +27,8 @@
 * [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
 
 
-# Angular 2.0
-* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular2--~-Bootstrapping-an-app)
+# Angular 4.0
+* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Bootstrapping-an-app)
 * [Modules & NgModules]
 * [Components & Databinding]
 * [Directives]
