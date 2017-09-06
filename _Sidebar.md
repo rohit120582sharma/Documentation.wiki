@@ -14,7 +14,7 @@
 
 
 # AngularJS 1.x
-* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Bootstrapping-your-first-AngularJS-1.x-app)
+* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Bootstrapping-an-AngularJS-1.x-app)
 * [Project Structure & Style Guides](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
 * [MVC](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#mvc)
 * [Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
