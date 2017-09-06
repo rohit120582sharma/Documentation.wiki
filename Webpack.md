@@ -1,8 +1,12 @@
 ### Introduction
 Webpack is a module bundling system which means a bundler compiles JavaScript written using some kind of module system like AMD, CommonJS, ES-6 Module etc into plain JavaScript to run in browser. It takes modules with dependencies and generates static assets representing those modules.
 
+Webpack roams over your application source code, looking for `import` statements, building a dependency graph, and emitting one or more bundles. With plugins and rules, Webpack can preprocess and minify different non-JavaScript files such as TypeScript, SASS, and LESS files.
+
+Webpack can bundle any kind of file: JavaScript, TypeScript, CSS, SASS, LESS, images, HTML, fonts, whatever. Webpack itself only understands JavaScript files. Teach it to transform non-JavaScript file into their JavaScript equivalents with loaders. When a pattern matches the filename, Webpack processes the file with the associated loader.
+
 ### Features
-* It works with Node/NPM
+* It is NodeJS-based tool and works with Node/NPM that reads configuration from a JavaScript commonjs module file
 * Open source and Platform independent
 * Mainly used to transpile (compile) JS modules
 * Various "loaders" and "plug-ins" need to be involved for specific transpilations
@@ -23,7 +27,12 @@ npm install --save-dev webpack-dev-server
 ```
 
 ### Configuration
-#### webpack.config.js
+You determine what webpack does and how it does with a JavaScript configuration file, **`webpack.config.js`**
+* The configuration `imports` dependencies with require statements and exports several objects as properties of a `module.exports` object.
+* entry — the entry-point files that define the bundles. Webpack inspects that file and traverses its `import` dependencies recursively.
+* output — the output folder path and output bundled file-name.
+* module.rules — module is an object with rules for deciding how files are loaded.
+* plugins — creates instances of the plugins.
 ```javascript
 const path = require('path');
 const webpack = require('webpack');
@@ -35,7 +44,7 @@ const extractSASS = new ExtractTextPlugin({
 	filename: 'assets/css/style.bundle.css'
 });
 const extractHTML = new HtmlWebpackPlugin({
-	title: 'Foodz Recipes',
+	title: 'Project-Name',
 	filename: 'index_dist.html',
 	template: './app/index.html',
 	hash: true
@@ -60,6 +69,13 @@ module.exports = function(env){
 					exclude: /node_modules/,
 					use: {
 						loader: 'raw-loader'
+					}
+				},
+				{
+					test: /\.ts$/,
+					exclude: /node_modules/,
+					use: {
+						loader: 'ts-loader'
 					}
 				},
 				{
@@ -92,14 +108,15 @@ module.exports = function(env){
 		},
 		plugins: [
 			extractSASS,
-			extractHTML,
+			//extractHTML,
 			new webpack.ProvidePlugin({
 				$: "jquery",
 				jQuery: "jquery",
 				"window.jQuery": "jquery"
 			})
 		],
-		watch: true
+		cache: true,
+		watch: false
 	};
 }
 ```
