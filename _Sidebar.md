@@ -6,7 +6,11 @@
 
 # ES6
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
-* [Module Bundler - Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+
+
+# Tools
+* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/tsconfig.json)
 
 
 # AngularJS 1.x
