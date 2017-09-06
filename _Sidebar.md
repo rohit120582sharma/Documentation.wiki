@@ -14,10 +14,8 @@
 
 
 # AngularJS 1.x
-* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x)
-* [Setup of Dev Environment](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#setup-of-development-environment)
+* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Bootstrapping-your-first-AngularJS-1.x-app)
 * [Project Structure & Style Guides](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
-* [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#bootstrap)
 * [MVC](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#mvc)
 * [Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
 * [Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
