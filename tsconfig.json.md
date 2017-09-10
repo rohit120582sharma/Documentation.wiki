@@ -5,6 +5,9 @@ Browsers can not execute TypeScript directly. Typescript must be "transpiled" in
 
 ### Configuration
 The `tsconfig.json` file specifies the root files and the compiler options required to compile the project.
+
+To enable experimental support for decorators, you must enable the `experimentalDecorators` compiler option.
+
 ```json
 {
 	"compileOnSave": false,
