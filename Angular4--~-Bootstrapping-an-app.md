@@ -15,8 +15,8 @@ You need to set up your development environment before you can do anything.
 
 ### Tools
 * Node.js® and npm - Install Node.js® and npm if they are not already on your machine. Verify that you are running at least node 6.9.x and npm 3.x.x by running `node -v` and `npm -v` in a terminal/console window. Older versions produce errors, but newer versions are fine.
-* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack) - Webpack has become the defacto standard when building Angular applications. You can check an introduction here.
-* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/tsconfig.json) - It has become the defacto standard when building Angular applications. You can check an introduction here.
+* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack) - Webpack has become the defacto standard when building Angular applications.
+* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/tsconfig.json) - It has become the defacto standard when building Angular applications.
 
 
 ### Create a new project and skeleton application by running the following commands:
