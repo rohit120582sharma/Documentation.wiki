@@ -1,6 +1,7 @@
 ## Introduction
 * It's JavaScript MVC framework to create and maintain Single Page Application (SAP).
-* With client-side templating and heavy use of JavaScript; creating and maintaining large application can be very tedious. AngularJS removes this cruft.
+* With client-side templating and heavy use of JavaScript; creating and maintaining large application can be very tedious. Angular removes this cruft.
+* Angular uses TypeScript which is a superset of JavaScript.
 
 ### Reference
 * [https://toddmotto.com/](https://toddmotto.com/)
@@ -30,10 +31,14 @@ npm init
 Angular applications and Angular itself depend upon features and functionality provided by a variety of third-party packages. These packages are maintained and installed with the Node Package Manager
 ```
 npm install @angular/common@latest @angular/compiler@latest @angular/compiler-cli@latest @angular/core@latest @angular/forms@latest @angular/http@latest @angular/platform-browser@latest @angular/platform-browser-dynamic@latest @angular/platform-server@latest @angular/router@latest @angular/animations@latest --save
+
+npm install core-js rxjs zone.js --save
+
 npm install @angular/material --save
 npm install @ng-bootstrap/ng-bootstrap --save
 npm install bootstrap --save
 npm install typescript --save-dev
+
 npm install lite-server --save-dev
 npm install concurrently --save-dev
 ```
