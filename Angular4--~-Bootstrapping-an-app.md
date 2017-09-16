@@ -1,7 +1,9 @@
 ## Introduction
 * It's JavaScript MVC framework to create and maintain Single Page Application (SAP).
 * With client-side templating and heavy use of JavaScript; creating and maintaining large application can be very tedious. Angular removes this cruft.
-* Angular uses TypeScript which is a superset of JavaScript.
+* Angular is an inclusion of ES6 & TypeScript.
+* ECMA6 is the standard of JavaScript that enables the use of classes and modules.
+* TypeScript is a superset of JavaScript.
 
 ### Reference
 * [https://toddmotto.com/](https://toddmotto.com/)
@@ -12,38 +14,41 @@
 
 ------------------------------------------------------------------------------------------------
 ## Set up the Development Environment
-You need to set up your development environment before you can do anything.
+You need to set up your development environment by doing the following before you can do anything:
 
-### Tools
-* Node.js® and npm - Install Node.js® and npm if they are not already on your machine. Verify that you are running at least node 6.9.x and npm 3.x.x by running `node -v` and `npm -v` in a terminal/console window. Older versions produce errors, but newer versions are fine.
-* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack) - Webpack has become the defacto standard when building Angular applications.
-* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/tsconfig.json) - It has become the defacto standard when building Angular applications.
+* Installing Node.js and npm
+* Creating a folder for our application
+* Creating a package.json file
+* Installing the npm packages
+* Creating a TypeScript configuration ([tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/tsconfig.json)) file
+* Adding dependencies ([Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)) for the TypeScript compiler
 
+### Node.js® and npm to manage dependencies:
+Install Node.js® and npm if they are not already on your machine. Verify that you are running at least node 6.9.x and npm 3.x.x by running `node -v` and `npm -v` in a terminal/console window. Older versions produce errors, but newer versions are fine.
 
-### Create a new project and skeleton application by running the following commands:
-#### Initialize package manager
+#### _Package configuration_
 Node.js creates `package.json` which is configuration listing the third party packages your project uses.
 ```
 npm init
 ```
 
-#### Install other dependencies
+#### _Install other dependencies_
 Angular applications and Angular itself depend upon features and functionality provided by a variety of third-party packages. These packages are maintained and installed with the Node Package Manager
 ```
 npm install @angular/common@latest @angular/compiler@latest @angular/compiler-cli@latest @angular/core@latest @angular/forms@latest @angular/http@latest @angular/platform-browser@latest @angular/platform-browser-dynamic@latest @angular/platform-server@latest @angular/router@latest @angular/animations@latest --save
 
-npm install core-js rxjs zone.js --save
+npm install reflect-metadata core-js rxjs zone.js --save
 
 npm install @angular/material --save
 npm install @ng-bootstrap/ng-bootstrap --save
 npm install bootstrap --save
-npm install typescript --save-dev
+npm install typescript typings --save-dev
 
 npm install lite-server --save-dev
 npm install concurrently --save-dev
 ```
 
-#### Write npm script
+#### _Write npm script_
 ```
 "scripts": {
 	"ng": "ng",
@@ -55,10 +60,6 @@ npm install concurrently --save-dev
 	"e2e": "ng e2e"
 }
 ```
-
-
-### Serve the application
-Go to the project directory and run `npm dev` to launch the sample application.
 
 
 
