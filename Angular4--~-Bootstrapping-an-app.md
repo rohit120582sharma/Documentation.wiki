@@ -37,7 +37,7 @@ Angular applications and Angular itself depend upon features and functionality p
 ```
 npm install @angular/common@latest @angular/compiler@latest @angular/compiler-cli@latest @angular/core@latest @angular/forms@latest @angular/http@latest @angular/platform-browser@latest @angular/platform-browser-dynamic@latest @angular/platform-server@latest @angular/router@latest @angular/animations@latest --save
 
-npm install reflect-metadata core-js rxjs zone.js --save
+npm install core-js rxjs zone.js --save
 
 npm install @angular/material --save
 npm install @ng-bootstrap/ng-bootstrap --save
