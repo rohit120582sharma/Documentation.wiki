@@ -33,16 +33,26 @@ npm init
 ```
 
 #### _Install other dependencies_
-Angular applications and Angular itself depend upon features and functionality provided by a variety of third-party packages. These packages are maintained and installed with the Node Package Manager
+Angular applications and Angular itself depend upon features and functionality provided by a variety of third-party packages. These packages are maintained and installed with the Node Package Manager. Please click [here](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Packages) for basic details.
 ```
-npm install @angular/common@latest @angular/compiler@latest @angular/compiler-cli@latest @angular/core@latest @angular/forms@latest @angular/http@latest @angular/platform-browser@latest @angular/platform-browser-dynamic@latest @angular/platform-server@latest @angular/router@latest @angular/animations@latest --save
+npm install @angular/core@latest --save
+npm install @angular/common@latest --save
+npm install @angular/compiler@latest --save
+npm install @angular/compiler-cli@latest --save
+npm install @angular/platform-browser@latest --save
+npm install @angular/platform-browser-dynamic@latest --save
+npm install @angular/platform-server@latest --save
+npm install @angular/forms@latest --save
+npm install @angular/http@latest --save
+npm install @angular/animations@latest --save
+npm install @angular/router@latest --save
 
+npm install typescript typings --save-dev
 npm install core-js rxjs zone.js --save
 
 npm install @angular/material --save
 npm install @ng-bootstrap/ng-bootstrap --save
 npm install bootstrap --save
-npm install typescript typings --save-dev
 
 npm install lite-server --save-dev
 npm install concurrently --save-dev
