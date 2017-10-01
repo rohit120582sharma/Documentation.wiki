@@ -21,7 +21,7 @@ You need to set up your development environment by doing the following before yo
 * Creating a package.json file
 * Installing the npm packages
 * Creating a TypeScript configuration ([tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/tsconfig.json)) file
-* Adding dependencies ([Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)) for the TypeScript compiler
+* Adding dependencies ([Webpack as webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)) for the TypeScript compiler
 
 ### Node.js® and npm to manage dependencies:
 Install Node.js® and npm if they are not already on your machine. Verify that you are running at least node 6.9.x and npm 3.x.x by running `node -v` and `npm -v` in a terminal/console window. Older versions produce errors, but newer versions are fine.
@@ -81,7 +81,7 @@ Bootstrapping Angular applications automatically using the `app-root` element in
 
 ### Root Component
 To bootstrap an Angular app, we need a root component.
-```
+```JavaScript
 // app.component.ts
 import { Component } from '@angular/core';
 
@@ -100,16 +100,22 @@ Each root component lives within a module, and these are defined using @NgModule
 * declarations: Registers particular components within this module
 * bootstrap: Tells the module which component to bootstrap
 * imports: Imports other modules into this module
-```
+```JavaScript
+// Modules
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule } from '@angular/forms';
+import { HttpModule } from '@angular/http';
+import { RouterModule } from '@angular/router';
 
+// Components
 import { AppComponent } from './app.component.ts';
 
+// Decorated class
 @NgModule({
-	declarations: [AppComponent],
-	imports: [BrowserModule],
+	imports: [BrowserModule, FormsModule, HttpModule, RouterModule.forRoot([])],
 	providers: [],
+	declarations: [AppComponent],
 	bootstrap: [AppComponent]
 })
 export class AppModule{
@@ -124,14 +130,18 @@ As Angular can be bootstrapped in multiple environments, such as server-side, we
 Angular is built on the latest standards of the web platform. Targeting such a wide range of browsers is challenging because they do not support all features of modern browsers. You'll need polyfills to run an Angular application in most browsers.
 
 The next step is telling what module you’d like to bootstrap.
-```
+```JavaScript
+// Polyfills
 import 'core-js';
 import 'reflect-metadata';
 import 'zone.js/dist/zone';
 
+// Platform
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 
+// Application root-module
 import { AppModule } from './app/app.module.ts';
 
+// Bootstrap root-module
 platformBrowserDynamic().bootstrapModule(AppModule);
 ```
