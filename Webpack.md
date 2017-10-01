@@ -46,14 +46,14 @@ const extractSASS = new ExtractTextPlugin({
 const extractHTML = new HtmlWebpackPlugin({
 	title: 'Project-Name',
 	filename: 'index_dist.html',
-	template: './app/index.html',
+	template: './src/index.html',
 	hash: true
 });
 
 
 module.exports = function(env){
 	return {
-		entry: './app/modules/app.module.js',
+		entry: './src/main.ts',
                 devtool: 'inline-source-map',
 		devServer: {
 			contentBase: './'
