@@ -7,6 +7,8 @@
 
 ### Reference
 * [https://toddmotto.com/](https://toddmotto.com/)
+* [ng-bootstrap](https://ng-bootstrap.github.io/#/getting-started)
+* [bootswatch](https://bootswatch.com)
 
 
 
