@@ -20,7 +20,7 @@ When a user navigates to a page, Angular router performs the following steps in 
 
 
 ------------------------------------------------------------------------------------------------
-## Here are the steps to get started with basic routing in your apps:
+## Get started with basic routing in your apps:
 ### Installing the router
 The Angular Router is an optional service which is not part of the Angular core. It is in its own library package, `@angular/router`. So we need to install the router first.
 ```console
@@ -33,13 +33,17 @@ To get our application ready to make use of routing we must set our base tag. It
 ```
 
 ### Module importing and configuration
-Import `RouterModule` and `Routes` in your app module (`app.module.ts`). RouterModule imported in the main app module makes the router available everywhere in your app. This module provides all exported elements, directives, service  to be used in the children components underneath the module;
+* Import `RouterModule` and `Routes` in your app module (`app.module.ts`).
 
-Routes define an array of Route, each mapping a URL path to a component. This is basically your routing configuration details.
+* `RouterModule` imported in the main app module makes the router available everywhere in your app. This module provides all exported elements, directives, service  to be used in the children components underneath the module;
 
-A router has no routes until you configure it. You can configure the router via following method, and adds the result to the Module's `imports` array.
-* **`RouterModule.forRoot(routes)`** - creates a routing module that includes the router directives, the route configuration and the router service
-* **`RouterModule.forChild(routes)`** - creates a routing module that includes the router directives, the route configuration but not the router service. The RouterModule.forChild() method is needed when your application has multiple routing modules.
+* `Routes` is a typescript type of `Route[]`, an array of individual `Route` instances. Each Route is an object mapping a URL path to a component. This is basically your routing configuration details.
+    * The `path` property describes the URL this route will handle.
+    * The `component` property is the name of the component we want to display when the URL in the browser matches this path.
+
+* You can configure the router and install via following method, and adds the result to the Module's `imports` array.
+    * **`RouterModule.forRoot(routes)`** - creates a routing module that includes the router directives, the route configuration and the router service
+    * **`RouterModule.forChild(routes)`** - creates a routing module that includes the router directives, the route configuration but not the router service. The RouterModule.forChild() method is needed when your application has multiple routing modules.
 ```JavaScript
 import { RouterModule, Routes } from '@angular/router';
 
@@ -69,7 +73,7 @@ const appRoutes: Routes = [
 	}
 ];
 
-// Configuration registration
+// Installing routing
 @NgModule({
 	imports: [
 		RouterModule.forRoot(
@@ -83,12 +87,12 @@ const appRoutes: Routes = [
 export class AppModule {
 }
 ```
-Angular router is dynamic routes and have other options and features like:
-* The router uses a first-match wins strategy when matching routes, so more specific routes should be placed above less specific routes.
-* The `:id` in the second route is a token for a route parameter.
-* The data property in the third route is a place to store arbitrary data associated with this specific route. The data property is accessible within each activated route. Use it to store items such as page titles, breadcrumb text, and other read-only, static data.
-* The empty path in the fourth route represents the default path for the application, the place to go when the path in the URL is empty, as it typically is at the start. This default route redirects to the route for the `/users` URL and, therefore, will display the `UserListComponent`. A redirect route requires a `pathMatch` property to tell the router how to match a URL to the path of a route. The router throws an error if you don't.
-* The `**` path in the last route is a wildcard. The router will select this route if the requested URL doesn't match any paths for routes defined earlier in the configuration. This is useful for displaying a "404 - Not Found" page or redirecting to another route.
+* Angular router is dynamic routes and have other options and features like:
+    * The router uses a first-match wins strategy when matching routes, so more specific routes should be placed above less specific routes.
+    * The `:id` in the second route is a token for a route parameter.
+    * The data property in the third route is a place to store arbitrary data associated with this specific route. The data property is accessible within each activated route. Use it to store items such as page titles, breadcrumb text, and other read-only, static data.
+    * The empty path in the fourth route represents the default path for the application, the place to go when the path in the URL is empty, as it typically is at the start. This default route redirects to the route for the `/users` URL and, therefore, will display the `UserListComponent`. A redirect route requires a `pathMatch` property to tell the router how to match a URL to the path of a route. The router throws an error if you don't.
+    * The `**` path in the last route is a wildcard. The router will select this route if the requested URL doesn't match any paths for routes defined earlier in the configuration. This is useful for displaying a "404 - Not Found" page or redirecting to another route.
 
 ### Template with <router-outlet>
 `<router-outlet>` is a directive that marks the spot in the template where the router should display the views for that outlet.
@@ -112,12 +116,12 @@ It can accepts an array which constructs segments of the URL that we want to nav
 ### RouterLinkActive binding
 It’s useful for us to indicate to the user which route is currently active, we typically do this by adding a class to the link that’s active.
 
-To add this functionality to our routerLink, we can use the directive `routerLinkActive` as property-binding. We just simply pass through the name of the class that we want to add when that route is active.
+To add this functionality to our routerLink, we can use the directive `routerLinkActive` as property-binding. It takes as input an array of classes which it will add to the element it’s attached to if it’s route is currently active.
 ```html
 <nav>
-	<a routerLink="['settings']" routerLinkActive="active">Home</a>
-	<a routerLink="['settings', 'password']" routerLinkActive="active">Change password</a>
-	<a routerLink="['settings', 'profile']" routerLinkActive="active">Profile Settings</a>
+	<a routerLink="['settings']" routerLinkActive="['active']">Home</a>
+	<a routerLink="['settings', 'password']" routerLinkActive="['active']">Change password</a>
+	<a routerLink="['settings', 'profile']" routerLinkActive="['active']">Profile Settings</a>
 </nav>
 ```
 
