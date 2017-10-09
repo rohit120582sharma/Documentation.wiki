@@ -33,7 +33,7 @@
 * [Components & Databinding]
 * [Directives]
 * [Services & Dependency Injection]
-* [Router](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Router)
+* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Routing)
 * [Observables]
 * [Forms]
 * [Pipes]
