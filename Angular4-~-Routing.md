@@ -129,6 +129,90 @@ To add this functionality to our routerLink, we can use the directive `routerLin
 
 
 ------------------------------------------------------------------------------------------------
+## Parameterised Routes
+Sometimes we need part of the path in one or more of our routes (the URLs) to be a variable. That’s called a parameterised route.
+
+#### _Linking to Routes with Parameters_
+* A path can have a variable begins with a colon `:`
+* A path can have any number of variables as long as they all start with `:` and have different names.
+* Non-parameterised routes always take priority over parameterised routes.
+```JavaScript
+const routes: Routes = [
+	{ path: 'product/:id', component: ProductDetailComponent },
+	{ path: 'product/moo', component: MooComponent },
+	{ path: 'product', component: ProductListComponent }
+];
+```
+* Alternatively we could navigate to the route programmatically using the `Router` service:
+```JavaScript
+goToProductDetails(id) {
+	this.router.navigate(['product', id]);
+}
+```
+
+#### _Reading Route Parameters_
+* The `ActivatedRoute` service provides a params Observable which we can subscribe to to get the route parameters
+```JavaScript
+import { Component, OnInit, OnDestroy } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
+
+@Component({
+	...
+})
+export class ProductDetailComponent implements OnInit, OnDestroy {
+	private _id:number;
+	private _sub:any;
+
+	constructor(private route:ActivatedRoute){
+	}
+	ngOnInit(){
+		this._sub = this.route.params.subscribe((params)=>{
+			this._id = +params['id']; // (+) converts string 'id' to a number
+		});
+	}
+	ngOnDestroy() {
+		this._sub.unsubscribe();
+	}
+}
+```
+
+#### _Passing Optional Parameters_
+* Query parameters allow you to pass optional parameters to a route such as pagination information.
+* The key difference between query parameters and route parameters is that route parameters are essential to determining route, whereas query parameters are optional.
+* Use the [queryParams] directive along with [routerLink] to pass query parameters.
+```JavaScript
+<a [routerLink]="['product-list']" [queryParams]="{ page: 99 }">Go to Page 99</a>
+```
+* Alternatively, we can navigate programmatically using the `Router` service:
+```JavaScript
+goToPage(pageNum) {
+	this.router.navigate(['product-list'], { queryParams: { page: pageNum } });
+}
+```
+
+#### _Reading Query Parameters_
+* Similar to reading route parameters, the `ActivatedRoute` service returns an Observable we can subscribe to to read the query parameters:
+```JavaScript
+this.route.queryParams.subscribe((params)=>{
+	// Defaults to 0 if no query param provided.
+	this.page = +params['page'] || 0;
+});
+```
+
+#### _Matrix URL_
+* Angular also supports optional routes via passing in an object to the navigate function. This is called Matrix URL notation, a series of optional key=value pairs separated with the semicolon `;` character.
+* Now when we perform a search the URL looks like `/search;term=U2`
+```JavaScript
+onSearch(term:string) {
+	this.router.navigate(['search', {term: term}]);
+}
+```
+
+
+
+
+
+------------------------------------------------------------------------------------------------
 ## Route Guards
 Any user can navigate anywhere in the application anytime. With guards we can add checks to restrict access to a user to certain pages on our site.
 
