@@ -3,8 +3,9 @@
 * [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
 
 
-# ES6
+# ES6 / ES7
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
+* [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
 
 
 # Tools
@@ -35,7 +36,7 @@
 * [Directives]
 * [Services & Dependency Injection]
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Routing)
-* [Observables]
+* [RxJS & Observables](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
 * [Forms]
 * [Pipes]
 * [Http]
