@@ -32,7 +32,7 @@
 * [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Bootstrapping-an-app)
 * [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Packages)
 * [Modules & NgModules]
-* [Components & Databinding]
+* [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Component)
 * [Directives]
 * [Services & Dependency Injection]
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Routing)
