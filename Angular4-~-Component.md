@@ -131,14 +131,14 @@ The hooks are executed in this order:
 ## Data Binding
 Data binding plays an important role in communication between a template and its component.
 
-### Templating
+### _Templating_
 * In Angular, your views are defined within HTML templates.
 * You're also able to display data defined within the component through interpolation, as well as use various conditionals within the template.
     * **Interpolation** - It is just a fancy word for displaying data in the template. Interpolation works by wrapping double curly brackets around a template expression. A template expression can represent a component property or even mathematical equations.
     * ***ngFor** -
     * ***ngIf** -
 
-### Property Binding
+### _Property Binding_
 * It simply means you're passing data from the component class and setting the value of a given element in the view.
 * It allows you to define element attribute values from the component class.
 * It is one-way data binding, as you can only set data from the component to the view.
@@ -152,7 +152,7 @@ Data binding plays an important role in communication between a template and its
 <img bind-src="angularLogo">
 ```
 
-### Event Binding
+### _Event Binding_
 * When a user interacts with your app, it's sometimes necessary to know when this happens. A click, hover, or a keyboard action are all events that you can use to call component logic within Angular.
 * It's one-way data binding, in that it sends information from the view to the component class.
 * Whenever you wish to capture an event from the view, you do so by wrapping the event in question with ( ) parenthesis.
@@ -170,7 +170,7 @@ export class AppComponent{
 }
 ```
 
-### Two-way Binding
+### _Two-way Binding_
 * Angular doesn’t come with built-in two-way data binding anymore, but with APIs that allow to implement this type of binding using property and event bindings.
 * In Angular, `ngModel` directive implements two-way data binding. `ngModel` comes as a built-in directive as part of the `FormsModule` to implement two-way data binding and should be preferred when building components that serve as custom form controls.
 * It really just boils down to property binding and event binding.
@@ -197,11 +197,53 @@ export class AppComponent{
 
 ------------------------------------------------------------------------------------------------
 ## Inter-component communication
-#### _@Input_
-Annotation used to define attributes that will receive values from the outside world. You bind producers of these values to the corresponding inputs of the component.
+A component can interact with its parent/children through @Input and @Output bindings but sometimes that's not enough. What happens when you need to communicate between siblings or nested routes? What if you need to send a message to multiple components at once or just need more control?
 
-#### _@Output, EventEmitter_
-Annotation used to define attributes that will be used to communicate with the outside world by emitting events. Receivers listen or subscribe to the events.
+
+### _Communicate between parent to child_
+* Use an `@Input()` binding on child component
+* Get data from parent
+```JavaScript
+@Input() param:string;
+```
+* In the parent, pass the data with property-binding. Square brackets tell Angular that this is a property binding and that the value passed to is dynamic, so instead of passing a string, it will interpolate and pass dynamic data to the component.
+```HTML
+<child [param]="myVar"></child>
+```
+* Use `ngOnChanges()` to handle changes
+* When `@Input()` doesn't work, inject a `@ViewChild()`
+
+
+### _Communicate between child to parent_
+* Use an `@Output` binding on child component
+* Pass events to parent through an `EventEmitter()`
+```JavaScript
+@Output() doThing:EventEmitter = new EventEmitter();
+doThing.emit('some event');
+```
+* In the parent, get the payload of the event with $event
+```HTML
+<child (doThing)="handleThing($event)"></child>
+```
+* If you can't use an `@Output()` binding, you can inject the parent component directly into the child
+
+
+### _Communicate between siblings_
+* Use a service to communicate between siblings
+* Try to avoid sharing mutable state
+* Use observables to push events out from a service to components
+```JavaScript
+private state$ = new BehaviorSubject<>({});
+doSomething(thing){
+	this.state$.next(thing);
+}
+```
+
+
+### _Communicate between nested routes_
+
+
+### _Communicate with multiple components at once_
 
 
 
