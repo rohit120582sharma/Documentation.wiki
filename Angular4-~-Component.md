@@ -132,15 +132,64 @@ The hooks are executed in this order:
 Data binding plays an important role in communication between a template and its component.
 
 ### Templating
-### Property Binding
-### Event Binding
+* In Angular, your views are defined within HTML templates.
+* You're also able to display data defined within the component through interpolation, as well as use various conditionals within the template.
+    * **Interpolation** - It is just a fancy word for displaying data in the template. Interpolation works by wrapping double curly brackets around a template expression. A template expression can represent a component property or even mathematical equations.
+    * ***ngFor** -
+    * ***ngIf** -
 
-Types
-* Property Binding / Interpolation -> {{value}}
-* Attribute Binding -> [Property] = "value"
-* Event Binding -> (event)="event handler"
-* Template Binding
-* 2 way Data Binding -> [(ngModel)]="value"
+### Property Binding
+* It simply means you're passing data from the component class and setting the value of a given element in the view.
+* It allows you to define element attribute values from the component class.
+* It is one-way data binding, as you can only set data from the component to the view.
+* There are 3 ways to define a property binding in Angular:
+    * You can use **interpolation** to define the value, as long as the value you're defining is a string. If it's not, you must use method 2 or 3 below.
+    * The most common method to define property binding is by wrapping brackets around an element property and binding it to a component property.
+    * Adding **bind-** before the element property also achieves the same thing.
+```HTML
+<img src="{{ angularLogo }}">
+<img [src]="angularLogo">
+<img bind-src="angularLogo">
+```
+
+### Event Binding
+* When a user interacts with your app, it's sometimes necessary to know when this happens. A click, hover, or a keyboard action are all events that you can use to call component logic within Angular.
+* It's one-way data binding, in that it sends information from the view to the component class.
+* Whenever you wish to capture an event from the view, you do so by wrapping the event in question with ( ) parenthesis.
+* Angular provides you with a variety of events from which you can call component logic.
+* References
+    * [https://developer.mozilla.org/en-US/docs/Web/Events](https://developer.mozilla.org/en-US/docs/Web/Events)
+```HTML
+<button (click)="myEvent($event)">My Button</button>
+```
+```JavaScript
+export class AppComponent{
+	myEvent(event){
+		console.log(event);
+	}
+}
+```
+
+### Two-way Binding
+* Angular doesn’t come with built-in two-way data binding anymore, but with APIs that allow to implement this type of binding using property and event bindings.
+* In Angular, `ngModel` directive implements two-way data binding. `ngModel` comes as a built-in directive as part of the FormsModule to implement two-way data binding and should be preferred when building components that serve as custom form controls.
+* It really just boils down to property binding and event binding.
+```HTML
+<input [(ngModel)]="username">
+
+<p>Hello {{username}}!</p>
+```
+* Without the ngModel directive, we could easily implement two-way data binding just like this:
+```HTML
+<input [value]="username" (input)="username = $event.target.value">
+
+<p>Hello {{username}}!</p>
+```
+* Let’s take a closer look at what’s going on here:
+    * _**[value]="username"**_ - Binds the expression username to the input element’s value property
+    * _**(input)="expression"**_ - Is a declarative way of binding an expression to the input element’s input event (yes there’s such event)
+    * _**username = $event.target.value**_ - The expression that gets executed when the input event is fired
+    * _**$event**_ - Is an expression exposed in event bindings by Angular, which has the value of the event’s payload
 
 
 
