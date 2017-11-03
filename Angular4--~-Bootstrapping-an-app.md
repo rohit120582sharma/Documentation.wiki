@@ -6,6 +6,7 @@
 * TypeScript is a superset of JavaScript.
 
 ### Reference
+* [https://coursetro.com/courses/12/Learn-Angular-4-from-Scratch](https://coursetro.com/courses/12/Learn-Angular-4-from-Scratch)
 * [https://toddmotto.com/](https://toddmotto.com/)
 * [ng-bootstrap](https://ng-bootstrap.github.io/#/getting-started)
 * [bootswatch](https://bootswatch.com)
