@@ -172,14 +172,14 @@ export class AppComponent{
 
 ### Two-way Binding
 * Angular doesn’t come with built-in two-way data binding anymore, but with APIs that allow to implement this type of binding using property and event bindings.
-* In Angular, `ngModel` directive implements two-way data binding. `ngModel` comes as a built-in directive as part of the FormsModule to implement two-way data binding and should be preferred when building components that serve as custom form controls.
+* In Angular, `ngModel` directive implements two-way data binding. `ngModel` comes as a built-in directive as part of the `FormsModule` to implement two-way data binding and should be preferred when building components that serve as custom form controls.
 * It really just boils down to property binding and event binding.
 ```HTML
 <input [(ngModel)]="username">
 
 <p>Hello {{username}}!</p>
 ```
-* Without the ngModel directive, we could easily implement two-way data binding just like this:
+* Without the `ngModel` directive, we could easily implement two-way data binding just like this:
 ```HTML
 <input [value]="username" (input)="username = $event.target.value">
 
