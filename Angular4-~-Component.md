@@ -1,13 +1,15 @@
 ## Introduction
 In Angular, We create new custom tags with their own look and behaviour. An Angular application is therefore just a set of custom tags that interact with each other, we call these tags `Components`.
 
-Components are the fundamental building block of Angular applications.
+Components are the fundamental building block of Angular applications. Every component has an associated template, stylesheet, and a class with logic. 
 
 Components are composable, we can build larger Components from smaller ones.
 
 An Angular application is therefore architected as a tree of Components stemming from one root Component. When each Component renders, it recursively renders its children Components.
 
 When we bootstrap an Angular application we are telling the browser to render that top-level root Component which renders it’s child Components and so on.
+
+![Component](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/component-1.png)
 
 ### Architecting with Components
 Architecting an Angular application means understanding that it’s just a tree of Components, each Component has some inputs and outputs and should have a clear responsibility with respect to the rest of the application.
@@ -22,7 +24,27 @@ Architecting an Angular application means understanding that it’s just a tree 
 
 ------------------------------------------------------------------------------------------------
 ## Configuration
-We have to use `@Component` decorator to configure the component. Configuration properties includes `selector`, `template`, `templateUrl`, `styles`, `styleUrls` and `encapsulation`.
+The way you make a class a component is by importing the `Component` member from the `@angular/core` library and decorating it using `@Component`.
+
+Within the component decoration, you have a variety of configuration properties that help define this given component.
+* **selector** - This is the name of the tag that the component is applied to.
+* **templateUrl & styleUrls** - These define the HTML template and stylesheets associated with this component. You can also use `template` and `styles` properties to define inline HTML and CSS.
+* **encapsulation** - This property is used to apply shadow DOM feature on component DOM.
+
+Within the component's class, the various properties and methods are defined. Any properties and methods defined here are accessible from the template. And likewise, events that occur in the template are accessible within the component. It's also where dependency injection occurs within a constructor, which gives you access to various services.
+
+```JavaScript
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+  title = 'app works!';
+}
+```
 
 #### _Decorators_
 * A Decorator is a special kind of declaration that can be attached to a class declaration, method, accessor, property, or parameter. Decorators use the form `@expression`, where expression must evaluate to a function that will be called at runtime with information about the decorated declaration.
@@ -34,11 +56,6 @@ We have to use `@Component` decorator to configure the component. Configuration 
 * Metadata describes how to process the class
 * Metadata tells how a particular component is created and what are the functionality and features of a particular component
 * Metadata defines how a particular component should behave
-
-#### _Template_
-* Used to define view of a component
-* Looks like HTML, except for a few differences
-* Describes how the component is rendered on the page
 
 
 
@@ -112,7 +129,11 @@ The hooks are executed in this order:
 
 ------------------------------------------------------------------------------------------------
 ## Data Binding
-Data binding plays an important role in communication between a template and its component
+Data binding plays an important role in communication between a template and its component.
+
+### Templating
+### Property Binding
+### Event Binding
 
 Types
 * Property Binding / Interpolation -> {{value}}
