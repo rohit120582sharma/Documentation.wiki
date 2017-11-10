@@ -31,7 +31,7 @@
 # Angular 4.0
 * [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Bootstrapping-an-app)
 * [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Packages)
-* [Modules & NgModules]
+* [Modules & NgModules](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Module)
 * [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Component)
 * [Directives]
 * [Services & Dependency Injection]
