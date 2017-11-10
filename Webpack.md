@@ -113,7 +113,11 @@ module.exports = function(env){
 				$: "jquery",
 				jQuery: "jquery",
 				"window.jQuery": "jquery"
-			})
+			}),
+			new webpack.ContextReplacementPlugin(
+				/angular(\\|\/)core/,
+				path.resolve(__dirname, '../src')
+			)
 		],
 		cache: true,
 		watch: false
