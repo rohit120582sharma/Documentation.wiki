@@ -44,7 +44,7 @@ const extractSASS = new ExtractTextPlugin({
 	filename: 'assets/css/style.bundle.css'
 });
 const extractHTML = new HtmlWebpackPlugin({
-	title: 'Project-Name',
+	title: 'Todo-App',
 	filename: 'index_dist.html',
 	template: './src/index.html',
 	hash: true
@@ -53,13 +53,13 @@ const extractHTML = new HtmlWebpackPlugin({
 
 module.exports = function(env){
 	return {
-		entry: './src/main.ts',
-                devtool: 'inline-source-map',
+		entry: './src/app/app.bootstrap.ts',
+		devtool: 'inline-source-map',
 		devServer: {
 			contentBase: './'
 		},
 		output: {
-			path: path.resolve(__dirname, 'app'),
+			path: path.resolve(__dirname, 'src'),
 			filename: 'assets/js/script.bundle.js'
 		},
 		module: {
