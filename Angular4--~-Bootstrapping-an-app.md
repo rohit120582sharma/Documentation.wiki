@@ -31,13 +31,13 @@ Install Node.js® and npm if they are not already on your machine. Verify that y
 
 #### _Package configuration_
 Node.js creates `package.json` which is configuration listing the third party packages your project uses.
-```
+```Console
 npm init
 ```
 
 #### _Install other dependencies_
 Angular applications and Angular itself depend upon features and functionality provided by a variety of third-party packages. These packages are maintained and installed with the Node Package Manager. Please click [here](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Packages) for basic details.
-```
+```Console
 npm install @angular/core@latest --save
 npm install @angular/common@latest --save
 npm install @angular/compiler@latest --save
@@ -62,7 +62,7 @@ npm install concurrently --save-dev
 ```
 
 #### _Write npm script_
-```
+```Console
 "scripts": {
 	"ng": "ng",
 	"start": "ng serve",
