@@ -89,7 +89,7 @@ To bootstrap an Angular app, we need a root component.
 import { Component } from '@angular/core';
 
 @Component({
-	selector: 'app-root',
+	selector: 'app-component',
 	template: require('./app.component.html'),
 	styles: [require('./app.component.css').toString()]
 })
@@ -143,8 +143,37 @@ import 'zone.js/dist/zone';
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 
 // Application root-module
-import { AppModule } from './app/app.module.ts';
+import { AppModule } from './app.module.ts';
 
 // Bootstrap root-module
 platformBrowserDynamic().bootstrapModule(AppModule);
+```
+
+### Index Page
+To browse an app, we need `index.html` landing page
+```HTML
+<!DOCTYPE html>
+<html>
+<head>
+	<base href="/">
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>.:Application Title:.</title>
+
+	<link rel="stylesheet" href="assets/css/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/css/style.bundle.css">
+</head>
+
+<body>
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-12">
+				<app-component>Loading...</app-component>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript" src="assets/js/script.bundle.js"></script>
+</body>
+</html>
 ```
