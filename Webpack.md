@@ -13,7 +13,7 @@ Webpack can bundle any kind of file: JavaScript, TypeScript, CSS, SASS, LESS, im
 * Configured through "webpack.config.js"
 
 ### Steps
-```sh
+```Console
 npm install --save-dev webpack
 npm install --save-dev ts-loader
 npm install --save-dev babel-core babel-loader babel-preset-es2015
