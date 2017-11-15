@@ -34,7 +34,7 @@
 * [Modules & NgModules](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Module)
 * [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Component)
 * [Directives]
-* [Services & Dependency Injection]
+* [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Dependency-Injection-&-Providers)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Routing)
 * [RxJS & Observables](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
 * [Forms]
