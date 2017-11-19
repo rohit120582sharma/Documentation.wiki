@@ -7,9 +7,14 @@ RxJS is a library for reactive programming using Observables to make it easier t
 
 RxJS is about pushing data to the subscribers over time.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/reactive-overview.png" title="reactive-overview">
+</p>
+
 
 ### Reference
 * [https://yakovfain.com/category/rxjs/](https://yakovfain.com/category/rxjs/)
+* [https://www.safaribooksonline.com/library/view/rxjs-essentials/](https://www.safaribooksonline.com/library/view/rxjs-essentials/9781491995952/video313982.html)
 * [https://www.youtube.com/watch?v=AslncyG8whg](https://www.youtube.com/watch?v=AslncyG8whg)
 * [http://blog.rangle.io/observables-and-reactive-programming-in-angular-2/](http://blog.rangle.io/observables-and-reactive-programming-in-angular-2/)
 
@@ -50,7 +55,9 @@ In the reactive style of coding (as opposed to imperative one), the changes in d
 
 We want to observe data, which means that there is some data producer that can be a server sending data using HTTP or WebSockets, a UI input field where the user enters some data, an accelerometer in a smart phone, et al. An observable is a function (or an object) on the client that gets the producer’s data and pushes them to the subscriber(s). An observer is an object (or a function) that knows how to handle the data elements pushed by the observable.
 
-![basic](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/producer_observable_subscribers.png)
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/producer_observable_subscribers.png" title="basic">
+</p>
 
 ### Hot and cold observables
 There are two types of observables: hot and cold. The main difference is that a cold observable creates a data producer for each subscriber, while a hot observable creates a data producer first, and each subscriber gets the data from one producer starting from the moment of subscription.
@@ -87,45 +94,34 @@ Includes both an Observable and Observer(s)
 
 
 ------------------------------------------------------------------------------------------------
-## Creating observables
-There are different ways to turning a data piece or data source into an Observable.
+## Creating Observables
+There are different ways of turning a data piece or data source into an Observable:
 
-#### _Observable.from([1,2,3,4,5])_
-converts an array or iterable into Observable. You can also use any an iterable data collection or a generator function as an argument of from()
-
-#### _Observable.create(myObserver)_
-returns an Observable that can invoke methods on Observer that you will create and supply as an argument
-
-#### _Observable.fromEvent(myInput, 'keyup')_
-converts an event into an Observable
-
-#### _Observable.fromPromise(myPromise)_
-converts a Promise into an Observable
-
-#### _Observable.of(1,2,3)_
-turns the sequence of numbers into an Observable
-
-#### _Observable.range(100)_
-returns a sequence of integers (0,1,2,3…) in the specified range
-
-#### _Observable.interval(100)_
-returns a sequence of integer (0,1,2,3…) every second
+* #### Observable.from([1,2,3,4,5])
+    * converts an array or iterable into Observable. You can also use any an iterable data collection or a generator function as an argument of from()
+* #### Observable.create(myObserver)
+    * returns an Observable that can invoke methods on Observer that you will create and supply as an argument
+* #### Observable.fromEvent(myInput, 'keyup')
+    * converts an event into an Observable
+* #### Observable.fromPromise(myPromise)
+    * converts a Promise into an Observable
+* #### Observable.of(1,2,3)
+    * turns the sequence of numbers into an Observable
+* #### Observable.range(100)
+    * returns a sequence of integers (0,1,2,3…) in the specified range
+* #### Observable.interval(100)
+    * returns a sequence of integer (0,1,2,3…) every second
 
 ```JavaScript
 Rx.Observable.of(1,2,3) 
 .subscribe(
-    value => console.log(value),			// will be invoked for each element emitted by the observable
-    err => console.error(err),				// will be invoked in case of an error 
+    value => console.log(value),		// will be invoked for each element emitted by the observable
+    err => console.error(err),			// will be invoked in case of an error 
     () => console.log("Streaming is over")	// will be invoked when the observable stream is over
 );
 ```
 
-
-
-
-
-------------------------------------------------------------------------------------------------
-## Using Observable.create()
+### Using Observable.create()
 An observer is an object that implements one or more of these functions: next(), error(), and complete().
 
 You can create an observable with the method create() passing an argument that will represent an observer. When observable gets created, it doesn’t know yet which concrete object will be provided.
@@ -161,7 +157,7 @@ getObservableBeer()
 
 
 ------------------------------------------------------------------------------------------------
-## Operators map, filter, and reduce
+## Intro to RxJS Operators and map, filter, and reduce operators 
 As the data elements flow from the observable to the observer, you can apply one or more operators, transforming each element prior to supplying it to the observer. Each operator takes an observable as an input, performs its action, and returns a new observable as an output:
 
 ![operator](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/operator.png)
@@ -171,17 +167,64 @@ Since each operator takes an observable in and creates an observable as its outp
 ### _The map() operator_
 The map() operator transforms one value to another. It takes a given value from the observable stream and applies the provided transforming function to it.
 
-![map operator](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-map-operator.png)
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-map-operator.png" title="map operator">
+</p>
 
 ### _The filter() operator_
 The filter() operator takes a function predicate as an argument, which returns true if the emitted value meets the criteria, or false otherwise. Only the values that meet the criteria will make it to the observer.
 
-![filter operator](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-filter-operator.png)
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-filter-operator.png" title="filter operator">
+</p>
 
 ### _The reduce() operator_
 The operator reduce() that allows you aggregate values emitted by an observable.
 
-![reduce operator](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-reduce-operator.png)
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-reduce-operator.png" title="reduce operator">
+</p>
+
+
+
+
+
+------------------------------------------------------------------------------------------------
+## Error Handling in RxJS
+The `Reactive Manifesto` declares that a reactive app should implement the procedure to keep it alive in case of a failure.
+
+A subscription to an observable end if one of the following occurs:
+* The consumer explicitly unsubscribes
+* The observable invokes the `complete()` method on the observer
+* The observable invokes the `error()` method on the observer
+
+RxJS offers several operators to intercept and handle the error before it reaches the code in the error() method on the observer.
+* _**catch(error)**_ - intercepts the error and you can implement some business logic to handle it
+* _**retry(n)**_ - retries the erroneous operation up to n times
+* _**retryWhen(fn)**_ - retries the erroneous operation as per the provided function
+
+```JavaScript
+// Declaring three data source
+function getData():Observable{...}			// Data source 1
+function getCachedData():Observable{...}		// Data source 2
+function getDataFromAnotherService():Observable{...}	// Data source 3
+
+// Invoking and subscribing
+getData()
+	.catch((err)=>{
+		if(err.status === 500){
+			return getCachedData();
+		}else{
+			return getDataFromAnotherService();
+		}
+	})
+	.map((beer)=>{
+		return `${beer.name}, ${beer.country}`;
+	})
+	.subscribe((beer)=>{
+		console.log(`Subscriber got ${beer}`);
+	});
+```
 
 
 
