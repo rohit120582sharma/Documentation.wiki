@@ -185,6 +185,24 @@ The operator reduce() that allows you aggregate values emitted by an observable.
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-reduce-operator.png" title="reduce operator">
 </p>
 
+### _The concat() operator_
+Subscribe to the next observable only when the previous completes. It's useful for a sequential processing, e.g. HTTP requests.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-concat-operator.png" title="concat operator">
+</p>
+
+```JavaScript
+// Emulate first HTTP request that takes 3 sec
+let threeSecHTTPRequest = Observable.timer(3000).mapTo('First response');
+// Emulate second HTTP request that takes 1 sec
+let oneSecHTTPRequest = Observable.timer(1000).mapTo('Second response');
+// Subscription
+Observable
+	.concat(threeSecHTTPRequest, oneSecHTTPRequest)
+	.subscribe(res=>console.log(res));
+```
+
 
 
 
