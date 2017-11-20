@@ -185,6 +185,12 @@ The operator reduce() that allows you aggregate values emitted by an observable.
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-reduce-operator.png" title="reduce operator">
 </p>
 
+
+
+
+
+------------------------------------------------------------------------------------------------
+## Combining RxJS Observables
 ### _The concat() operator_
 Subscribe to the next observable only when the previous completes. It's useful for a sequential processing, e.g. HTTP requests.
 
@@ -202,6 +208,87 @@ Observable
 	.concat(threeSecHTTPRequest, oneSecHTTPRequest)
 	.subscribe(res=>console.log(res));
 ```
+
+
+### _The merge() operator_
+Combining observables of the same type. It emits data of multiple observables interleave
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-merge-operator.png" title="concat operator">
+</p>
+
+```JavaScript
+// Emulate first HTTP request that takes 3 sec
+let threeSecHTTPRequest = Observable.timer(3000).mapTo('First response');
+// Emulate second HTTP request that takes 1 sec
+let oneSecHTTPRequest = Observable.timer(1000).mapTo('Second response');
+// Subscription
+Observable
+	.merge(threeSecHTTPRequest, oneSecHTTPRequest)
+	.subscribe(res=>console.log(res));
+```
+
+
+### The flatMap operator
+In some cases, you need to treat each item emitted by an observable as another observable. In other words, the outer observable emits the inner observables. Does it mean that we need to write nested subscribe() calls (one for the outer observable and another for the inner one)? No, we don’t. The `flatMap()` operator takes each item from the outer observable and auto-subscribes to it.
+
+The `flatMap()` is used to “transform the items emitted by an observable into observables, then flatten the emissions from those into a single observable”.
+
+In RxJS, `flatMap()` is an alias of `mergeMap()` so these two operators have the same functionality.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-flatMap-operator.png" title="flatMap operator">
+</p>
+
+The `flatMap()` operator takes an emitted item from the outer observable (the circle) and unwraps its content (the inner observable of diamonds) into the flattened output observable stream. The `flatMap()` operator merges the emissions of the inner observables so their items may interleave.
+
+```JavaScript
+function getDrinks(){
+	let beers = Rx.Observable.from([
+			{name: "Stella", country: "Belgium", price: 9.50},
+			{name: "Sam Adams", country: "USA", price: 8.50},
+			{name: "Bud Light", country: "USA", price: 6.50}
+		], Rx.Scheduler.async);
+	let softDrinks = Rx.Observable.from([
+			{name: "Coca Cola", country: "USA", price: 1.50},
+			{name: "Fanta", country: "USA", price: 1.50},
+			{name: "Lemonade", country: "France", price: 2.50}
+		], Rx.Scheduler.async);
+
+	return Rx.Observable.create(
+		(observer)=>{
+			observer.next(beers);
+			observer.next(softDrinks);
+			observer.complete();
+		}
+	);
+}
+
+// We want to "unload" each palette and print each drink info
+getDrinks()
+	.flatMap(drinks=>drinks)
+	.subscribe(
+		(drink)=>{ console.log("Subscriber got " + drink.name + ": " + drink.price); },
+		(error)=>{ console.err(error); },
+		()=>{ console.log("The stream of drinks is over"); }
+	);
+```
+
+Another use of `flatMap()` operator is when you need to execute more than one HTTP request, where the result of the first request should be given to the second one. Since a `flatMap()` is a special case of map(), you can specify a transforming function while flattening the observables into a common stream.
+
+```JavaScript
+this.httpClient
+	.get('/customers/123')
+	.flatMap(
+		(customer)=>{ return this.httpClient.get(customer.orderURL); }
+	)
+	.subscribe(
+		(response)=>{ this.order = response; }
+	);
+```
+
+
+## The switchMap operator
 
 
 
@@ -270,34 +357,4 @@ tradeCommission.unsubscribe();
 orders.next(456);
 ```
 
-
-
-
-
-------------------------------------------------------------------------------------------------
-## The flatMap operator
-In some cases, you need to treat each item emitted by an observable as another observable. In other words, the outer observable emits the inner observables. Does it mean that we need to write nested subscribe() calls (one for the outer observable and another for the inner one)? No, we don’t. The flatMap() operator takes each item from the outer observable and auto-subscribes to it.
-
-The flatMap() is used to “transform the items emitted by an observable into observables, then flatten the emissions from those into a single observable”.
-
-Since a flatMap() is a special case of map(), you can specify a transforming function while flattening the observables into a common stream.
-
-A use of flatMap() operator is when you need to execute more than one HTTP request, where the result of the first request should be given to the second one.
-```JavaScript
-this.httpClient
-	.get('/customers/123')
-	.flatMap(
-		(customer)=>{ this.httpClient.get(customer.orderURL); }
-	)
-	.subscribe(
-		(response)=>{ this.order = response; }
-	);
-```
-
-
-
-
-
-------------------------------------------------------------------------------------------------
-## The switchMap operator
 
