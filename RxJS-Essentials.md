@@ -274,6 +274,29 @@ getDrinks()
 	);
 ```
 
+```JavaScript
+let outer = Rx.Observable.interval(1000).take(2);
+let combined = outer.flatMap((x)=>{
+	return Rx.Observable
+		.interval(400)
+		.take(3)
+		.map((y)=>{
+			return `outer ${x}: inner ${y}`;
+		});
+});
+combined.subscribe((result)=>{
+	console.log(`${result}`);
+});
+/*
+outer 0: inner 0
+outer 0: inner 1
+outer 0: inner 2
+outer 1: inner 0
+outer 1: inner 1
+outer 1: inner 2
+*/
+```
+
 Another use of `flatMap()` operator is when you need to execute more than one HTTP request, where the result of the first request should be given to the second one. Since a `flatMap()` is a special case of map(), you can specify a transforming function while flattening the observables into a common stream.
 
 ```JavaScript
@@ -299,11 +322,11 @@ While `flatMap()` unwraps and merges all the values emitted by the outer observa
 let outer = Rx.Observable.interval(1000).take(2);
 let combined = outer.switchMap((x)=>{
 	return Rx.Observable
-				.interval(400)
-				.take(3)
-				.map((y)=>{
-					return `outer ${x}: inner ${y}`;
-				});
+		.interval(400)
+		.take(3)
+		.map((y)=>{
+			return `outer ${x}: inner ${y}`;
+		});
 });
 combined.subscribe((result)=>{
 	console.log(`${result}`);
