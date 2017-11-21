@@ -279,16 +279,73 @@ Another use of `flatMap()` operator is when you need to execute more than one HT
 ```JavaScript
 this.httpClient
 	.get('/customers/123')
-	.flatMap(
-		(customer)=>{ return this.httpClient.get(customer.orderURL); }
-	)
-	.subscribe(
-		(response)=>{ this.order = response; }
-	);
+	.flatMap((customer)=>{
+		return this.httpClient.get(customer.orderURL);
+	})
+	.subscribe((response)=>{
+		this.order = response;
+	});
 ```
 
 
 ## The switchMap operator
+While `flatMap()` unwraps and merges all the values emitted by the outer observable, the `switchMap()` operator handles the values from the outer observable but cancels the inner subscription being processed if the outer observable emits a new value.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-switchMap-operator.png" title="switchMap operator">
+</p>
+
+```JavaScript
+let outer = Rx.Observable.interval(1000).take(2);
+let combined = outer.switchMap((x)=>{
+	return Rx.Observable
+				.interval(400)
+				.take(3)
+				.map((y)=>{
+					return `outer ${x}: inner ${y}`;
+				});
+});
+combined.subscribe((result)=>{
+	console.log(`${result}`);
+});
+
+// The third value from the inner observable is not emitted into the resulting stream
+/*
+outer 0: inner 0
+outer 0: inner 1
+outer 1: inner 0
+outer 1: inner 1
+outer 1: inner 2
+*/
+```
+
+Another use of `switchMap()` operator is when you are handling a search operation and need to execute a HTTP request on every keyup. If the user entered the third character but the HTTP request for the second one is still pending, it’ll get cancelled.
+
+```JavaScript
+<input type="text" placeholder="Enter City" [formControl]="searchInput">
+
+this.searchInput.valueChanges
+	.debouceTime(200)
+	.switchMap((city)=>{
+		return this.getWeather(city);
+	})
+	.subscribe(
+		(res)=>{
+			this.temprature = res.temprature;
+		},
+		(err)=>{
+			console.log(`Can't get weather.`);
+		}
+	);
+
+getWeather(city){
+	return this.http
+		.get(this.baseWatherURL + city + this.urlSuffix)
+		.map((res)=>{
+			return res.json();
+		});
+}
+```
 
 
 
