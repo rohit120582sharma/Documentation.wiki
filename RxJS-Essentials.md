@@ -408,7 +408,7 @@ getData()
 
 
 ------------------------------------------------------------------------------------------------
-## Using RxJS Subject
+## Hot and Cold Observables
 ### Introduction
 There are two types of observables: hot and cold.
 * Cold
