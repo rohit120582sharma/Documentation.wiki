@@ -176,6 +176,7 @@ export class AppComponent{
 * It really just boils down to property binding and event binding.
 ```HTML
 <input [(ngModel)]="username">
+<input [ngModel]="username" (ngModelChange)="username=$event">
 
 <p>Hello {{username}}!</p>
 ```
