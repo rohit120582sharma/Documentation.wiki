@@ -59,14 +59,6 @@ We want to observe data, which means that there is some data producer that can b
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/producer_observable_subscribers.png" title="basic">
 </p>
 
-### Hot and cold observables
-There are two types of observables: hot and cold. The main difference is that a cold observable creates a data producer for each subscriber, while a hot observable creates a data producer first, and each subscriber gets the data from one producer starting from the moment of subscription.
-
-A cold observable starts producing data when some code invokes a subscribe() function on it. For example, your app may declare an observable providing a URL on the server to get certain products.
-
-A hot observable produces data even if there are no subscribers interested in the data. For example, an accelerometer of your smartphone produces multiple data about the position of your device even if there no app that subscribes to this data.
-
-
 ### The main players of RxJS
 #### _Observable_
 It is a data stream that pushes data over time. An observable gets data from some data source (a socket, an array, UI events) one element at a time. To be precise, an observable knows how to do three things:
@@ -311,7 +303,7 @@ this.httpClient
 ```
 
 
-## The switchMap operator
+### The switchMap operator
 While `flatMap()` unwraps and merges all the values emitted by the outer observable, the `switchMap()` operator handles the values from the outer observable but cancels the inner subscription being processed if the outer observable emits a new value.
 
 <p align="center">
@@ -417,6 +409,62 @@ getData()
 
 ------------------------------------------------------------------------------------------------
 ## Using RxJS Subject
+### Introduction
+There are two types of observables: hot and cold.
+* Cold
+    * A cold observable creates a new data producer for each subscriber.
+    * A cold observable starts producing data when some code invokes a subscribe() function on it. For example, your app may declare an observable providing a URL on the server to get certain products.
+* Hot
+    * A hot observable creates a data producer first, and each subscriber gets the data from one producer starting from the moment of subscription.
+    * A hot observable produces data even if there are no subscribers interested in the data. For example, an accelerometer of your smartphone produces multiple data about the position of your device even if there no app that subscribes to this data.
+
+### Share operator
+The share operator allows sharing the same observable between multiple subscribers. It converts cold observable into hot observable
+```JavaScript
+let numbers = Observable
+		.interval(1000)
+		.take(3)
+		.share(); // Make it hot
+
+function subscribeToNumbers(name){
+	numbers.subscribe(
+		(x)=>{ console.log(`${name} got ${x}`); }
+	);
+}
+subscribeToNumbers('Subscriber 1');
+
+setTimeout(()=>{
+	subscribeToNumbers('Subscriber 2'); // Second subscriber joins in 2.5 sec
+}, 2500);
+
+/* ---------------- Output ----------------
+Subscriber 1 got 0
+Subscriber 1 got 1
+Subscriber 1 got 2
+Subscriber 2 got 2
+Subscriber 1 got 3
+Subscriber 2 got 3
+*/
+```
+
+```JavaScript
+data1:string;
+data2:string;
+
+let keyup:Observable<any> = Observable.fromEvent(this.myInputField.nativeElement, 'keyup');
+let keyupValue = keyup
+			.map(event => event.target.value )
+			.share(); // Make it hot
+
+keyupValue
+	.subscribe(value => this.data=value);
+
+keyupValue
+	.sample(Observable.interval(3000))
+	.subscribe(value => this.data2=value);
+```
+
+### Multicasting with RxJS Subject
 A RxJS Subject is an object that contains the observable and observer(s). This means that you can push the data to its observer(s) using next() as well as subscribe to it. A Subject can have multiple observers, which makes it useful when you need to implement for multi-casting – emit a value to multiple subscribers.
 ```JavaScript
 let orders = new Subject();
@@ -436,5 +484,4 @@ orders.next(123);
 tradeCommission.unsubscribe();
 orders.next(456);
 ```
-
 
