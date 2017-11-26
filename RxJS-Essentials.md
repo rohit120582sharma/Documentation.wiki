@@ -437,7 +437,7 @@ setTimeout(()=>{
 	subscribeToNumbers('Subscriber 2'); // Second subscriber joins in 2.5 sec
 }, 2500);
 
-/* ---------------- Output ----------------
+/* ---------------- Console ----------------
 Subscriber 1 got 0
 Subscriber 1 got 1
 Subscriber 1 got 2
@@ -466,6 +466,11 @@ keyupValue
 
 ### Multicasting with RxJS Subject
 A RxJS Subject is an object that contains the observable and observer(s). This means that you can push the data to its observer(s) using next() as well as subscribe to it. A Subject can have multiple observers, which makes it useful when you need to implement for multi-casting – emit a value to multiple subscribers.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-subject.png" title="Subject">
+</p>
+
 ```JavaScript
 let orders = new Subject();
 
@@ -483,5 +488,11 @@ let tradeCommission = orders.subscribe(
 orders.next(123);
 tradeCommission.unsubscribe();
 orders.next(456);
+
+/* ---------------- Console ----------------
+Sending to stock exchange
+Reporting to trade commission
+Sending to stock exchange
+*/
 ```
 
