@@ -496,3 +496,68 @@ Sending to stock exchange
 */
 ```
 
+### Multicasting with RxJS BehaviorSubject
+* Behavior Subject is a type of subject
+* Represent a value that changes over time
+* Every subscriber gets the initial or the latest value emitted by the BehaviorSubject
+* Examples: login status, state
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/rxjs-behavior-subject.png" title="Subject">
+</p>
+
+```JavaScript
+/* app.state.service.ts */
+
+export class AppStateService{
+	public stateEvent:BehaviorSubject<string> = new BehaviorSubject('');
+
+	constructor(){
+	}
+	set searchCriteria(value:string){
+		this.stateEvent.next(value);
+	}
+}
+```
+
+```JavaScript
+/* app.search.component.ts */
+
+export class AppSearchComponent{
+	private searchInput:FormControl;
+
+	constructor(private stateService:AppStateService){
+		this.searchInput
+			.valueChanges
+			.debounceTime(300)
+			.do(value=>console.log(`The user entered ${value}`))
+			.subscribe(
+				(searchValue)=>{
+					this.stateService.searchCriteria = searchValue;
+				}
+			);
+	}
+}
+```
+
+```JavaScript
+/* app.ebay.component.ts */
+
+export class AppEbayComponent implements OnDestroy{
+	private searchFor:string;
+	private subscription:Subscription;
+
+	constructor(private stateService:AppStateService){
+		this.subscription = this.stateService
+					.stateEvent
+					.subscribe(
+						(event)=>{
+							this.searchFor = event;
+						}
+					);
+	}
+	ngOnDestroy(){
+		this.subscription.unsubscribe();
+	}
+}
+```
