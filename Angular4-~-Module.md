@@ -1,7 +1,11 @@
 ## Introduction
 A module is a container or you can say it’s a logical grouping of components and other services.
 
+In Angular, a module is a mechanism to group components, directives, pipes and services that are related, in such a way that can be combined with other modules to create an application.
+
 Modules are a great way to organize an application and extend it with capabilities from external libraries. Many Angular libraries are modules (such as FormsModule, HttpModule, and RouterModule).
+
+There are two types of modules, root modules and feature modules. If the module is importing the `BrowserModule` then it's a root module, if instead is importing the `CommonModule` then it is a feature module.
 
 Every Angular app has at least one module class, the root module. You bootstrap that module to launch the application.
 
