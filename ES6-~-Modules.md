@@ -29,13 +29,13 @@ Or you can export desired members in a single statement at the end of the module
 export { myNumbers, myLogger, Alligator };
 ```
 
-### _Exporting with alias_
+#### _Exporting with alias_
 You can also give an aliases to exported members with the `as` keyword:
 ```JavaScript
 export { myNumbers, myLogger as Logger, Alligator };
 ```
 
-### _Default export_
+#### _Default export_
 You can define a default export with the `default` keyword:
 ```JavaScript
 export default function myLogger(){
@@ -51,13 +51,13 @@ Importing is also very straightforward, with the `import` keyword, members to be
 import { myLogger, Alligator } from 'app.js';
 ```
 
-### _Importing with alias_
+#### _Importing with alias_
 You can also alias members at import time:
 ```JavaScript
 import myLogger as Logger from 'app.js';
 ```
 
-### _Importing all exported members_
+#### _Importing all exported members_
 You can import everything that’s imported by a module like this:
 ```JavaScript
 import * as Utils from 'app.js';
@@ -67,7 +67,7 @@ This allows you access to members with the dot notation:
 Utils.myLogger();
 ```
 
-### _Importing a module with a default member_
+#### _Importing a module with a default member_
 You import the default member by giving it a name of your choice. In the following example `Logger` is the name given to the imported default member:
 ```JavaScript
 import Logger from 'app.js';
