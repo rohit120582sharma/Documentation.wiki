@@ -79,6 +79,11 @@ The valid values for this config property are:
 The default value is `ViewEncapsulation.Emulated`. Angular adds a unique attribute to the generated components HTML element and then targets the CSS specifically to that attribute for `ViewEncapsulation.Native` and `ViewEncapsulation.Emulated`.
 
 Angular moves even closer to the Web Components spec through the use of the `:host {}` selector, both with Native or Emulated styles. The `:host` selector targets the declared element, not any of the Component’s children (such as the template).
+```CSS
+:host {
+  display: block;
+}
+```
 
 
 
@@ -193,6 +198,23 @@ export class AppComponent{
     * _**(input)="expression"**_ - Is a declarative way of binding an expression to the input element’s input event (yes there’s such event)
     * _**username = $event.target.value**_ - The expression that gets executed when the input event is fired
     * _**$event**_ - Is an expression exposed in event bindings by Angular, which has the value of the event’s payload
+
+### _Canonical syntax_
+Every syntax has a canonical syntax. This is mainly useful if your server side templating system is having trouble with the [] or () syntax.
+```JavaScript
+/* Property binding */
+<ns-pony [name]="pony.name"></ns-pony>
+<ns-pony bind-name="pony.name"></ns-pony>
+
+/* Event binding */
+<button (click)="onButtonClick()">Click me!</button>
+<button on-click="onButtonClick()">Click me!</button>
+
+/* Local variables */
+<input type="text" #name>
+<input type="text" ref-name>
+<button on-click="name.focus()">Focus the input</button>
+```
 
 
 
