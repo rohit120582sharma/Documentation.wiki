@@ -54,7 +54,7 @@ const extractHTML = new HtmlWebpackPlugin({
 module.exports = function(env){
 	return {
 		entry: './src/app/app.bootstrap.ts',
-		devtool: 'inline-source-map',
+		devtool: 'source-map',
 		devServer: {
 			contentBase: './'
 		},
