@@ -78,6 +78,8 @@ The valid values for this config property are:
 
 The default value is `ViewEncapsulation.Emulated`. Angular adds a unique attribute to the generated components HTML element and then targets the CSS specifically to that attribute for `ViewEncapsulation.Native` and `ViewEncapsulation.Emulated`.
 
+Angular moves even closer to the Web Components spec through the use of the `:host {}` selector, both with Native or Emulated styles. The `:host` selector targets the declared element, not any of the Component’s children (such as the template).
+
 
 
 
