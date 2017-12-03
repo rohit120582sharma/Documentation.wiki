@@ -12,7 +12,7 @@
 
 
 # Tools
-* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+* [webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
 * [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
 
 
