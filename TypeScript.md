@@ -37,6 +37,13 @@ To enable experimental support for decorators, you must enable the `experimental
 			"es2017",
 			"dom"
 		]
-	}
+	},
+	"include": [
+		"./src/**/*"
+	],
+	"exclude": [
+		"node_modules",
+		"./src/**/*.spec.ts"
+	]
 }
 ```
