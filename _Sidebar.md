@@ -14,6 +14,7 @@
 # Tools
 * [webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
 * [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
+* [karma.conf.js](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Testing)
 
 
 # AngularJS 1.x
