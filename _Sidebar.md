@@ -44,5 +44,6 @@
 * [Pipes]
 * [Http]
 * [Authentication]
+* [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Testing)
 * [Optimizations]
 * [Deployment]
