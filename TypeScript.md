@@ -23,13 +23,17 @@ To enable experimental support for decorators, you must enable the `experimental
 {
 	"compileOnSave": false,
 	"compilerOptions": {
-		"outDir": "./dist/out-tsc",
+		"target": "es5",
+		"module": "commonjs",
+		"moduleResolution": "node",
 		"sourceMap": true,
 		"declaration": false,
-		"moduleResolution": "node",
 		"emitDecoratorMetadata": true,
 		"experimentalDecorators": true,
-		"target": "es5",
+		"types": [
+			"jasmine",
+			"node"
+		],
 		"typeRoots": [
 			"node_modules/@types"
 		],
