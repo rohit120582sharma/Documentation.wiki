@@ -4,17 +4,12 @@
 
 
 # JavaScript
+### Topics
 * [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
 ### ES6 / ES7
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
 ### Libraries
 * [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
-
-
-# Tools
-* [webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
-* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
-* [karma.conf.js](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Testing)
 
 
 # AngularJS 1.x
@@ -38,13 +33,18 @@
 * [Modules & NgModules](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Module)
 * [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Component)
 * [Directives]
-* [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Dependency-Injection-&-Providers)
-* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Routing)
-* [RxJS & Observables](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
-* [Forms]
 * [Pipes]
+* [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Dependency-Injection-&-Providers)
+* [Forms]
 * [Http]
 * [Authentication]
+* [RxJS & Observables](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
+* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Routing)
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Testing)
 * [Optimizations]
 * [Deployment]
+
+### Tools
+* [webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
+* [karma.conf.js](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Testing)
