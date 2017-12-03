@@ -13,7 +13,7 @@
 
 # Tools
 * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
-* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/tsconfig.json)
+* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
 
 
 # AngularJS 1.x
