@@ -73,7 +73,10 @@ module.exports = function(env){
 				},
 				{
 					test: /\.ts$/,
-					exclude: /node_modules/,
+					exclude: [
+						"node_modules",
+						"./src/**/*.spec.ts"
+					],
 					use: {
 						loader: 'ts-loader'
 					}
