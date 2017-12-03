@@ -23,7 +23,7 @@ You need to set up your development environment by doing the following before yo
 * Creating a folder for our application
 * Creating a package.json file
 * Installing the npm packages
-* Creating a TypeScript configuration ([tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/tsconfig.json)) file
+* Creating a TypeScript configuration ([tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)) file
 * Adding dependencies ([Webpack as webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)) for the TypeScript compiler
 
 ### Node.js® and npm to manage dependencies:
