@@ -30,12 +30,12 @@ To enable experimental support for decorators, you must enable the `experimental
 		"declaration": false,
 		"emitDecoratorMetadata": true,
 		"experimentalDecorators": true,
+		"typeRoots": [
+			"node_modules/@types"
+		],
 		"types": [
 			"jasmine",
 			"node"
-		],
-		"typeRoots": [
-			"node_modules/@types"
 		],
 		"lib": [
 			"es2017",
