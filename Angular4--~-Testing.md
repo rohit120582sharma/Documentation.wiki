@@ -23,6 +23,9 @@ Main concepts:
 * **Expectations** - are assertions that evaluate to true or false. Basic syntax reads expect(actual).toBe(expected)
 * **Matchers** - are predefined helpers for common assertions. Eg: toBe(expected), toEqual(expected).
 
+### References
+[Jasmine Matchers](https://jasmine.github.io/edge/introduction.html#section-Included_Matchers)
+
 
 
 
@@ -46,6 +49,8 @@ npm install karma-jasmine-html-reporter --save-dev
 npm install karma-typescript --save-dev
 npm install karma-typescript-angular2-transform --save-dev
 npm install karma-chrome-launcher --save-dev
+npm install karma-html-reporter --save-dev
+npm install karma-coverage --save-dev
 
 # Install Jasmine:
 npm install jasmine-core --save-dev
@@ -78,6 +83,24 @@ module.exports = function(config) {
 
     // list of files / patterns to load in the browser
     files: [
+        // Polyfills
+        'node_modules/core-js/client/shim.js',
+        'node_modules/reflect-metadata/Reflect.js',
+
+        // zone.js
+        'node_modules/zone.js/dist/zone.js',
+        'node_modules/zone.js/dist/long-stack-trace-zone.js',
+        'node_modules/zone.js/dist/proxy.js',
+        'node_modules/zone.js/dist/sync-test.js',
+        'node_modules/zone.js/dist/jasmine-patch.js',
+        'node_modules/zone.js/dist/async-test.js',
+        'node_modules/zone.js/dist/fake-async-test.js',
+
+        // RxJs
+        { pattern: 'node_modules/rxjs/**/*.js', included: false, watched: false },
+        { pattern: 'node_modules/rxjs/**/*.js.map', included: false, watched: false },
+
+        // Assets
         { pattern: 'src/app/**/*.+(ts|html)' }
     ],
 
@@ -91,7 +114,7 @@ module.exports = function(config) {
     // preprocess matching files before serving them to the browser
     // available preprocessors: https://npmjs.org/browse/keyword/karma-preprocessor
     preprocessors: {
-        '**/*.ts': ['karma-typescript']
+        '**/*.ts': ['karma-typescript', 'coverage']
     },
 
     karmaTypescriptConfig: {
@@ -106,11 +129,18 @@ module.exports = function(config) {
         }
     },
 
+    // optionally, configure the reporter
+    coverageReporter: {
+        type : 'html',
+        dir : 'coverage/'
+    },
+
 
     // test results reporter to use
     // possible values: 'dots', 'progress'
+    // coverage reporter generates the coverage
     // available reporters: https://npmjs.org/browse/keyword/karma-reporter
-    reporters: ['progress', 'karma-typescript', 'kjhtml'],
+    reporters: ['progress', 'karma-typescript', 'kjhtml', 'coverage'],
 
 
     // web server port
@@ -151,3 +181,37 @@ To run the test, we need to start Karma test runner. By default, Karma will look
 ```Console
 karma start
 ```
+```Console
+karma start --code-coverage
+```
+
+
+
+
+
+## Unit Testing
+This is sometimes also called Isolated testing. It’s the practice of testing small isolated pieces of code. If your test uses some external resource, like the network or a database, it’s not a unit test.
+
+### Setup and teardown
+Sometimes in order to test a feature, we need to perform some setup.
+
+These activities are called setup and teardown (for cleaning up) and Jasmine has a few functions we can use to make this easier:
+* **beforeAll** - This function is called once, before all the specs in `describe` test suite are run.
+* **afterAll** - This function is called once after all the specs in a test suite are finished.
+* **beforeEach** - This function is called before each test specification, `it` function, has been run.
+* **afterEach** - This function is called after each test specification has been run.
+
+### Testing with Mocks & Spies
+Testing with real instances of dependencies causes our test code to know about the inner workings of other classes resulting in tight coupling and brittle code.
+
+The goal is to test pieces of code in isolation without needing to know about the inner workings of their dependencies.
+
+We do this by creating Mocks; we can create Mocks using fake classes, extending existing classes or by using real instances of classes but taking control of them with Spys.
+
+### Angular Test Bed
+The Angular Test Bed (ATB) is a higher level Angular Only testing framework that allows us to easily test behaviours that depend on the Angular Framework.
+* It allows us to test the interaction of a directive or component with it’s template.
+* It allows us to easily test change detection.
+* It allows us to test and use Angulars DI framework.
+* It allows us to test user interaction via clicks & input fields.
+* By using the ATB and fixtures we can inspect the components view through `fixture.debugElement` and also trigger a change detection run by calling `fixture.detectChanges()`.
