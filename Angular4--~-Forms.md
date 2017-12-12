@@ -1,0 +1,191 @@
+## Introduction
+Angular provides two ways to work with forms: `template-driven forms` and `reactive forms`, the latter also sometimes called `model-driven forms`.
+
+The two technologies belong to the `@angular/forms` library and share a common set of form control classes.
+
+### References
+[Reactive Forms Introduction](https://alligator.io/angular/reactive-forms-introduction/)
+
+
+
+
+
+
+
+## Reactive or Model-Driven Forms
+Reactive forms are also referred to as `model-driven` forms.
+
+With reactive forms, you create a tree of Angular form control objects in the component class and bind them to native form control elements in the component template.
+
+With reactive forms, we can listen to form or control changes easily. Each form group or form control exposes a few events which we can subscribe to (e.g. `statusChanges`, `valuesChanges`, etc).
+
+To submit the form, we just need to use the `ngSubmit` directive and add it to the form element.
+
+In a model-driven form to reset the form, we just need to call the function `reset()` in our model.
+
+Reactive forms are synchronous and easy for unit test.
+
+
+### Setup
+In order to use a reactive form in an angular application, we need `npm install @angular/forms` npm package and import the `ReactiveFormsModule` in the application module.
+
+```JavaScript
+import { NgModule } from '@angular/core';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+
+@NgModule({
+	imports: [FormsModule, ReactiveFormsModule]
+	...
+})
+export class AppModule {
+}
+```
+
+
+### Building Blocks
+Angular uses following fundamental block (Essential form classes and directives) to create an angular reactive form:
+* **AbstractControl** - It is the abstract base class for the three concrete form control classes: `FormControl`, `FormGroup`, and `FormArray`. It provides their common behaviours and properties, some of which are observable.
+
+* **FormControl** - It is a class that tracks the value and validity state of an individual form control. It corresponds to an HTML form control such as an input box or selector.
+
+* **FormGroup** - It is a class that tracks the value and validity state of a group of `FormControl` instances. The group properties include its child controls. The top-level form in our component is a `FormGroup`.
+
+* **FormArray** - It is a class that tracks the value and validity state of a numerically indexed array of `FormControl`, `FormGroup`, and `FormArray` instances.
+
+* **FormControlName** - It is a directive used to bind input fields in the HTML template to `FormControl` in a `FormGroup` objects in the component class.
+
+* **FormGroupName** - It is a directive that syncs a nested `FormGroup` to a DOM element.
+
+* **FormArrayName** - It is a directive that syncs a nested `FormArray` to a DOM element.
+
+
+### Form model
+We represent the form as a model composed of instances of `FormGroups` and `FormControls`.
+
+On the form, we must declare `[formGroup]` as a binding, and `formControlName` as a directive with the corresponding Object key name.
+
+#### Validation
+* Validators are rules which an input control has to follow. If the input doesn’t match the rule then the control is said to be invalid.
+* Model-driven forms define validation by customizing the construction of `FormControl` objects in the component.
+* The first parameter of a `FormControl` constructor is the initial value of the control, we’ll leave that as an empty string. The second parameter contains either a single validator if we only want to apply one, or a list of validators if we want to apply multiple validators to a single control.
+* Angular comes with a Validators class that has some common validators built-in.
+    * Validators.required
+    * Validators.minLength(minLen: number)
+    * Validators.maxLength(maxLen: number)
+    * Validators.pattern(regex-pattern: string)
+
+#### Form control state
+The form control instance on our model encapsulates the state of the control itself such as:
+* Dirty & Pristine
+    * `dirty` is `true` if the user has changed the value of the control otherwise, it’s `false`.
+    * The opposite of `dirty` is `pristine`.
+* Touched & Untouched
+    * A control is said to be touched if the user focused on the control and then focused on something else.
+    * `touched` is `true` of the field has been touched by the user, otherwise it’s `false`.
+    * The opposite of `touched` is the property `untouched`.
+* Valid & Invalid
+    * `valid` is `true` if the field doesn’t have any validators or if all the validators are passing.
+
+```HTML
+<!-- registration.html.ts -->
+<form novalidate [formGroup]="myform">
+	<div class="form-group">
+		<label>First Name</label>
+		<input type="text" class="form-control" formControlName="firstName">
+		<div class="form-control-feedback" *ngIf="myform.controls.firstName.errors && (myform.controls.firstName.dirty || myform.controls.firstName.touched)">
+			<p *ngIf="myform.controls.firstName.errors.required">FirstName is required</p>
+			<p *ngIf="myform.controls.firstName.errors.minlength">FirstName must be 5 characters long</p>
+		</div>
+	</div>
+	<div class="form-group">
+		<label>Last Name</label>
+		<input type="text" class="form-control" formControlName="lastName">
+		<div class="form-control-feedback" *ngIf="myform.controls.lastName.errors && (myform.controls.lastName.dirty || myform.controls.lastName.touched)">
+			<p *ngIf="myform.controls.lastName.errors.required">LastName is required</p>
+			<p *ngIf="myform.controls.lastName.errors.minlength">LastName must be 5 characters long</p>
+		</div>
+	</div>
+	<fieldset formGroupName="address">
+		<div class="form-group">
+			<label>Street</label>
+			<input type="text" class="form-control" formControlName="street">
+		</div>
+		<div class="form-group">
+			<label>Zip</label>
+			<input type="text" class="form-control" formControlName="zip">
+		</div>
+		<div class="form-group">
+			<label>City</label>
+			<select class="form-control" formControlName="city">
+				<option value="">Please select a city</option>
+			</select>
+		</div>
+	</fieldset>
+</form>
+<pre>
+	Dirty? {{ myform.controls.firstName.dirty }}
+	Pristine? {{ myform.controls.firstName.pristine }}
+	Touched? {{ myform.controls.firstName.touched }}
+	Valid? {{ myform.controls.firstName.valid }}
+</pre>
+```
+
+```JavaScript
+/* registration.controller.ts */
+import { AbstractControl, FormGroup, FormControl, Validators } from '@angular/forms';
+
+@Component({
+	selector: 'rs-registration',
+	...
+})
+class RegistrationComponent implements OnInit {
+	registerForm: FormGroup;
+
+	constructor(){
+	}
+	ngOnInit(){
+		this.registerForm = new FormGroup({
+			firstName: new FormControl('', [Validators.required, Validators.minLength(5)]),
+			lastName: new FormControl('', [Validators.required, Validators.minLength(5)]),
+			address: new FormGroup({
+				street: new FormControl(),
+				zip: new FormControl(),
+				city: new FormControl(),
+			})
+		});
+	}
+}
+```
+
+
+### FormBuilder
+As mentioned earlier, the creation of our form model looks quite wordy as we have to call `new FormGroup()` and `new FormControl` several times to construct the model. Luckily, we’ve used rather low level APIs and we can use a higher level API that makes this task a bit more pleasant.
+
+Angular has a utility class `FormBuilder` which is like a factory that creates FormGroup’s and FormControl’s for us. You have to inject a `FormBuilder` into the component constructor.
+
+```JavaScript
+/* registration.controller.ts */
+import { FormBuilder, AbstractControl, FormGroup, FormControl, Validators } from '@angular/forms';
+
+@Component({
+	selector: 'rs-registration',
+	...
+})
+export class RegistrationComponent implements OnInit {
+	registerForm: FormGroup;
+
+	constructor(private fb:FormBuilder){
+	}
+	ngOnInit(){
+		this.registerForm = this.fb.group({
+			firstname: ['', [Validators.required, Validators.minLength(5)]],
+			lastname: ['', [Validators.required, Validators.minLength(5)]],
+			address: this.fb.group({
+				street: '',
+				zip: '',
+				city: ''
+			})
+		});
+	}
+}
+```
