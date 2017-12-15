@@ -44,19 +44,17 @@ export class AppModule {
 
 ### Building Blocks
 Angular uses following fundamental block (Essential form classes and directives) to create an angular reactive form:
-* **AbstractControl** - It is the abstract base class for the three concrete form control classes: `FormControl`, `FormGroup`, and `FormArray`. It provides their common behaviours and properties, some of which are observable.
+* **Classes**
+    * **AbstractControl** - It is the base class for the three concrete form control classes: `FormControl`, `FormGroup`, and `FormArray`. It provides their common behaviours, like running validators, calculating status, and resetting state. It also defines the properties that are shared between all sub-classes, like value, valid, and dirty. It shouldn't be instantiated directly.
+    * **FormControl** - It is a class that tracks the value and validity state of an individual form control. It corresponds to an HTML form control such as an input box or selector. When instantiating a FormControl, you can pass in an initial value as the first argument.
+    * **FormGroup** - It is a class that tracks the value and validity state of a group of `FormControl` instances. A FormGroup aggregates the values of each child FormControl into one object, with each control name as the key. It calculates its status by reducing the statuses of its children. When instantiating a FormGroup, pass in a collection of child controls as the first argument. The key for each child will be the name under which it is registered. The top-level form in our component is a `FormGroup`.
+    * **FormArray** - It is a class that tracks the value and validity state of a numerically indexed array of `FormControl`, `FormGroup`, and `FormArray` instances. It calculates its status by reducing the statuses of its children.
 
-* **FormControl** - It is a class that tracks the value and validity state of an individual form control. It corresponds to an HTML form control such as an input box or selector.
-
-* **FormGroup** - It is a class that tracks the value and validity state of a group of `FormControl` instances. The group properties include its child controls. The top-level form in our component is a `FormGroup`.
-
-* **FormArray** - It is a class that tracks the value and validity state of a numerically indexed array of `FormControl`, `FormGroup`, and `FormArray` instances.
-
-* **FormControlName** - It is a directive used to bind input fields in the HTML template to `FormControl` in a `FormGroup` objects in the component class.
-
-* **FormGroupName** - It is a directive that syncs a nested `FormGroup` to a DOM element.
-
-* **FormArrayName** - It is a directive that syncs a nested `FormArray` to a DOM element.
+* **Directives**
+    * **[formGroup]** - Binds an existing FormGroup to a DOM element.
+    * **formControlName** - Syncs a FormControl in an existing FormGroup to a form control element by name.
+    * **formGroupName** - Syncs a nested FormGroup to a DOM element.
+    * **formArrayName** - Syncs a nested FormArray to a DOM element.
 
 
 ### Form model
