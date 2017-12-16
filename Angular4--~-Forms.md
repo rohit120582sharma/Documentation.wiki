@@ -10,6 +10,15 @@ The two technologies belong to the `@angular/forms` library and share a common s
 
 
 
+## Template-Driven Forms
+When we apply `ngModel` directive on a input field, Angular will create a FormControl object and associate it with the input field under the hood. If `ngModel` is used within a form tag, we need to set `name` attribute as well on input field to distinguish it from other control objects.
+
+In Angular, we have one directive called `ngForm` which creates a top-level `FormGroup` instance and binds it to a form to track aggregate form value and validation status. If we have not set this directive on the form element in the template, Angular will apply it automatically under the hood. The `ngForm` directive exposes an output property `ngSubmit` which is used to handle a submit event of a form.
+
+In Angular, we have `ngModelGroup` directive which creates and binds a `FormGroup` instance to a DOM element.
+
+
+
 
 
 ## Reactive or Model-Driven Forms
