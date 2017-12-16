@@ -71,7 +71,7 @@ Validators are rules which an input control has to follow. If the input doesn’
 
 When building a reactive form, we don't use HTML 5 attributes on input element in the template for validation. Instead, we assign validators when creating a `FormControl` object.
 
-A validator is a function that processes a FormControl or collection of controls and returns a map of errors. A null map means that validation has passed.
+A validator is a function that processes a `FormControl` or collection of controls and returns a map of errors. A null map means that validation has passed.
 
 The first parameter of a `FormControl` constructor is the initial value of the control, we’ll leave that as an empty string. The second parameter contains either a single validator if we only want to apply one, or a list of validators if we want to apply multiple validators to a single control.
 
@@ -173,7 +173,7 @@ Angular has a utility class `FormBuilder` which is like a factory that creates F
 
 ```JavaScript
 /* registration.controller.ts */
-import { FormBuilder, AbstractControl, FormGroup, FormControl, Validators } from '@angular/forms';
+import { FormBuilder, AbstractControl, FormGroup, FormControl, FormArray, Validators } from '@angular/forms';
 
 @Component({
 	selector: 'rs-registration',
@@ -189,10 +189,11 @@ export class RegistrationComponent implements OnInit {
 			firstname: ['', [Validators.required, Validators.minLength(5)]],
 			lastname: ['', [Validators.required, Validators.minLength(5)]],
 			address: this.fb.group({
-				street: '',
-				zip: '',
-				city: ''
-			})
+				street: [],
+				zip: [],
+				city: []
+			}),
+			topics: this.fb.array([])
 		});
 	}
 }
