@@ -43,36 +43,46 @@ export class AppModule {
 
 
 ### Building Blocks
-Angular uses following fundamental block (Essential form classes and directives) to create an angular reactive form:
-* **Classes**
-    * **AbstractControl** - It is the base class for the three concrete form control classes: `FormControl`, `FormGroup`, and `FormArray`. It provides their common behaviours, like running validators, calculating status, and resetting state. It also defines the properties that are shared between all sub-classes, like value, valid, and dirty. It shouldn't be instantiated directly.
-    * **FormControl** - It is a class that tracks the value and validity state of an individual form control. It corresponds to an HTML form control such as an input box or selector. When instantiating a FormControl, you can pass in an initial value as the first argument.
-    * **FormGroup** - It is a class that tracks the value and validity state of a group of `FormControl` instances. A FormGroup aggregates the values of each child FormControl into one object, with each control name as the key. It calculates its status by reducing the statuses of its children. When instantiating a FormGroup, pass in a collection of child controls as the first argument. The key for each child will be the name under which it is registered. The top-level form in our component is a `FormGroup`.
-    * **FormArray** - It is a class that tracks the value and validity state of a numerically indexed array of `FormControl`, `FormGroup`, and `FormArray` instances. It calculates its status by reducing the statuses of its children.
-
-* **Directives**
-    * **[formGroup]** - Binds an existing FormGroup to a DOM element.
-    * **formControlName** - Syncs a FormControl in an existing FormGroup to a form control element by name.
-    * **formGroupName** - Syncs a nested FormGroup to a DOM element.
-    * **formArrayName** - Syncs a nested FormArray to a DOM element.
-
-
-### Form model
 We represent the form as a model composed of instances of `FormGroups` and `FormControls`.
 
 On the form, we must declare `[formGroup]` as a binding, and `formControlName` as a directive with the corresponding Object key name.
 
-#### Validation
-* Validators are rules which an input control has to follow. If the input doesn’t match the rule then the control is said to be invalid.
-* Model-driven forms define validation by customizing the construction of `FormControl` objects in the component.
-* The first parameter of a `FormControl` constructor is the initial value of the control, we’ll leave that as an empty string. The second parameter contains either a single validator if we only want to apply one, or a list of validators if we want to apply multiple validators to a single control.
-* Angular comes with a Validators class that has some common validators built-in.
-    * Validators.required
-    * Validators.minLength(minLen: number)
-    * Validators.maxLength(maxLen: number)
-    * Validators.pattern(regex-pattern: string)
+Angular uses following fundamental block (Essential form classes and directives) to create an angular reactive form:
+* **Classes**
+    * **AbstractControl** - It is the base class for the three concrete form control classes: `FormControl`, `FormGroup`, and `FormArray`. It provides their common behaviours, like running validators, calculating status, and resetting state. It also defines the properties that are shared between all sub-classes, like value, valid, and dirty. It shouldn't be instantiated directly.
+    * **FormControl** - It is a class that tracks the value and validity state of an individual form control. It corresponds to an HTML form control such as an input box or selector. When instantiating a `FormControl`, you can pass in an initial value as the first argument. With this class, we can check following properties on control:
+        * value
+        * touched / untouched
+        * dirty / pristine
+        * valid / invalid
+        * errors
+    * **FormGroup** - It is a class that tracks the value and validity state of a group of `FormControl` instances. A `FormGroup` aggregates the values of each child `FormControl` into one object, with each control name as the key. When instantiating a `FormGroup`, pass in a collection of child controls as the first argument. The key for each child will be the name under which it is registered. The top-level form in our component is a `FormGroup`. `FormGroup` class also have same properties like `FormControl`.
+    * **FormArray** - It is a class that tracks the value and validity state of a numerically indexed array of `FormControl`, `FormGroup`, and `FormArray` instances. It calculates its status by reducing the statuses of its children.
 
-#### Form control state
+* **Directives**
+    * **[formGroup]** - Binds an existing `FormGroup` to a DOM element.
+    * **formControlName** - Syncs a `FormControl` in an existing `FormGroup` to a form control element by name.
+    * **formGroupName** - Syncs a nested `FormGroup` to a DOM element.
+    * **formArrayName** - Syncs a nested `FormArray` to a DOM element.
+
+
+### Validators
+Validators are rules which an input control has to follow. If the input doesn’t match the rule then the control is said to be invalid.
+
+When building a reactive form, we don't use HTML 5 attributes on input element in the template for validation. Instead, we assign validators when creating a `FormControl` object.
+
+A validator is a function that processes a FormControl or collection of controls and returns a map of errors. A null map means that validation has passed.
+
+The first parameter of a `FormControl` constructor is the initial value of the control, we’ll leave that as an empty string. The second parameter contains either a single validator if we only want to apply one, or a list of validators if we want to apply multiple validators to a single control.
+
+Angular comes with a Validators class that has some static methods (validators) built-in.
+* `Validators.required`
+* `Validators.minLength(minLen: number)`
+* `Validators.maxLength(maxLen: number)`
+* `Validators.pattern(regex-pattern: string)`
+
+
+### Form control state
 The form control instance on our model encapsulates the state of the control itself such as:
 * Dirty & Pristine
     * `dirty` is `true` if the user has changed the value of the control otherwise, it’s `false`.
