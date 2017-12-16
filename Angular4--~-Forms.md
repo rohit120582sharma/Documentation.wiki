@@ -100,7 +100,7 @@ The form control instance on our model encapsulates the state of the control its
 	<div class="form-group">
 		<label>First Name</label>
 		<input type="text" class="form-control" formControlName="firstName">
-		<div class="form-control-feedback" *ngIf="myform.controls.firstName.errors && (myform.controls.firstName.dirty || myform.controls.firstName.touched)">
+		<div class="form-control-feedback" *ngIf="myform.controls.firstName.touched && myform.controls.firstName.invalid">
 			<p *ngIf="myform.controls.firstName.errors.required">FirstName is required</p>
 			<p *ngIf="myform.controls.firstName.errors.minlength">FirstName must be 5 characters long</p>
 		</div>
@@ -108,7 +108,7 @@ The form control instance on our model encapsulates the state of the control its
 	<div class="form-group">
 		<label>Last Name</label>
 		<input type="text" class="form-control" formControlName="lastName">
-		<div class="form-control-feedback" *ngIf="myform.controls.lastName.errors && (myform.controls.lastName.dirty || myform.controls.lastName.touched)">
+		<div class="form-control-feedback" *ngIf="myform.get('lastName').touched && myform.get('lastName').invalid">
 			<p *ngIf="myform.controls.lastName.errors.required">LastName is required</p>
 			<p *ngIf="myform.controls.lastName.errors.minlength">LastName must be 5 characters long</p>
 		</div>
