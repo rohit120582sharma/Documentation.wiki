@@ -230,7 +230,12 @@ import {AuthService} from "./auth.service";
 
 @Component({
 	selector: 'app-login',
-	template: `<a [hidden]="needsLogin()">Login</a>`
+	template: `
+		<a>
+			<span *ngIf="needsLogin()">Login</span>
+			<span *ngIf="!needsLogin()">Logout</span>
+		</a>
+	`
 })
 export class LoginComponent {
 	constructor(private auth: AuthService) {
@@ -342,16 +347,23 @@ beforeEach(() => {
 });
 
 it('login button hidden when the user is authenticated', () => {
-	// When Angular first loads
-	// no change detection has been triggered
-	//and therefore the view doesn’t show either the Login or Logout text.
+	// To being with Angular has not done any change detection so the content is blank.
 	expect(el.nativeElement.textContent.trim()).toBe('');
 
 	// Once we trigger a change detection run; Angular checks property bindings and update view.
+	// And assert with updated view
 	fixture.detectChanges();
-
-	// Assert with updated view
 	expect(el.nativeElement.textContent.trim()).toBe('Login');
+
+	// Change the authetication state to true
+	// The label is still Login!
+	spyOn(authService, 'isAuthenticated').and.returnValue(true);
+	expect(el.nativeElement.textContent.trim()).toBe('Login');
+
+	// We need changeDetection to run and for angular to update the template.
+	// Now the label is Logout
+	fixture.detectChanges();
+	expect(el.nativeElement.textContent.trim()).toBe('Logout');
 });
 ```
 
