@@ -189,17 +189,17 @@ karma start --code-coverage
 
 
 
-## Unit Testing
-This is sometimes also called Isolated testing. It’s the practice of testing small isolated pieces of code. If your test uses some external resource, like the network or a database, it’s not a unit test.
+## Testing
+Unit testing is also called Isolated testing. It’s the practice of testing small isolated pieces of code. If your test uses some external resource, like the network or a database, it’s not a unit test.
+
 
 ### Setup and teardown
-Sometimes in order to test a feature, we need to perform some setup.
-
-These activities are called setup and teardown (for cleaning up) and Jasmine has a few functions we can use to make this easier:
+Sometimes in order to test a feature, we need to perform some setup. These activities are called setup and teardown (for cleaning up) and Jasmine has a few functions we can use to make this easier:
 * **beforeAll** - This function is called once, before all the specs in `describe` test suite are run.
 * **afterAll** - This function is called once after all the specs in a test suite are finished.
 * **beforeEach** - This function is called before each test specification, `it` function, has been run.
 * **afterEach** - This function is called after each test specification has been run.
+
 
 ### Testing with Mocks & Spies
 Testing with real instances of dependencies causes our test code to know about the inner workings of other classes resulting in tight coupling and brittle code.
@@ -208,6 +208,71 @@ The goal is to test pieces of code in isolation without needing to know about th
 
 We do this by creating Mocks; we can create Mocks using fake classes, extending existing classes or by using real instances of classes but taking control of them with Spys.
 
+There are two ways to create a spy in Jasmine:
+* **spyOn()**
+    * A Spy is a feature of Jasmine which lets you take an existing class, function, object and mock it in such a way that you can control what gets returned from functions.
+    * It can only be used when the method already exists on the object
+* **createSpy()**
+    * It will return a brand new function
+
+```JavaScript
+/*auth.service.ts*/
+export class AuthService {
+	isAuthenticated(): boolean {
+		return !!localStorage.getItem('token');
+	}
+}
+
+
+/*login.component.ts*/
+import {Component} from '@angular/core';
+import {AuthService} from "./auth.service";
+
+@Component({
+	selector: 'app-login',
+	template: `<a [hidden]="needsLogin()">Login</a>`
+})
+export class LoginComponent {
+	constructor(private auth: AuthService) {
+	}
+	needsLogin() {
+		return !this.auth.isAuthenticated();
+	}
+}
+
+
+/*login.component.spec.ts*/
+import {LoginComponent} from './login.component';
+import {AuthService} from "./auth.service";
+
+describe('Component: Login', () => {
+	let component: LoginComponent;
+	let service: AuthService;
+	let spy: any;
+
+	beforeEach(()=>{
+		service = new AuthService();
+		component = new LoginComponent(service);
+	});
+	afterEach(()=>{
+		service = null;
+		component = null;
+	});
+
+	it('canLogin returns false when the user is not authenticated', ()=>{
+		spy = spyOn(service, 'isAuthenticated').and.returnValue(false);
+		expect(component.needsLogin()).toBeTruthy();
+		expect(spy).toHaveBeenCalled();
+	});
+	it('canLogin returns false when the user is not authenticated', ()=>{
+		spy = spyOn(service, 'isAuthenticated').and.returnValue(true); 
+		expect(component.needsLogin()).toBeFalsy();
+		expect(spy).toHaveBeenCalled();
+	});
+});
+```
+
+
 ### Angular Test Bed
 The Angular Test Bed (ATB) is a higher level Angular Only testing framework that allows us to easily test behaviours that depend on the Angular Framework.
 * It allows us to test the interaction of a directive or component with it’s template.
@@ -215,3 +280,131 @@ The Angular Test Bed (ATB) is a higher level Angular Only testing framework that
 * It allows us to test and use Angulars DI framework.
 * It allows us to test user interaction via clicks & input fields.
 * By using the ATB and fixtures we can inspect the components view through `fixture.debugElement` and also trigger a change detection run by calling `fixture.detectChanges()`.
+
+#### Configuring
+We configure a testing module using the `TestBed` class. This creates a test Angular Module which we can use to instantiate components, perform dependency injection and so on.
+```JavaScript
+import { BrowserDynamicTestingModule, platformBrowserDynamicTesting } from '@angular/platform-browser-dynamic/testing';
+import { TestBed, ComponentFixture } from '@angular/core/testing';
+import { DebugElement } from '@angular/core';
+import { By } from '@angular/platform-browser';
+
+import { LoginComponent } from './login.component';
+import { AuthService } from './auth.service';
+
+describe('Component: Login', () => {
+	let environment:any;
+	let component:LoginComponent;
+	let fixture:ComponentFixture<LoginComponent>;
+	let authService:AuthService;
+	let el: DebugElement;
+
+	beforeAll(()=>{
+		environment = TestBed.initTestEnvironment(BrowserDynamicTestingModule, platformBrowserDynamicTesting());
+	});
+	beforeEach(() => {
+		environment
+			.configureTestingModule({
+				declarations: [LoginComponent],
+				providers: [AuthService]
+			});
+	});
+});
+```
+
+#### Fixtures and DI
+* Once the ATB is setup we can then use it to instantiate components and resolve dependencies.
+* A `fixture` is a wrapper for a component and it’s template.
+* We create an instance of a component fixture through the TestBed, this injects the AuthService into the component constructor.
+* We can find the actual component from the `componentInstance` on the `fixture`.
+* We can get resolve dependencies using the TestBed injector by using the `get` function.
+```JavaScript
+beforeEach(() => {
+	// create component and test fixture
+	fixture = TestBed.createComponent(LoginComponent);
+
+	// get test component from the fixture
+	component = fixture.componentInstance;
+
+	// UserService provided to the TestBed
+	authService = TestBed.get(AuthService);
+});
+```
+
+#### Change Detection
+* By using the ATB and `fixtures` we can inspect the components view through `fixture.debugElement` and also trigger a change detection run by calling `fixture.detectChanges()` in order to update the view.
+* A DebugElement is a wrapper to the low level DOM element that represents the components view, via the `fixture.debugElement` property.
+* We can get references to other child nodes by querying this `debugElement` with a `By` class.
+```JavaScript
+beforeEach(() => {
+	// get the "a" element by CSS selector (e.g., by class name)
+	el = fixture.debugElement.query(By.css('a'));
+});
+
+it('login button hidden when the user is authenticated', () => {
+	// When Angular first loads
+	// no change detection has been triggered
+	//and therefore the view doesn’t show either the Login or Logout text.
+	expect(el.nativeElement.textContent.trim()).toBe('');
+
+	// Once we trigger a change detection run; Angular checks property bindings and update view.
+	fixture.detectChanges();
+
+	// Assert with updated view
+	expect(el.nativeElement.textContent.trim()).toBe('Login');
+});
+```
+
+
+
+
+
+### Testing Asynchronous Code
+There are a few ways we can handle asynchronous code in our tests, one is the Jasmine way and two are Angular specific.
+
+#### Jasmines done function
+* The jasmine `done` function and spy callbacks. We attach specific callbacks to spies so we know when promises are resolves, we add our test code to those callbacks and then we call the `done` function. This works but means we need to know about all the promises in our application and be able to hook into them.
+
+#### async and whenStable
+* We can use the Angular `async` and `whenStable` functions, we don’t need to track the promises ourselves but we still need to lay our code out via callback functions which can be hard to read.
+* We wrap our test spec function in another function called `async`.
+* This `async` function executes the code inside it’s body in a special async test zone. This intercepts and keeps track of all promises created in it’s body.
+* Only when all of those pending promises have been resolved does it then resolves the promise returned from `whenStable`.
+
+```JavaScript
+import {TestBed, ComponentFixture, async, whenStable, fakeAsync, tick} from '@angular/core/testing';
+...
+it('Button label via async() and whenStable()', async(() => { 
+	fixture.detectChanges();
+	expect(el.nativeElement.textContent.trim()).toBe('Login');
+	spyOn(authService, 'isAuthenticated').and.returnValue(Promise.resolve(true));
+	fixture.whenStable().then(() => { 
+		fixture.detectChanges();
+		expect(el.nativeElement.textContent.trim()).toBe('Logout');
+	});
+	component.ngOnInit();
+}));
+```
+
+#### fakeAsync and tick
+* We can use the Angular `fakeAsync` and `tick` functions, this additionally lets us lay out our async test code as if it were synchronous.
+* Like `async` we wrap the test spec function in a function called `fakeAsync`. The `fakeAsync` function executes the code inside it’s body in a special fake async test zone.
+* We call `tick()` when there are pending asynchronous activities we want to complete. The `tick()` function blocks execution and simulates the passage of time until all pending asynchronous activities complete.
+* `fakeAsync` does have some drawbacks, it doesn’t track XHR requests for instance.
+
+```JavaScript
+import {TestBed, ComponentFixture, async, whenStable, fakeAsync, tick} from '@angular/core/testing';
+...
+it('Button label via fakeAsync() and tick()', fakeAsync(() => { 
+	expect(el.nativeElement.textContent.trim()).toBe('');
+	fixture.detectChanges();
+	expect(el.nativeElement.textContent.trim()).toBe('Login');
+
+	spyOn(authService, 'isAuthenticated').and.returnValue(Promise.resolve(true));
+	component.ngOnInit();
+
+	tick();
+	fixture.detectChanges();
+	expect(el.nativeElement.textContent.trim()).toBe('Logout');
+}));
+```
