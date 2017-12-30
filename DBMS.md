@@ -11,8 +11,7 @@
     * Oracle, MySql, Microsoft SQL servers are popular Database Management Systems.
 
 ### References
-* [https://medium.com/@fay_jai/what-is-the-javascript-event-loop-98707ed20a90](https://medium.com/@fay_jai/what-is-the-javascript-event-loop-98707ed20a90)
-* [https://www.youtube.com/watch?v=8aGhZQkoFbQ](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
+* [DBMS Tutorials](https://www.youtube.com/watch?v=1057YmExS-I&list=PLEbnTDJUr_Ic_9b4PcKmlae41cyxEefot&index=1)
 
 
 
