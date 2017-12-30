@@ -1,41 +1,143 @@
-	+ Introduction
-		+ Data - A fact which can be stored
-		+ Database - A collection of relative data
-		+ DBMS - A set of programs to create and manipuate a database
+# Introduction
+* **Data**
+    * A fact which can be stored
+* **Database**
+    * A collection of relative data. A logically coherent collection of data with some inherent meaning.
+    * It represents some aspect of the real world, called the universe of discourse.
+* **DBMS**
+    * A software tool to organize (create, retrieve, update and manage) data in a database. In other words, a set of programs to create and manipulate a database.
+    * It is an interface between user and database.
+    * It is a software through which we can execute SQL queries.
+    * Oracle, MySql, Microsoft SQL servers are popular Database Management Systems.
+
+### References
+* [https://medium.com/@fay_jai/what-is-the-javascript-event-loop-98707ed20a90](https://medium.com/@fay_jai/what-is-the-javascript-event-loop-98707ed20a90)
+* [https://www.youtube.com/watch?v=8aGhZQkoFbQ](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
 
 
-	+ Data Model
-		+ It is a representation of data.
-		+ There are different types of model:
-			+ Entity Relationship Model (ER Model)
-				+ It's a high-level view of your data as diagram
-			+ Relation Model
-				+ It's a representational view in a table format specially for database designer/programmers
-			+ Logical Model
-				+ It describes data structure, types, and constrains
 
 
-	+ Entity Relationship Model
-		+ Entity
-			+ It is a thing or object in real world. Any noun is represented as Entity like Person, Student etc.
-		+ Attributes
-			+ It a property of an entity
-			+ They are used to describe a entity or relationship even better. The more attributes we have, the more description about a entity.
-			+ There are different types of attributes
-				+ Simple vs Composite attributes
-					+ Simple cannot be devided further. It is also called Atomic attribute. Composite is just opposite.
-				+ Single valued vs Multi valued attributes
-				+ Stored vs Derived attributes
-				+ Complex attributes
-		+ Relationship
-			+ It is an association of one or more entities. Any verb is represented as Relationship like `A [Person] {owns} a [Car]`, `An [Employee] {works for} a [Department]` etc.
-			+ Relationship has some characteristics
-				+ Degree
-					+ How many entities are participating in each relationship is called Degree like Binary Degree, Tirnary Degree
-				+ Cardinality-Ratio
-					+ Maximum number of relationships in which each entity can paticipate
-				+ Participation/Existence
-					+ It is also called Minimum-Cardinality-Ratio
-					+ Minimum number of relationships in which each entity can paticipate
-					+ Both Cardinality-Ratio & Minimum-Cardinality-Ratio are structural-constaints
-					+ Minimum-Cardinality-Ratio is also a existence-constaints
+
+
+
+
+# DBMS
+Database systems are meant to handle a large collection of information. Management of data involves both defining structures for storage of information and providing mechanisms that can do the manipulation of those stored information. Moreover, the database system must ensure the safety of the information stored, despite system crashes or attempts at unauthorized access.
+
+
+### Advantages of DBMS
+* **Data independence -** Application programs should be as free or independent as possible from details of data representation and storage. DBMS can supply an abstract view of the data for insulating application code from such facts.
+* **Efficient data access -** DBMS utilizes a mixture of sophisticated concepts and techniques for storing and retrieving data competently and this feature becomes important in cases where the data is stored on external storage devices.
+* **Data integrity and security -** If data is accessed through the DBMS, the DBMS can enforce integrity constraints on the data.
+* **Data administration -** When several users share the data, integrating the administration of data can offer major improvements. Experienced professionals understand the nature of the data being managed and can be responsible for organizing the data representation to reduce redundancy and make the data to retrieve efficiently.
+
+
+### DBMS Functions
+* **Defining a database -** It involves specifying the structures, the data types, and constraints of the data to be stored in the database.
+* **Constructing a database -** It means storing the data on some storage medium that is controlled by the DBMS.
+* **Manipulating a database -** It includes functions such as retrieving data from the database and updating the database.
+* **Sharing a database -** It allows multiple users and programs to access the database simultaneously.
+* **Protecting and maintaining a database**
+
+
+### DBMS Schema
+A schema can be defined as the design of a database. The overall description of the database is called the database schema. A database schema is the skeleton structure that represents the logical view of the entire database. It defines how the data is organized and how the relations among them are associated. It formulates all the constraints that are to be applied to the data. It contains a descriptive detail of the database, which can be depicted by means of schema diagrams. It is designed when the database doesn't exist at all. A database schema does not contain any data or information.
+
+
+### DBMS Instance
+A database instance is a state of operational database with data at any given time. It contains a snapshot of the database. Database instances tend to change with time. A DBMS ensures that its every instance (state) is in a valid state, by diligently following all the validations, constraints, and conditions that the database designers have imposed.
+
+
+### DBMS Catalog
+Contains the complete definition or description of the database structure and constraints. The information stored in the DBMS catalog is called `meta-data`.
+
+
+### DBMS Languages
+* **DDL -** The language by which database-schema is defined is called DDL(Data Definition Language). Consistency constraints which should be satisfied by data values stored in the database can be specified by DDL.
+* **DML -** The language by which users manipulate or access data stored in database is called DML(Data Manipulation Language).
+
+
+
+
+
+
+
+
+# Data Model
+It is a representation of data. There are different types of model:
+* **Entity-Relationship Model (ER Model) -** It's a high-level or conceptual view of your data as a diagram. It is mainly used in the requirement analysis phase.
+* **Relational Model -** It's a representational or implementation view in a table format specially for database designer/programmers.
+* **Low-Level or Physical Model -** It's a low-level view of your data that how it will be stored in hard-disk. It is stored as per data structure, data types, and their constraints.
+
+
+
+## Entity-Relationship Model
+### Entity
+It is a thing or object in real world. Any noun is represented as an entity like Person, Student etc.
+
+![Entity Types](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ER-entity-types..png)
+
+There are different types of entities:
+* Strong entity
+    * If an entity is having key attributes to identify uniquely than such an entity is called a strong entity.
+* Weak entity
+    * If an entity is not having any key attributes to identify uniquely than such an entity is called a weak entity.
+    * To overcome a unique identity problem, every weak entity has to be related to a strong entity through a relationship which is called `Identifying Relationship`. This relationship is mandatory.
+
+
+### Attribute
+It is a property of an entity. An entity is represented by a set of attributes, that is descriptive properties possessed by all members of an entity set. They are used to describe an entity or relationship even better. The more attributes we have, the more description of an entity.
+
+![Attributes](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ER-attributes.png)
+
+There are different types of attributes:
+* Simple vs Composite attributes
+    * Simple cannot be divided further. It is also called `Atomic` attribute. Composite is just opposite.
+* Single-valued vs Multi-valued attributes
+* Stored vs Derived attributes
+* Complex attributes
+
+
+### Relationship
+A relationship type is a set of associations between one or more participating entity types. Each relationship type is given a name that describes its function. Any verb is represented as relationship like `A [Person] <owns> a [Car]`, `An [Employee] <works for> a [Department]` etc.
+
+![Relationship](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ER-relationship.png)
+
+Relationship has some characteristics:
+* Degree
+    * How many entities are participating in each relationship is called degree like `Binary Degree`, `Ternary Degree` etc.
+* Cardinality-Ratio
+    * Maximum number of relationships in which each entity can participate
+* Participation/Existence
+    * It is also called Minimum-Cardinality-Ratio.
+    * Minimum number of relationships in which each entity can participate.
+    * Both Cardinality-Ratio & Minimum-Cardinality-Ratio are structural-constraints.
+    * Minimum-Cardinality-Ratio is also an existence-constraint.
+
+There are four types of relationships:
+* One-to-one
+    * When only a single instance of an entity is associated with the relationship, it is termed as ‘1:1’.
+* One-to-many
+    * When more than one instance of an entity is related and linked with a relationship, it is termed as ‘1:N’.
+* Many-to-many
+    * When more than one instance of an entity on the left and more than one instance of an entity on the right can be linked with the relationship, then it is termed as N:N relationship.
+
+
+
+## Relational Model
+The Relational model is the primary data model, which is used widely around the world for data storage and processing. This model is simple and it has all the properties and capabilities required to process data with storage efficiency.
+
+In the Relational model, relations are saved in the format of `Tables`. This format stores the relation among entities. The smallest unit of information in a database is called a `field`. Fields are grouped together to form `records`. Records are then grouped together to form `tables`.
+
+The tables for a relational database are linked to each other through the use of `keys`. Each table may have one `primary key` and any number of `foreign keys`. A `foreign key` is simply a `primary key` from one table that has been placed in another table.
+
+![Relational Model](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/relational-model.jpg)
+
+Every relation has some conditions that must hold for it to be a valid relation. These conditions are called `Relational Integrity Constraints`. There are three main integrity constraints:
+* Key constraints
+    * There must be at least one minimal subset of attributes in the relation, which can identify a tuple uniquely. In a relation with a key attribute, no two tuples can have identical values for key attributes.
+* Domain constraints
+    * Attributes have specific values in a real-world scenario. For example, age can only be a positive integer.
+* Referential integrity constraints
+    * Referential integrity constraints work on the concept of Foreign Keys. Referential integrity constraint states that if a relation refers to a key attribute of a different or same relation, then that key element must exist. Also rows cannot be deleted, which are used by other records.
+
