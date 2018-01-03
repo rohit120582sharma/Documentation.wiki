@@ -20,18 +20,18 @@
 
 
 
-# DBMS
+# DBMS Features
 Database systems are meant to handle a large collection of information. Management of data involves both defining structures for storage of information and providing mechanisms that can do the manipulation of those stored information. Moreover, the database system must ensure the safety of the information stored, despite system crashes or attempts at unauthorized access.
 
 
-### Advantages of DBMS
+#### Advantages of DBMS
 * **Data independence -** Application programs should be as free or independent as possible from details of data representation and storage. DBMS can supply an abstract view of the data for insulating application code from such facts.
 * **Efficient data access -** DBMS utilizes a mixture of sophisticated concepts and techniques for storing and retrieving data competently and this feature becomes important in cases where the data is stored on external storage devices.
 * **Data integrity and security -** If data is accessed through the DBMS, the DBMS can enforce integrity constraints on the data.
 * **Data administration -** When several users share the data, integrating the administration of data can offer major improvements. Experienced professionals understand the nature of the data being managed and can be responsible for organizing the data representation to reduce redundancy and make the data to retrieve efficiently.
 
 
-### DBMS Functions
+#### DBMS Functions
 * **Defining a database -** It involves specifying the structures, the data types, and constraints of the data to be stored in the database.
 * **Constructing a database -** It means storing the data on some storage medium that is controlled by the DBMS.
 * **Manipulating a database -** It includes functions such as retrieving data from the database and updating the database.
@@ -39,19 +39,19 @@ Database systems are meant to handle a large collection of information. Manageme
 * **Protecting and maintaining a database**
 
 
-### DBMS Schema
+#### DBMS Schema
 A schema can be defined as the design of a database. The overall description of the database is called the database schema. A database schema is the skeleton structure that represents the logical view of the entire database. It defines how the data is organized and how the relations among them are associated. It formulates all the constraints that are to be applied to the data. It contains a descriptive detail of the database, which can be depicted by means of schema diagrams. It is designed when the database doesn't exist at all. A database schema does not contain any data or information.
 
 
-### DBMS Instance
+#### DBMS Instance
 A database instance is a state of operational database with data at any given time. It contains a snapshot of the database. Database instances tend to change with time. A DBMS ensures that its every instance (state) is in a valid state, by diligently following all the validations, constraints, and conditions that the database designers have imposed.
 
 
-### DBMS Catalog
+#### DBMS Catalog
 Contains the complete definition or description of the database structure and constraints. The information stored in the DBMS catalog is called `meta-data`.
 
 
-### DBMS Languages
+#### DBMS Languages
 * **DDL -** The language by which database-schema is defined is called DDL(Data Definition Language). Consistency constraints which should be satisfied by data values stored in the database can be specified by DDL.
 * **DML -** The language by which users manipulate or access data stored in database is called DML(Data Manipulation Language).
 
@@ -71,6 +71,8 @@ It is a representation of data. There are different types of model:
 
 
 ## Entity-Relationship Model
+In software design, the way UML diagrams play the role; In database design, ER diagrams play the same role. There are various things in ER diagram:
+
 ### Entity
 It is a thing or object in real world. Any noun is represented as an entity like Person, Student etc.
 
@@ -85,7 +87,7 @@ There are different types of entities:
 
 
 ### Attribute
-It is a property of an entity. An entity is represented by a set of attributes, that is descriptive properties possessed by all members of an entity set. They are used to describe an entity or relationship even better. The more attributes we have, the more description of an entity.
+It is a property of an entity. An entity is represented by a set of attributes, that is descriptive properties possessed by all members of an entity set. They are used to describe an entity or a relationship even better. The more attributes we have, the more description of an entity or a relation.
 
 ![Attributes](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ER-attributes.png)
 
@@ -95,10 +97,11 @@ There are different types of attributes:
 * Single-valued vs Multi-valued attributes
 * Stored vs Derived attributes
 * Complex attributes
+    * It is a Composite attribute as well as Multi-values attribute.
 
 
 ### Relationship
-A relationship type is a set of associations between one or more participating entity types. Each relationship type is given a name that describes its function. Any verb is represented as relationship like `A [Person] <owns> a [Car]`, `An [Employee] <works for> a [Department]` etc.
+A relationship is a set of associations between one or more entity types. Each relationship is given a name that describes its function. Any verb is represented as relationship like `A [Person] <owns> a [Car]`, `An [Employee] <works for> a [Department]` etc.
 
 ![Relationship](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ER-relationship.png)
 
@@ -126,9 +129,21 @@ There are four types of relationships:
 ## Relational Model
 The Relational model is the primary data model, which is used widely around the world for data storage and processing. This model is simple and it has all the properties and capabilities required to process data with storage efficiency.
 
+#### Table
 In the Relational model, relations are saved in the format of `Tables`. This format stores the relation among entities. The smallest unit of information in a database is called a `field`. Fields are grouped together to form `records`. Records are then grouped together to form `tables`.
 
+#### Key
+A key is a way to identify just one particular record in any table and it's created typically as one column that will contain a guaranteed unique value for each record/row. This column is referred to as your **`primary key`** for this table. If a `primary key` is a system/database generated value, it is referred to as a `synthetic key` or a `surrogate key`.
+
+When one value does not uniquely identify a row, but two values do, where we'd combine two column values to create unique primary key which is called **`composite key`**. Now, it's true, it might sometimes be more useful or even just more convenient to generate a `surrogate primary key` column anyway. But composite keys can be a useful technique and you will run into them from time to time. One place you will see them later on is they're used when we're joining tables together to create many to many relationships.
+
+#### Relationship
 The tables for a relational database are linked to each other through the use of `keys`. Each table may have one `primary key` and any number of `foreign keys`. A `foreign key` is simply a `primary key` from one table that has been placed in another table.
+
+#### Transaction
+A transaction is a combined unit of work. On a computing system, a classic example of transactions is a banking system. Imagine that you log on to your bank's website and you want to transfer $2,000 from one of your accounts to another. Now that's going to require two updates to this data, one to subtract $2,000 from the savings account and the other to add $2,000 to the checking account. Either both of these things happen or neither of them do, and the first change will be reversed instantly by the database if any part of the transaction fails.
+
+Now there's a common acronym that you'll come across when working with transactions in a database, ACID, A-C-I-D. A transaction must be atomic, consistent, isolated, and durable.
 
 ![Relational Model](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/relational-model.jpg)
 
