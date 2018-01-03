@@ -11,7 +11,9 @@
     * Oracle, MySql, Microsoft SQL servers are popular Database Management Systems.
 
 ### References
-* [DBMS Tutorials](https://www.youtube.com/watch?v=1057YmExS-I&list=PLEbnTDJUr_Ic_9b4PcKmlae41cyxEefot&index=1)
+* [Youtube - DBMS tutorials](https://www.youtube.com/watch?v=1057YmExS-I&list=PLEbnTDJUr_Ic_9b4PcKmlae41cyxEefot&index=1)
+* [http://www.geeksengine.com/database/design/data-integrity.php](http://www.geeksengine.com/database/design/data-integrity.php)
+* [https://www.tutorialcup.com/dbms/constraints.htm](https://www.tutorialcup.com/dbms/constraints.htm)
 ***
 
 
@@ -143,6 +145,7 @@ There are four types of relationships:
 # Relational Model
 The Relational model is the primary data model, which is used widely around the world for data storage and processing. This model is simple and it has all the properties and capabilities required to process data with storage efficiency.
 
+
 ## Concepts
 * **Table**
     * In the Relational model, relations are saved in the format of `Tables`. This format stores the relation among entities. The smallest unit of information in a database is called a `field`. Fields are grouped together to form `records`. Records are then grouped together to form `tables`.
@@ -162,6 +165,29 @@ The Relational model is the primary data model, which is used widely around the 
 
 ![Relational Model](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/relational-model.jpg)
 
+
+## Data Integrity
+Data integrity refers to the accuracy, consistency, and reliability of data that is stored in the database.
+
+The relational data model includes several types of constraints whose purpose is to maintain the accuracy and integrity of the data in the database. The major types of integrity constraints are:
+* Domain Integrity
+    * Domain integrity refers to the requirement that data stored in a column must adhere to the same format and definition. This includes data type, data length, default value of data, range of possible values, whether duplicate values are allowed, or whether null values are allowed.
+    * In the domain constraint, it checks, whether correct set of data being is entered - like Date is entered into a date column, Number is entered into number column etc.
+
+* Row/Entity Integrity
+    * Row integrity refers to the requirement that all rows in a table must have a unique identifier that can be used to tell apart from each record. This unique identifier is normally known as Primary Key of the table. A Primary Key can be formed by a single column or a combination of multiple columns.
+
+* Column Integrity
+    * Column constraint ensures that the values entered into a column are correct by means of business rules. Say, there is an age column and its value is negative which is not correct.
+    * This constraint is different from domain constraint as here it checks for the validity of the data being entered- like correct age is being entered.
+
+* Referential Integrity
+    * Referential integrity is defined at the database design time and enforced by creating table relationships between tables. After the referential relationship is set up, the database engine will follow the two rules stated above to guarantee data integrity. It will raise errors if the rules are violated.
+
+* User-Defined Integrity
+
+
+## Constraints
 Every relation has some conditions that must hold for it to be a valid relation. These conditions are called `Relational Integrity Constraints`. There are three main integrity constraints:
 * Key constraints
     * There must be at least one minimal subset of attributes in the relation, which can identify a tuple uniquely. In a relation with a key attribute, no two tuples can have identical values for key attributes.
