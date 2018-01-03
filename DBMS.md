@@ -176,7 +176,9 @@ The relational data model includes several types of constraints whose purpose is
     * Column constraint ensures that the values entered into a column are correct by means of business rules. Say, there is an age column and its value is negative which is not correct.
     * This constraint is different from domain constraint as here it checks for the validity of the data being entered- like correct age is being entered.
 * Referential Integrity
-    * Referential integrity is defined at the database design time and enforced by creating table relationships between tables. After the referential relationship is set up, the database engine will follow the two rules stated above to guarantee data integrity. It will raise errors if the rules are violated.
+    * In the relational data model, associations between tables are defined using foreign keys.
+    * A referential integrity constraint is a rule that maintains consistency among the rows of two tables (relations). The rule states that if there is a foreign key in one relation, either each foreign key value must match a primary key value in the other table or else the foreign key value must be null.
+    * Referential integrity is defined at the database design time and enforced by creating table relationships between tables. It will raise errors if the rules are violated.
 * User-Defined Integrity
 
 
