@@ -149,16 +149,13 @@ The Relational model is the primary data model, which is used widely around the 
 ## Concepts
 * **Table**
     * In the Relational model, relations are saved in the format of `Tables`. This format stores the relation among entities. The smallest unit of information in a database is called a `field`. Fields are grouped together to form `records`. Records are then grouped together to form `tables`.
-
 * **Key**
     * **candidate key** - Any attribute in the table which uniquely identifies each record in the table is called candidate key. It can be a single attribute or a combination of attributes.
     * **primary key** - Each table may have one or more candidate keys, but one candidate key is unique, and it is called the primary key. If a primary key is a system/database generated value, it is referred to as a `synthetic key` or a `surrogate key`.
     * **composite key** - When one value does not uniquely identify a row, but two values do, where we'd combine two column values to create a unique primary key which is called composite key. Now, it's true, it might sometimes be more useful or even just more convenient to generate a `surrogate primary key` column anyway. But composite keys can be a useful technique and you will run into them from time to time. One place you will see them, later on, is they're used when we're joining tables together to create many to many relationships.
     * **foreign key** - A foreign key is a field (or collection of fields) in one table that uniquely identifies a row of another table or the same table. In simpler words, the foreign key is defined in a second table, but it refers to the primary key or a unique key in the first table.
-
 * **Relationship**
     * The tables for a relational database are linked to each other through the use of `keys`. Each table may have one `primary key` and any number of `foreign keys`. A `foreign key` is simply a `primary key` from one table that has been placed in another table.
-
 * **Transaction**
     * A transaction is a combined unit of work. On a computing system, a classic example of transactions is a banking system. Imagine that you log on to your bank's website and you want to transfer $2,000 from one of your accounts to another. Now that's going to require two updates to this data, one to subtract $2,000 from the savings account and the other to add $2,000 to the checking account. Either both of these things happen or neither of them do, and the first change will be reversed instantly by the database if any part of the transaction fails.
     * Now there's a common acronym that you'll come across when working with transactions in a database, ACID, A-C-I-D. A transaction must be atomic, consistent, isolated, and durable.
@@ -173,17 +170,13 @@ The relational data model includes several types of constraints whose purpose is
 * Domain Integrity
     * Domain integrity refers to the requirement that data stored in a column must adhere to the same format and definition. This includes data type, data length, default value of data, range of possible values, whether duplicate values are allowed, or whether null values are allowed.
     * In the domain constraint, it checks, whether correct set of data being is entered - like Date is entered into a date column, Number is entered into number column etc.
-
 * Row/Entity Integrity
     * Row integrity refers to the requirement that all rows in a table must have a unique identifier that can be used to tell apart from each record. This unique identifier is normally known as Primary Key of the table. A Primary Key can be formed by a single column or a combination of multiple columns.
-
 * Column Integrity
     * Column constraint ensures that the values entered into a column are correct by means of business rules. Say, there is an age column and its value is negative which is not correct.
     * This constraint is different from domain constraint as here it checks for the validity of the data being entered- like correct age is being entered.
-
 * Referential Integrity
     * Referential integrity is defined at the database design time and enforced by creating table relationships between tables. After the referential relationship is set up, the database engine will follow the two rules stated above to guarantee data integrity. It will raise errors if the rules are violated.
-
 * User-Defined Integrity
 
 
@@ -195,4 +188,30 @@ Every relation has some conditions that must hold for it to be a valid relation.
     * Attributes have specific values in a real-world scenario. For example, age can only be a positive integer.
 * Referential integrity constraints
     * Referential integrity constraints work on the concept of Foreign Keys. Referential integrity constraint states that if a relation refers to a key attribute of a different or same relation, then that key element must exist. Also rows cannot be deleted, which are used by other records.
+
+
+## Normalization
+Normalization should be carried out for every database to make it easier, and more reliable to work with.
+
+It is a set of rules/guidelines/technique that is used while designing a database. These rules help to remove all the redundancies and anomalies.
+
+It split a large table into smaller tables and define relationships between them to increases the clarity in organizing data, reduces redundancy, and query them efficiently and effectively.
+
+It removes all the duplication issues and incorrect data issues, helping to have a well-designed database.
+
+Normalization is divided into following normal forms where each Normal-Form has some formal criteria which relation should satisfy to being in:
+* **First Normal Form (1NF)**
+    * Each column/field must have a unique name.
+    * Each column/field should contain one value, just one value, and there should be no repeating groups.
+    * Values for each attribute is atomic. No multi-value.
+    * All entries in any column must be of the same kind/type.
+    * No rows should have the repeating group of column values.
+    * No two rows are identical.
+* **Second Normal Form (2NF)**
+    * Second Normal Form is only ever a problem when we're using a composite primary key. That is, a primary key made of two or more columns.
+    * Every non-key field should be fully and functionally dependent on the entire primary key.
+    * No non-key values based on just part of a composite key.
+* **Third Normal Form (3NF)**
+    * A transitive dependency in a table is a functional dependency between two or more non-key attributes.
+    * No non-key field is dependent on any other non-key field.
 
