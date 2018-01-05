@@ -150,7 +150,9 @@ The Relational model is the primary data model, which is used widely around the 
 * **Table**
     * In the Relational model, relations are saved in the format of `Tables`. This format stores the relation among entities. The smallest unit of information in a database is called a `field`. Fields are grouped together to form `records`. Records are then grouped together to form `tables`.
 * **Key**
-    * **candidate key** - Any attribute in the table which uniquely identifies each record in the table is called candidate key. It can be a single attribute or a combination of attributes.
+    * **key** - Any attribute in the table which uniquely identifies each record in the table is called key. It can be a single attribute or a combination of attributes.
+    * **super key** - Combination of keys which uniquely identifies each record in the table is called super key. In super key, some keys have redundancy.
+    * **candidate key** - A super key without redundancy. The candidate key is the minimal super key which cannot be reduced.
     * **primary key** - Each table may have one or more candidate keys, but one candidate key is unique, and it is called the primary key. If a primary key is a system/database generated value, it is referred to as a `synthetic key` or a `surrogate key`.
     * **composite key** - When one value does not uniquely identify a row, but two values do, where we'd combine two column values to create a unique primary key which is called composite key. Now, it's true, it might sometimes be more useful or even just more convenient to generate a `surrogate primary key` column anyway. But composite keys can be a useful technique and you will run into them from time to time. One place you will see them, later on, is they're used when we're joining tables together to create many to many relationships.
     * **foreign key** - A foreign key is a field (or collection of fields) in one table that uniquely identifies a row of another table or the same table. In simpler words, the foreign key is defined in a second table, but it refers to the primary key or a unique key in the first table.
