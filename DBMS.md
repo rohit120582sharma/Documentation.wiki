@@ -161,38 +161,76 @@ The Relational model is the primary data model, which is used widely around the 
     * Now there's a common acronym that you'll come across when working with transactions in a database, ACID, A-C-I-D. A transaction must be atomic, consistent, isolated, and durable.
 
 ![Relational Model](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/relational-model.jpg)
+***
+
+
+
+
+
+
+
+
+# Data Integrity & Constraints
+## Constraints
+Database Constraints are declarative integrity rules of defining table structures. They include the following 7 constraint types:
+* **Domain constraints**
+    * The Domain constraints defines the type of data, data length, and a few other attributes which are specifically associated with the type of data in a column. The column does not accept values of any other data type.
+    * Domain constraints are user defined data type and we can define them like this:
+`Domain Constraint = data type + Constraints (NOT NULL / UNIQUE / PRIMARY KEY / FOREIGN KEY / CHECK / DEFAULT)`
+* **DEFAULT**
+    * The DEFAULT constraint provides a default value to a column when there is no value provided while inserting a record into a table.
+* **NOT NULL**
+    * NOT NULL constraint makes sure that a column does not hold NULL value. When we don’t provide value for a particular column while inserting a record into a table, it takes NULL value by default.
+* **CHECK**
+    * This defines a validation rule for the data values in a column so it is a user-defined data integrity constraint. This rule is defined by the user when designing the column in a table.
+* **PRIMARY KEY**
+    * This is the unique identifier of the table. Each row must have a distinct value. The primary key can be either a sequentially incremented integer number or a natural selection of data that represents what is happening in the real world (e.g. Social Security Number). NULL values are not allowed in primary key values.
+* **FOREIGN KEY**
+    * This defines how referential integrity is enforced between two tables.
+* **UNIQUE**
+    * This defines that the values in a column must be unique and no duplicates should be stored.
+    * Sometimes the data in a column must be unique even though the column does not act as Primary Key of the table. For example `CategoryName` column is unique in categories table but `CategoryName` is not primary key of the table.
 
 
 ## Data Integrity
-Data integrity refers to the accuracy, consistency, and reliability of data that is stored in the database.
+Data integrity refers to the accuracy, consistency, and reliability of data that is stored in the database. Data integrity is enforced by database constraints.
 
-The relational data model includes several types of constraints whose purpose is to maintain the accuracy and integrity of the data in the database. The major types of integrity constraints are:
-* Domain Integrity
-    * Domain integrity refers to the requirement that data stored in a column must adhere to the same format and definition. This includes data type, data length, default value of data, range of possible values, whether duplicate values are allowed, or whether null values are allowed.
-    * In the domain constraint, it checks, whether correct set of data being is entered - like Date is entered into a date column, Number is entered into number column etc.
-* Row/Entity Integrity
-    * Row integrity refers to the requirement that all rows in a table must have a unique identifier that can be used to tell apart from each record. This unique identifier is normally known as Primary Key of the table. A Primary Key can be formed by a single column or a combination of multiple columns.
-* Column Integrity
-    * Column constraint ensures that the values entered into a column are correct by means of business rules. Say, there is an age column and its value is negative which is not correct.
-    * This constraint is different from domain constraint as here it checks for the validity of the data being entered- like correct age is being entered.
-* Referential Integrity
-    * In the relational data model, associations between tables are defined using foreign keys.
-    * A referential integrity constraint is a rule that maintains consistency among the rows of two tables (relations). The rule states that if there is a foreign key in one relation, either each foreign key value must match a primary key value in the other table or else the foreign key value must be null.
-    * Referential integrity is defined at the database design time and enforced by creating table relationships between tables. It will raise errors if the rules are violated.
-* User-Defined Integrity
+The whole purpose of constraints is to maintain the data integrity during an update/delete/insert into a table. The major types of integrity constraints are:
+#### Domain Integrity
+Enforced by Domain constraint.
+
+#### Row Integrity
+Enforced by PRIMARY KEY, UNIQUE constraints.
+
+#### Column Integrity
+It is different from domain constraint as here it checks for the validity of the data being entered- like correct age is being entered. Enforced by Domain, DEFAULT, NOT NULL, CHECK, FOREIGN KEY constraints.
+
+#### Referential Integrity
+A referential integrity rule is a rule defined on a key (a column or set of columns) in one table that guarantees that the values in that key match the values in a key in a related table (the referenced value).
+
+The rule states that if there is a foreign key in one relation, either each foreign key value must match a primary key value in the other table or else the foreign key value must be null.
+
+Referential integrity is defined at the database design time and enforced by FOREIGN KEY constraint when creating table relationships between tables. It will raise errors if the rules are violated.
+
+Referential integrity also includes the rules that dictate what types of data manipulation are allowed on referenced values and how these actions affect dependent values. The rules associated with referential integrity are:
+* **Restrict**: Disallows the update or deletion of referenced data.
+* **Set to Null**: When referenced data is updated or deleted, all associated dependent data is set to NULL.
+* **Set to Default**: When referenced data is updated or deleted, all associated dependent data is set to a default value.
+* **Cascade**: When referenced data is updated, all associated dependent data is correspondingly updated. When a referenced row is deleted, all associated dependent rows are deleted.
+* **No Action**: Disallows the update or deletion of referenced data. This differs from RESTRICT in that it is checked at the end of the statement, or at the end of the transaction if the constraint is deferred. (**Oracle** uses No Action as its `default` action.)
+
+#### User-Defined Integrity
+It is enforced by CHECK constraint.
+***
 
 
-## Constraints
-Every relation has some conditions that must hold for it to be a valid relation. These conditions are called `Relational Integrity Constraints`. There are three main integrity constraints:
-* Key constraints
-    * There must be at least one minimal subset of attributes in the relation, which can identify a tuple uniquely. In a relation with a key attribute, no two tuples can have identical values for key attributes.
-* Domain constraints
-    * Attributes have specific values in a real-world scenario. For example, age can only be a positive integer.
-* Referential integrity constraints
-    * Referential integrity constraints work on the concept of Foreign Keys. Referential integrity constraint states that if a relation refers to a key attribute of a different or same relation, then that key element must exist. Also rows cannot be deleted, which are used by other records.
 
 
-## Normalization
+
+
+
+
+# Normalization
 Normalization should be carried out for every database to make it easier, and more reliable to work with.
 
 It is a set of rules/guidelines/technique that is used while designing a database. These rules help to remove all the redundancies and anomalies.
