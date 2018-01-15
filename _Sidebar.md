@@ -6,6 +6,7 @@
 # JavaScript
 ### Topics
 * [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
+* [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
 ### ES6 / ES7
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
 ### Libraries
