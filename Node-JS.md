@@ -180,8 +180,8 @@ Something that has happened in our app that we can respond to is called `Event` 
 Node JS Platform follows `Events Driven Programming` model. It follows `Observer Design Pattern` to handle events. In Node JS applications, every operation generates an event. And it has some Event Handlers to handle those events.
 
 Node JS Platform uses the following two components to take of events:
-* EventEmitter class - Node JS `events` module has one and only one class to handle events: `EventEmitter` class. EventEmitter class is responsible to generate events. Generating events is also known as Emitting.
-* JavaScript Callback functions - JavaScript Callback functions are responsible to handle them.
+* **EventEmitter class** - Node JS `events` module has one and only one class to handle events: `EventEmitter` class. EventEmitter class is responsible to generate events. Generating events is also known as Emitting.
+* **JavaScript Callback functions** - JavaScript Callback functions are responsible to handle them.
 
 Process steps:
 * When Node JS application starts or ends an operation, EventEmitter class generates events and places them into Event Queue.
