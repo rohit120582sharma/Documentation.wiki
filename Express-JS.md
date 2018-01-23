@@ -10,6 +10,14 @@ HTTP Module is a basic module to develop HTTP based Networking applications. Nod
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/request_flow_in_express.png">
 </div>
 
+Express app roughly consists of these parts:
+* **Dependencies**: A set of statements to import dependencies
+* **Instantiations**: A set of statements to create objects
+* **Configurations**: A set of statements to configure system and custom settings
+* **Middleware**: A set of statements that is executed for every incoming request
+* **Routes**: A set of statements that defines server routes, endpoints, and pages
+* **Bootup**: A set of statements that starts the server and makes it listen on a specific port for incoming requests
+
 ### References
 * [Pro-Express JS - Book]()
 * [Express in Action - Book]()
