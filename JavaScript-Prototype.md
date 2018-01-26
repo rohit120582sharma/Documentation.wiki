@@ -48,6 +48,26 @@ The `__proto__` is the actual object that is used in the lookup chain to resolve
 `Object.create` is an awesome utility for prototype creation.
 
 It creates a new object having `__proto__` property which points to first argument (passed object). If first aurgument is null, then it creates a new object where `__proto__` points to an empty object.
+
+```javascript
+function Point(x, y) {
+	this.x = x;
+	this.y = y;
+}
+Point.prototype.dist = function () {
+	return Math.sqrt((this.x*this.x) + (this.y*this.y));
+};
+Point.prototype.toString = function () {
+	return "(" + this.x + ", " + this.y + ")";
+};
+
+var point_1 = new Point(2, 3);
+
+console.log(point_1.dist()); // 3.605551275463989
+console.log(point_1.toString()); // (2, 3)
+
+console.log(point_1.__proto__ === Point.prototype); // true
+```
 ***
 
 
