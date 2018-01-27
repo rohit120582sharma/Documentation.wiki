@@ -7,16 +7,24 @@ It ignores all whitespace from the code when parsing.
 
 
 
-# Execution Context
+# Execution Context aka Scope
 Whenever any code is run (always by invoking a function) in JavaScript, it is run inside an execution context. In other words, whenever a function is invoked, a new execution context is created.
 
 Every execution context has its own `LexicalEnvironment` and `VariableEnvironment`.
 
-When an execution context is created its LexicalEnvironment and VariableEnvironment components initially have the same value.
+When an execution context is created, its LexicalEnvironment and VariableEnvironment components initially have the same value.
 
 An execution context is created in two phases:
-* **Creation phase**: JavaScript engine sets up the lexical environment before executing the code line by line. All variables are declared with equal to `undefined` and function with the whole definition in the specific environment which is called **`Variable Hoisting`**.
-* **Execution phase**: JavaScript engine executes/runs the code line by line. Now all variables and function are available in the specific environment.
+* **Creation phase**:
+    * JavaScript engine sets up a specific environment before executing the code line by line.
+    * All function arguments and variables are declared with equal to `undefined` value.
+    * All functions are declared with the whole definition.
+    * Process of declaring variables and functions before executing the code line by line is called **`Variable Hoisting`**.
+    * A reference to an outer lexical environment is created. In other words, the scope chain is created which is used to resolve variables.
+    * Setting of the value of context (**`this`**)
+* **Execution phase**
+    * JavaScript engine executes/runs the code line by line.
+    * Values are assigned to function arguments and variables in the specific environment.
 
 Active execution contexts logically form a stack. The top execution context on this logical stack is the running execution context. A new execution context is created whenever control is transferred from the executable code associated with the currently running execution context to executable code that is not associated with that execution context. The newly created execution context is pushed onto the stack and becomes the running execution context.
 
@@ -34,10 +42,8 @@ The lexical scope of a function is statically defined by the function’s physic
 A `LexicalEnvironment` is used to resolve identifiers.
 
 The Lexical Environment object consists of two parts:
-* Environment-Record: an object that has all local variables as its properties also called `VariableEnvironment` and some other information like the value of **`this`**.
-* A reference to the outer lexical environment. The environment’s outer environment is the function’s scope.
-
-The outer lexical environment reference will be `null` only at the top most level.
+* Environment-Record: an object that has all local variables (function arguments, variables) as its properties and some other information like the value of **`this`**.
+* A reference to the outer lexical environment. The environment’s outer environment is the function’s scope. The outer lexical environment reference will be `null` only at the topmost level.
 
 
 
