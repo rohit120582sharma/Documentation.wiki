@@ -84,4 +84,4 @@ The scope chain of an execution context is the internal `chain` of Lexical Envir
 
 Nested scopes are handled by chaining environments: each environment points to its outer environment (whose scope surrounds its scope). In order to enable lexical scoping, functions remember the scope (=environment) they were defined in.
 
-The scope chain is created when the function is invoked after creating the execution context of that function. It is it is read-only and exposed as `[[Scope]]` by browser.
+The scope chain is created when the function is invoked after creating the execution context of that function. It is read-only and exposed as `[[Scope]]` by browser.
