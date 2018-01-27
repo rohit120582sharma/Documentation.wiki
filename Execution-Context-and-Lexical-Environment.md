@@ -1,0 +1,73 @@
+# Syntax Parsers
+An intermediate program that reads your code and determines what it does and if its grammar is valid. It is part of a process where compiler/interpreter converts the code into a set of instructions which computer can understand.
+
+It ignores all whitespace from the code when parsing.
+
+
+
+
+
+# Execution Context
+Whenever any code is run (always by invoking a function) in JavaScript, it is run inside an execution context. In other words, whenever a function is invoked, a new execution context is created.
+
+Every execution context has its own `LexicalEnvironment` and `VariableEnvironment`.
+
+When an execution context is created its LexicalEnvironment and VariableEnvironment components initially have the same value.
+
+An execution context is created in two phases:
+* **Creation phase**: JavaScript engine sets up the lexical environment before executing the code line by line. All variables are declared with equal to `undefined` and function with the whole definition in the specific environment which is called **`Variable Hoisting`**.
+* **Execution phase**: JavaScript engine executes/runs the code line by line. Now all variables and function are available in the specific environment.
+
+Active execution contexts logically form a stack. The top execution context on this logical stack is the running execution context. A new execution context is created whenever control is transferred from the executable code associated with the currently running execution context to executable code that is not associated with that execution context. The newly created execution context is pushed onto the stack and becomes the running execution context.
+
+Execution context, execution environment, variable environment, and lexical environment ultimately are defining **`Scope`**.
+
+
+
+
+
+# Lexical Environment
+A lexical environment exists in programming languages in which where you write something or where something sits physically in the code is important.
+
+The lexical scope of a function is statically defined by the function’s physical placement within the written source code.
+
+A `LexicalEnvironment` is used to resolve identifiers.
+
+The Lexical Environment object consists of two parts:
+* Environment-Record: an object that has all local variables as its properties also called `VariableEnvironment` and some other information like the value of **`this`**.
+* A reference to the outer lexical environment. The environment’s outer environment is the function’s scope.
+
+The outer lexical environment reference will be `null` only at the top most level.
+
+
+
+
+
+# Variable Environment
+A `VariableEnvironment` is just the part of a `LexicalEnvironment` within the execution context. It is used to declare all variables, functions, and arguments defined inside that function.
+
+
+
+
+
+# Function Invocation and the Execution Stack
+Every time a function is invoked, a new execution context is created for that function and put on top of the `Execution stack`.
+
+The variables within it are set up during the creation phase and then code is executed line by line during the execution phase.
+
+When the function finishes, it is removed from the top of the stack and control will return to the execution context below.
+
+The browser always executes the current execution context that is atop the execution stack.
+
+When JavaScript interpreter starts to execute/run a program, it first creates a `Global Execution Context` to execute the code not written inside a function. It is also called `Base Execution Context` which is created before any ECMAScript code is executed.
+
+
+
+
+
+# Scope Chain
+Scope means, where can I access a variable and chain is those links of outer environment references.
+
+The outer reference is the execution context in which the function was created.
+
+Nested scopes are handled by chaining environments: each environment points to its outer environment (whose scope surrounds its scope). In order to enable lexical scoping, functions remember the scope (=environment) they were defined in.
