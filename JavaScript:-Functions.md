@@ -41,6 +41,11 @@ Closures have access to the outer function’s variable even after the outer fun
 
 Closures are the primary mechanism used to enable data privacy. When closures are used for data privacy, the enclosed variables are only in scope within the containing (outer) function.
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/image1.png">
+<br>
+</div>
+
 
 
 
