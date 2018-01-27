@@ -5,7 +5,10 @@
 
 # JavaScript
 ### Topics
-* [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
+* [JavaScript Engine](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
+* [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#concurrency--the-event-loop)
+* [Execution Context and Lexical Environment](https://github.com/rohit120582sharma/Documentation/wiki/Execution-Context-and-Lexical-Environment)
+* [Functions](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript:-Functions)
 * [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
 ### ES6 / ES7
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
