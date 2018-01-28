@@ -47,7 +47,57 @@ The `__proto__` is the actual object that is used in the lookup chain to resolve
 ## Object.create
 `Object.create` is an awesome utility for prototype creation.
 
-It creates a new object having `__proto__` property which points to first argument (passed object). If first aurgument is null, then it creates a new object where `__proto__` points to an empty object.
+It creates a new object having `__proto__` property which points to the first argument (passed object). If the first argument is null, then it creates a new object where `__proto__` points to an empty object.
+
+```JavaScript
+// Polyfill to get support in older browser where this feature is not supported
+if(!Object.create){
+	Object.create = function(prototypeRef){
+		function TempFun(){
+		}
+		TempFun.prototype = prototypeRef || {};
+		return new TempFun();
+	}
+}
+
+// Super class
+function Shape(name){
+	this.name = name;
+}
+Shape.prototype.getName = function(){
+	console.log('The shape name is : '+ this.name);
+}
+
+// Sub Class
+function Rectangle(name){
+	Shape.call(this, name);
+}
+
+// Inheritance
+Rectangle.prototype = Object.create(Shape.prototype);
+Rectangle.prototype.constructor = Rectangle;
+
+// Creation of an instance object
+var rect = new Rectangle('Rect Rohit');
+rect.getName(); // output: 'The shape name is : Rect Rohit';
+```
+***
+
+
+
+
+
+
+## Constructor Functions
+A normal function that is used to construct objects and you use the `new` keyword to call the constructor.
+
+When you call a function with new, following things happen under the hood:
+* Creates a new (empty) object
+* Gets the prototype of the constructor function and sets it as the prototype of the new object
+* Invoke the constructor function which creates a new execution context along with `this` property
+* Set new object as a value of `this` property
+* Execute all statements line by line from the function
+* Returns the new object
 
 ```javascript
 function Point(x, y) {
@@ -63,26 +113,11 @@ Point.prototype.toString = function () {
 
 var point_1 = new Point(2, 3);
 
-console.log(point_1.dist()); // 3.605551275463989
-console.log(point_1.toString()); // (2, 3)
+console.log(point_1.dist()); // output: 3.605551275463989
+console.log(point_1.toString()); // output: (2, 3)
 
-console.log(point_1.__proto__ === Point.prototype); // true
+console.log(point_1.__proto__ === Point.prototype); // output: true
 ```
-***
-
-
-
-
-
-
-## Constructor Functions
-A constructor is a function used for initializing new objects, and you use the new keyword to call the constructor.
-
-When you call a function with new, four things happen under the hood:
-* Creates a new (empty) object
-* Gets the prototype of the constructor function and sets it as the prototype of the new object
-* Calls the constructor function with the new object as `this`
-* Returns the new object
 ***
 
 
@@ -92,3 +127,27 @@ When you call a function with new, four things happen under the hood:
 
 ## ES6 class
 JavaScript class is (mostly) just syntactical sugar for prototypes, which are very different from traditional classes.
+
+```JavaScript
+// super class
+class Person{
+	constructor(firstname, lastname){
+		this.firstname = firstname;
+		this.lastname = lastname;
+	}
+	getFullName(){
+		console.log(this.firstname + ' ' + this.lastname);
+	}
+}
+
+// sub class with inheritance
+class Manager extends Person{
+	constructor(firstname, lastname){
+		super(firstname, lastname);
+	}
+}
+
+// creation of an instance object
+var jack = new Manager('Jack', 'Rechel');
+jack.getFullName();
+```
