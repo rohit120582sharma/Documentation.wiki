@@ -36,7 +36,7 @@
 * [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Packages)
 * [Modules & NgModules](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Module)
 * [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Component)
-* [Directives]
+* [Directives](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Directive)
 * [Pipes]
 * [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Dependency-Injection-&-Providers)
 * [Forms](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Forms)
