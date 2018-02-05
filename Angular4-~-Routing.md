@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 Routing is a process of changing the state/view of your Application by loading different components depending upon the URL that the user enters.
 
 You can use ngRoute module to route your application to different pages without reloading the entire application which makes application a SPA (Single Page Application).
@@ -19,8 +19,10 @@ When a user navigates to a page, Angular router performs the following steps in 
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
-## Get started with basic routing in your apps:
+# Get started with basic routing in your apps:
 ### Installing the router
 The Angular Router is an optional service which is not part of the Angular core. It is in its own library package, `@angular/router`. So we need to install the router first.
 ```console
@@ -128,11 +130,16 @@ To add this functionality to our routerLink, we can use the directive `routerLin
 
 
 
+
+
+
 ------------------------------------------------------------------------------------------------
-## Parameterised Routes
+# Parameterised Routes
 Sometimes we need part of the path in one or more of our routes (the URLs) to be a variable. That’s called a parameterised route.
 
-#### _Linking to Routes with Parameters_
+
+## Route Parameters
+### Linking to Routes with Parameters
 * A path can have a variable begins with a colon `:`
 * A path can have any number of variables as long as they all start with `:` and have different names.
 * Non-parameterised routes always take priority over parameterised routes.
@@ -150,7 +157,7 @@ goToProductDetails(id) {
 }
 ```
 
-#### _Reading Route Parameters_
+### Reading Route Parameters
 * The `ActivatedRoute` service provides a params Observable which we can subscribe to to get the route parameters
 ```JavaScript
 import { Component, OnInit, OnDestroy } from '@angular/core';
@@ -176,7 +183,9 @@ export class ProductDetailComponent implements OnInit, OnDestroy {
 }
 ```
 
-#### _Passing Optional Parameters_
+
+## Query Parameters
+### Passing Optional Parameters
 * Query parameters allow you to pass optional parameters to a route such as pagination information.
 * The key difference between query parameters and route parameters is that route parameters are essential to determining route, whereas query parameters are optional.
 * Use the [queryParams] directive along with [routerLink] to pass query parameters.
@@ -190,7 +199,7 @@ goToPage(pageNum) {
 }
 ```
 
-#### _Reading Query Parameters_
+### Reading Query Parameters
 * Similar to reading route parameters, the `ActivatedRoute` service returns an Observable we can subscribe to to read the query parameters:
 ```JavaScript
 this.route.queryParams.subscribe((params)=>{
@@ -199,7 +208,13 @@ this.route.queryParams.subscribe((params)=>{
 });
 ```
 
-#### _Matrix URL_
+
+## Fragements
+### Passing Fragements
+### Reading Fragements
+
+
+## Matrix URL
 * Angular also supports optional routes via passing in an object to the navigate function. This is called Matrix URL notation, a series of optional key=value pairs separated with the semicolon `;` character.
 * Now when we perform a search the URL looks like `/search;term=U2`
 ```JavaScript
