@@ -1,16 +1,16 @@
 # Introduction
 Routing is a process of changing the state/view of your Application by loading different components depending upon the URL that the user enters.
 
-You can use ngRoute module to route your application to different pages without reloading the entire application which makes application a SPA (Single Page Application).
+You can use `RouterModule` to route your application to different pages without reloading the entire application which makes application a SPA (Single Page Application).
 
 When a user navigates to a page, Angular router performs the following steps in order:
-* it reads the browser URL the user wants to navigate to
-* it applies a URL redirect (if one is defined)
-* it figures out which router state corresponds to the URL
-* it runs the guards that are defined in the router state
-* it resolves the required data for the router state
-* it activates the Angular components to display the page
-* it manages navigation and repeats the steps above when a new page is requested
+* It reads the browser URL the user wants to navigate to
+* It applies a URL redirect (if one is defined)
+* It figures out which router state corresponds to the URL
+* It runs the guards that are defined in the router state
+* It resolves the required data for the router state
+* It activates the Angular components to display the page
+* It manages navigation and repeats the steps above when a new page is requested
 
 ### Reference
 * [https://codecraft.tv/courses/angular/routing](https://codecraft.tv/courses/angular/routing/overview/)
@@ -28,11 +28,14 @@ The Angular Router is an optional service which is not part of the Angular core.
 ```console
 npm install @angular/router --save
 ```
+
+
 ### Base tag
 To get our application ready to make use of routing we must set our base tag. It tells the browser which base URI to use for relative URI paths.
 ```html
 <base href="/">
 ```
+
 
 ### Module importing and configuration
 * Import `RouterModule` and `Routes` in your app module (`app.module.ts`).
@@ -96,6 +99,7 @@ export class AppModule {
     * The empty path in the fourth route represents the default path for the application, the place to go when the path in the URL is empty, as it typically is at the start. This default route redirects to the route for the `/users` URL and, therefore, will display the `UserListComponent`. A redirect route requires a `pathMatch` property to tell the router how to match a URL to the path of a route. The router throws an error if you don't.
     * The `**` path in the last route is a wildcard. The router will select this route if the requested URL doesn't match any paths for routes defined earlier in the configuration. This is useful for displaying a "404 - Not Found" page or redirecting to another route.
 
+
 ### Template with <router-outlet>
 `<router-outlet>` is a directive that marks the spot in the template where the router should display the views for that outlet.
 
@@ -105,15 +109,31 @@ So after configuring our routes, the next step is to tell Angular where to load 
 <!-- Routed views go here -->
 ```
 
-### Router links
-To allow us to link to our routes, we can use a directive called routerLink. Anchor tags use the `routerLink` binding instead of the href attribute to point to specific routes. This works the same as href in this case.
+
+### RouterLink
+To allow us to link to our routes, we can use a directive called `routerLink`. Anchor tags use the `routerLink` binding instead of the href attribute to point to specific routes. This works the same as href in this case.
 
 It can accepts an array which constructs segments of the URL that we want to navigate to.
 ```html
-<a [routerLink]="['profile', username]">
+<a [routerLink]="['/profile', username]">
 	Go to {{ username }}'s profile.
 </a>
 ```
+
+
+### Navigation Paths
+Absolute path with a `/` at the beginning will add from root domain.
+
+Relative path without a slash or with a `./` at the beginning will add from currently loaded path. It also support CMD style for directory navigation like `../` which means go one path back from currently loaded path.
+
+```html
+<a [routerLink]="['/profile']">Profile : Absolute path</a>
+
+<a [routerLink]="['profile']">Profile : Relative path</a>
+
+<a [routerLink]="['../profile']">Profile : Relative path with CMD style</a>
+```
+
 
 ### RouterLinkActive binding
 It’s useful for us to indicate to the user which route is currently active, we typically do this by adding a class to the link that’s active.
@@ -121,9 +141,9 @@ It’s useful for us to indicate to the user which route is currently active, we
 To add this functionality to our routerLink, we can use the directive `routerLinkActive` as property-binding. It takes as input an array of classes which it will add to the element it’s attached to if it’s route is currently active.
 ```html
 <nav>
-	<a routerLink="['settings']" routerLinkActive="['active']">Home</a>
-	<a routerLink="['settings', 'password']" routerLinkActive="['active']">Change password</a>
-	<a routerLink="['settings', 'profile']" routerLinkActive="['active']">Profile Settings</a>
+	<a [routerLink]="['settings']" [routerLinkActive]="['active']">Home</a>
+	<a [routerLink]="['settings', 'password']" [routerLinkActive]="['active']">Change password</a>
+	<a [routerLink]="['settings', 'profile']" [routerLinkActive]="['active']">Profile Settings</a>
 </nav>
 ```
 
