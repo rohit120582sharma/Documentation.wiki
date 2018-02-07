@@ -1,3 +1,23 @@
+# Table of contents
+* Introduction
+    * Common functionality, Centerlize data/state management, and cross component's communication
+* Create a service
+    * Simple class with @Injectable decorator
+    * Apply @Injectable decorator if this service needs another service via Dependency Injection system
+* Register a service
+    * Register a service into ngModule by adding to providers list
+    * Hierarchical Injector
+* Use a service
+    * Push notification for cross component's communication
+    * Use a service into another service
+***
+
+
+
+
+
+
+
 # Introduction
 It a method of decoupling a piece of code from the dependencies it needs in order to run.
 
