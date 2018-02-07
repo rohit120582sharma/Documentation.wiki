@@ -1,3 +1,24 @@
+# Table of contents
+* Introduction
+    * Component - directive with template
+    * Attribute directive - change behaviour like [ngClass], [ngStyle] etc.
+    * Structural directive - change DOM structure like *ngIf, *ngFor, ngSwitch etc.
+* Create a directive
+    * Simple class with @Directive decorator
+    * Configuration
+        * selector
+* Register a directive into ngModule
+* Use a directive
+* ElementRef, Renderer by Dependency Injection
+* @HostBinding and @HostListener
+
+
+
+
+
+
+
+------------------------------------------------------------------------------------------------
 # Introduction
 There are three kinds of directives in Angular: `components`, `attribute directives` and `structural directives`.
 
