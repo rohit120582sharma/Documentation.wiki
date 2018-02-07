@@ -1,3 +1,37 @@
+# Table of contents
+* Introduction
+    * Create a view which can manage it's own state and behaviour
+* Create a component
+    * Simple class with @Component decorator
+    * Configuration
+        * selector
+        * template/ templateUrl
+        * styles/ styleUrls
+        * encapsulation
+* Register a component into ngModule
+    * Add to declarations list
+    * Add to bootstrap list, if it's root level component
+* Use a component
+    * Use component's selector as custom-tag in the template
+    * It will create a new component's instance and an instance of template which would have access to component's instance
+* Data-binding
+    * Property binding to change DOM element property
+    * Event binding to listen to an event by registering an event handler
+    * Two-way data binding
+* @Input and @Output property decorator
+    * EventEmitter & emit() method
+* Life-cycle hooks
+* Template Access
+    * local template variable (#)
+    * @ViewChild & @ViewChildren
+    * @ContentChild & @ContentChildren
+
+
+
+
+
+
+------------------------------------------------------------------------------------------------
 # Introduction
 In Angular, We create new custom tags with their own look and behaviour. An Angular application is therefore just a set of custom tags that interact with each other, we call these tags `Components`.
 
@@ -17,6 +51,8 @@ Architecting an Angular application means understanding that it’s just a tree 
 
 ### Reference
 * [https://codecraft.tv/courses/angular/components](https://codecraft.tv/courses/angular/components/overview/)
+
+
 
 
 
@@ -85,6 +121,8 @@ Angular moves even closer to the Web Components spec through the use of the `:ho
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
 # Lifecycle Hooks
 A component in Angular has a life-cycle, a number of different phases it goes through from birth to death.
@@ -113,6 +151,8 @@ The hooks are executed in this order:
 * **`ngAfterViewChecked`** - Invoked when change-detection mechanism checks whether there are any changes in the component template's bindings. This callback may be called more than once as a result of modifications in this or other components.
 
 * **`ngOnDestroy`** - This method will be invoked just before Angular destroys the component which means a component is removed from DOM (i.e. structural directives or router navigation). Use this hook to unsubscribe observables and detach event handlers to avoid memory leaks.
+
+
 
 
 
@@ -206,6 +246,8 @@ Every syntax has a canonical syntax. This is mainly useful if your server side t
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
 # Inter-component communication
 A component can interact with its parent/children through `@Input` and `@Output` bindings but sometimes that's not enough. What happens when you need to communicate between siblings or nested routes? What if you need to send a message to multiple components at once or just need more control?
@@ -289,6 +331,8 @@ doSomething(thing){
 
 
 ## Communicate with multiple components at once
+
+
 
 
 
