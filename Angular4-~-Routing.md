@@ -1,6 +1,6 @@
 # Table of contents
 * Introduction
-    * A mapping of path & component to change the view of application by modifying the hash portion of the URL rather than linking to a new page.
+    * A mapping of path & component to change the view of the application by modifying the hash portion of the URL rather than linking to a new page.
 * Setup routes
     * Routes configuration
         * path
@@ -12,18 +12,18 @@
         * resolve
         * redirectTo
         * pathMatch
-    * Routes registeration into RouterModule.forRoot() method
+    * Routes registeration into `RouterModule.forRoot()` method
 * Use routers
     * Loading placeholder
-        * <router-outlet> is a directive that marks the spot in the template where the router should display the views.
+        * `<router-outlet>` is a directive that marks the spot in the template where the router should display the views.
     * Navigation
-        * [routerLink] directive
-        * Style router links using [routerLinkActive] directive
-        * Navigation programmatically using navigate()` method of `Router` dependency
-        * Navigation path - absoulute path (/), relative path (./), or directive way path (../)
+        * `[routerLink]` directive
+        * Style router links using `[routerLinkActive]` directive
+        * Navigation programmatically using `navigate()` method of `Router` dependency
+        * Navigation path - absoulute path (`/`), relative path (`./`), or directive way path (`../`)
 * Route Parameters, Query Parameters, and Fragments
-    * Set via [routerLink] from template or navigate() from code level
-    * Fetch via ActivatedRoute in code level
+    * Set via `[routerLink]` from template or `navigate()` from code level
+    * Fetch via `ActivatedRoute` in code level
 * Route Guards
     * canActivate
     * canActivateChild
