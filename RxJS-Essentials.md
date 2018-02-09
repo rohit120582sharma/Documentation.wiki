@@ -1,4 +1,26 @@
-## Introduction
+# Table of contents
+* Introduction
+* Observable
+    * It emits events/data-packages depending on the data-source. It is used to handle the asynchronous tasks. It follows the observable patterns.
+* Observer
+    * It is a subscribe function which handles the emitted events/data-packages. Observer has three ways to handler it:
+        * Handle Data
+        * Handle Error
+        * Handle Completion
+* Subscribe & Unsubscribe
+* Subject
+    * A subject is observable and observer at the same time. So you can subscribe() it and also emit data by calling next(<emitted data>) method. It can be used to make cross-components communication in place of EventEmitter.
+* Operators
+    * Operators work only on observable. It allows to transform the data you receive from one observable to something else and return a new observable with transformed data.
+
+
+
+
+
+
+
+------------------------------------------------------------------------------------------------
+# Introduction
 Reactive programming combines methods and concepts of functional programming techniques to give new approach to asynchronous programming.
 
 RxJs stands for Reactive Extensions for Javascript.
@@ -22,8 +44,10 @@ RxJS is about pushing data to the subscribers over time.
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
-## Setup
+# Setup
 
 You can install Rxjs Library from npm
 ```console
@@ -49,8 +73,10 @@ Observable.of(1,2,3).map(x => x + '!!!');
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
-## Basic Terms
+# Basic Terms
 In the reactive style of coding (as opposed to imperative one), the changes in data drive the invocation of your code.
 
 We want to observe data, which means that there is some data producer that can be a server sending data using HTTP or WebSockets, a UI input field where the user enters some data, an accelerometer in a smart phone, et al. An observable is a function (or an object) on the client that gets the producer’s data and pushes them to the subscriber(s). An observer is an object (or a function) that knows how to handle the data elements pushed by the observable.
@@ -85,8 +111,10 @@ Includes both an Observable and Observer(s)
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
-## Creating Observables
+# Creating Observables
 There are different ways of turning a data piece or data source into an Observable:
 
 * #### Observable.from([1,2,3,4,5])
@@ -148,8 +176,10 @@ getObservableBeer()
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
-## Intro to RxJS Operators and map, filter, and reduce operators 
+# Intro to RxJS Operators and map, filter, and reduce operators 
 As the data elements flow from the observable to the observer, you can apply one or more operators, transforming each element prior to supplying it to the observer. Each operator takes an observable as an input, performs its action, and returns a new observable as an output:
 
 ![operator](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/operator.png)
@@ -181,8 +211,10 @@ The operator reduce() that allows you aggregate values emitted by an observable.
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
-## Combining RxJS Observables
+# Combining RxJS Observables
 ### _The concat() operator_
 Subscribe to the next observable only when the previous completes. It's useful for a sequential processing, e.g. HTTP requests.
 
@@ -366,8 +398,10 @@ getWeather(city){
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
-## Error Handling in RxJS
+# Error Handling in RxJS
 The `Reactive Manifesto` declares that a reactive app should implement the procedure to keep it alive in case of a failure.
 
 A subscription to an observable end if one of the following occurs:
@@ -407,8 +441,10 @@ getData()
 
 
 
+
+
 ------------------------------------------------------------------------------------------------
-## Hot and Cold Observables
+# Hot and Cold Observables
 ### Introduction
 There are two types of observables: hot and cold.
 * Cold
