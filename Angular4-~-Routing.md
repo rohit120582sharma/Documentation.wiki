@@ -4,7 +4,7 @@
 * Setup routes
     * Routes configuration
         * path
-        * component
+        * component/loadChildren
         * children
         * canActivate
         * canActivateChild
