@@ -9,7 +9,7 @@
     * It defines a particular feature of an application and packages functionality belong to the feature. It helps to make root module leaner and easier only.
     * It is platform independent. That's why only import the `CommonModule` there, which only exports common directives and pipes.
     * Each feature module needs to be imported into our simplified root module.
-* Lazy loaded module
+* Lazy loaded Feature module
     * Modules that are lazily loaded will only be loaded when the user navigates to their routes. They help us decrease the startup time.
 
 
@@ -95,7 +95,7 @@ app.module.ts
 ```JavaScript
 import { NgModule } from '@angular/core';
 import { BrowserModule  } from '@angular/platform-browser';
-import { Routes, RouterModule } from '@angular/router';
+import { Routes, RouterModule, PreloadAllModules } from '@angular/router';
 
 import { SharedModule } from './shared.module';
 
@@ -111,7 +111,7 @@ const appRoutes: Routes = [
 @NgModule({
 	declarations: [AppComponent],
 	providers: [],
-	imports: [BrowserModule, SharedModule.forRoot(), RouterModule.forRoot(appRoutes)],
+	imports: [BrowserModule, SharedModule.forRoot({preloadingStrategy:PreloadAllModules}), RouterModule.forRoot(appRoutes)],
 	exports: [],
 	bootstrap: [AppComponent]
 })
@@ -224,7 +224,7 @@ export class HighlightDirective {
 
 
 
-## Lazy Loaded Module
+## Lazy Loaded Feature Module
 Modules that are lazily loaded will only be loaded when the user navigates to their routes. In other words, this module is only loaded if a route leading to this module is visited.
 
 With lazy loading, our application does not need to load everything at once. So lazy loading modules help us decrease the startup time.
