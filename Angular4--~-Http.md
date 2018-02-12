@@ -1,3 +1,45 @@
+# Table of contents
+* Introduction
+    * The `HttpClientModule` in `@angular/common/http` offers a simplified client HTTP API for Angular applications.
+* Request
+    * Methods
+        * get
+        * post
+        * put
+        * delete
+        * request
+            * To deal with progress events
+            * It takes `new HttpRequest('<method>', '<url>', {<options>})` as a parameters
+    * Configuration ({<options>})
+        * observe: 'response/body/events'
+        * responseType: 'text/json/blob'
+        * headers: new HttpHeaders().set('Authorization', 'access_token')
+        * params: new HttpParams().set('customProp', 'foo')
+        * reportProgress: true/false
+        * withCredentials: true/false
+* Response
+    * Observable/Promise is object to deal with asynchronous operations
+    * Transform response
+    * Headers
+    * Body
+    * Events
+* Error Handler
+* Interceptor
+    * Introduction
+        * Interceptors provide a mechanism to intercept every outgoing request or incoming response.
+    * Create an interceptor
+        * HttpInterceptor interface
+        * Intercept request
+        * Intercept response
+    * Register an interceptor
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------------
 # Introduction
 In JavaScript making HTTP requests is an asynchronous operation. It just sends the HTTP request to the API and when the API responds later then we get notified and we can start processing the response.
 
