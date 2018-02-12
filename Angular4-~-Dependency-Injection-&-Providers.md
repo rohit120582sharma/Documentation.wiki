@@ -4,8 +4,8 @@
 * Create a service
     * Simple class with @Injectable decorator
     * Apply @Injectable decorator if this service needs another service via Dependency Injection system
-* Register a service
-    * Register a service into ngModule by adding to providers list
+* Register a service (Provide a service as dependency into an Injector)
+    * Config a service with providers (an object mapping token with a dependency) into an injector (ngModule, Component or Lazy loaded module).
     * Hierarchical Injector
 * Use a service
     * Push notification for cross component's communication
@@ -19,9 +19,9 @@
 
 
 # Introduction
-It a method of decoupling a piece of code from the dependencies it needs in order to run.
+It is a method of decoupling a piece of code from the dependencies it needs in order to run.
 
-It uses `Inversion of Control` so the responsibility of creating dependencies and and passing them in to dependant pieces of code is handled by something else.
+It uses `Inversion of Control` so the responsibility of creating dependencies and passing them into dependant pieces of code is handled by something else.
 
 The specific design pattern for implementing IoC above is called Dependency Injection.
 
@@ -204,8 +204,14 @@ class ParentComponent{
 
 
 
-# Inject Dependency
+# Hierarchical Injector & Inject Dependency
 There is one top level injector created for each `NgModule` and then for each component in our app, from the root component down, there is a tree of injectors created which map to the component tree.
+
+**`App Module`** - the same instance of service is available **Application-wide**.
+
+**`App Component`** - the same instance of service is available for all **components** (but **not for other services**).
+
+**`Any Other Component`** - the same instance of service is available for the **component** and all its **child components**.
 
 We configure these injectors with providers by adding the configuration to either the `providers` property on the `NgModule`, `Component` and `Directive` decorators or to the `viewProviders` property on the Component decorator.
 
