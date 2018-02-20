@@ -102,16 +102,16 @@ import { SharedModule } from './shared.module';
 import { AppComponent } from './app.component';
 import { EagerComponent } from './eager.component';
 
-const appRoutes: Routes = [
+const APP_ROUTES: Routes = [
 	{ path: 'eager', component: EagerComponent },
 	{ path: 'lazy', loadChildren: './lazy.module#LazyModule' },
 	{ path: '', redirectTo: 'eager', pathMatch: 'full' }
 ];
 
 @NgModule({
-	declarations: [AppComponent],
+	declarations: [AppComponent, EagerComponent],
 	providers: [],
-	imports: [BrowserModule, SharedModule.forRoot({preloadingStrategy:PreloadAllModules}), RouterModule.forRoot(appRoutes)],
+	imports: [BrowserModule, SharedModule.forRoot(), RouterModule.forRoot(APP_ROUTES, {preloadingStrategy:PreloadAllModules})],
 	exports: [],
 	bootstrap: [AppComponent]
 })
@@ -242,16 +242,18 @@ import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
 import { SharedModule } from './shared.module';
 
+import { LazyCounterService } from './lazy-counter.service';
+
 import { LazyComponent } from './lazy.component';
 
-const lazyRoutes: Routes = [
+const LAZY_ROUTES: Routes = [
 	{ path: '', component: LazyComponent }
 ];
 
 @NgModule({
 	declarations: [LazyComponent],
-	providers: [],
-	imports: [SharedModule, RouterModule.forChild(lazyRoutes)],
+	providers: [LazyCounterService],
+	imports: [SharedModule, RouterModule.forChild(LAZY_ROUTES)],
 	exports: []
 })
 export class LazyModule {
