@@ -350,18 +350,19 @@ export class AppModule {
 ```JavaScript
 export const ProjectsChildRoutes:Routes = [
 	{
-		path: '/:id',
+		path: ':id',
 		component: ProjectDetailComponent,
 		canActivate: [RouterGuardService],
+		canDeactivate: [RouterGuardService],
 		children: [
 			{
 				{
-					path: 'tasks/:id',
-					component: TaskDetailComponent
-				},
-				{
 					path: 'tasks',
 					component: TaskListComponent
+				},
+				{
+					path: 'tasks/:id',
+					component: TaskDetailComponent
 				},
 				{
 					path: '',
@@ -374,14 +375,37 @@ export const ProjectsChildRoutes:Routes = [
 ];
 ```
 
+#### _project-detail.component.ts_
+```JavaScript
+import { Component } from '@angular/core';
+import { Observable }  from 'rxjs/Observable';
+import { CanComponentDeactivate } from './router-gaurd.service.ts';
+
+@Component({
+	selector: 'app-project-detail',
+	template: '<p>Project Detail Component is instantiated!</p>'
+})
+export class ProjectDetailComponent implements CanComponentDeactivate {
+	constructor() {
+	}
+	canDeactivate() : Observable<boolean> | Promise<boolean> | boolean {
+		return confirm('Do you want to leave this page?');
+	}
+}
+```
+
 #### _router-gaurd.service.ts_
 ```JavaScript
 import { Injectable } from '@angular/core';
 import { Router, CanActivate, CanActivateChild, CanDeactivate, CanLoad, ActivatedRouteSnapshot, RouterStateSnapshot } from '@angular/router';
-import { CrisisDetailComponent } from './crisis-center/crisis-detail.component';
+import { Observable }  from 'rxjs/Observable';
+
+export interface CanComponentDeactivate {
+	canDeactivate: () => Observable<boolean> | Promise<boolean> | boolean;
+}
  
 @Injectable()
-export class RouterGuardService implements CanActivate, CanActivateChild, CanDeactivate<CrisisDetailComponent>, CanLoad {
+export class RouterGuardService implements CanActivate, CanActivateChild, CanDeactivate<CanComponentDeactivate>, CanLoad {
 	constructor(private router: Router) {
 	}
 
@@ -392,7 +416,7 @@ export class RouterGuardService implements CanActivate, CanActivateChild, CanDea
 	canActivateChild(route: ActivatedRouteSnapshot, state: RouterStateSnapshot):boolean {
 		return this.canActivate(route, state);
 	}
-	canDeactivate(component: CrisisDetailComponent, route: ActivatedRouteSnapshot, state: RouterStateSnapshot): Observable<boolean> | boolean {
+	canDeactivate(component: CanComponentDeactivate, route: ActivatedRouteSnapshot, state: RouterStateSnapshot): Observable<boolean> | boolean {
 		// Get the Crisis Center ID
 		console.log(route.paramMap.get('id'));
 
@@ -405,7 +429,7 @@ export class RouterGuardService implements CanActivate, CanActivateChild, CanDea
 		}
 		// Otherwise ask the user with the dialog service and return its
 		// observable which resolves to true or false when the user decides
-		return component.dialogService.confirm('Discard changes?');
+		return component.canDeactivate();
 	}
 	canLoad():boolean {
 		return confirm('Do you want to load this lazy module?');
