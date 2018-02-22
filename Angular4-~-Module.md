@@ -22,9 +22,9 @@
 # Introduction
 In Angular, a module is a mechanism to group components, directives, pipes and services that are related, in such a way that can be combined with other modules to create an application.
 
-A module can export or hide components, directives, pipes and services. The exported elements are meant to be used by other modules, while the ones that are not exported (hidden) are just used inside the module itself and cannot be directly accessed by other modules of our application.
+A module can export or hide components, directives, pipes, and modules. The exported elements are meant to be used by other modules, while the ones that are not exported (hidden) are just used inside the module itself and cannot be directly accessed by other modules of our application.
 
-Modules are a great way to organize an application and extend it with capabilities from external libraries. Many Angular libraries are modules (such as FormsModule, HttpModule, and RouterModule).
+Modules are a great way to organize an application and extend it with capabilities from external libraries. Many Angular libraries are modules (such as FormsModule, HttpClientModule, and RouterModule).
 
 There are two types of modules, root modules and feature modules. If the module is importing the `BrowserModule` then it's a root module, if instead is importing the `CommonModule` then it is a feature module.
 
@@ -95,11 +95,29 @@ app.module.ts
 ```JavaScript
 import { NgModule } from '@angular/core';
 import { BrowserModule  } from '@angular/platform-browser';
-import { Routes, RouterModule, PreloadAllModules } from '@angular/router';
-
+// modules
 import { SharedModule } from './shared.module';
-
+import { AppRoutingModule } from './app-routing.module';
+// components
 import { AppComponent } from './app.component';
+import { EagerComponent } from './eager.component';
+
+@NgModule({
+	declarations: [AppComponent, EagerComponent],
+	providers: [],
+	imports: [BrowserModule, SharedModule.forRoot(), AppRoutingModule],
+	exports: [],
+	bootstrap: [AppComponent]
+})
+export class AppModule {
+}
+```
+
+app-routing.module.ts
+```JavaScript
+import { NgModule } from '@angular/core';
+import { Routes, RouterModule, PreloadAllModules } from '@angular/router';
+// components
 import { EagerComponent } from './eager.component';
 
 const APP_ROUTES: Routes = [
@@ -109,13 +127,10 @@ const APP_ROUTES: Routes = [
 ];
 
 @NgModule({
-	declarations: [AppComponent, EagerComponent],
-	providers: [],
-	imports: [BrowserModule, SharedModule.forRoot(), RouterModule.forRoot(APP_ROUTES, {preloadingStrategy:PreloadAllModules})],
-	exports: [],
-	bootstrap: [AppComponent]
+	imports: [RouterModule.forRoot(APP_ROUTES, {enableTracing:true, preloadingStrategy:PreloadAllModules})],
+	exports: [RouterModule]
 })
-export class AppModule {
+export class AppRoutingModule {
 }
 ```
 
@@ -141,6 +156,7 @@ export class AppComponent {
 eager.component.ts
 ```JavaScript
 import { Component } from '@angular/core';
+// services
 import { CounterService } from './counter.service';
 
 @Component({
@@ -177,14 +193,18 @@ Note the following:
 shared.module.ts
 ```JavaScript
 import { NgModule, ModuleWithProviders } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
+// services
 import { CounterService } from './counter.service';
+// components, directives
 import { HighlightDirective } from './highlight.directive';
 
 @NgModule({
 	declarations: [HighlightDirective],
 	providers: [],
-	imports: [],
-	exports: [HighlightDirective]
+	imports: [CommonModule, FormsModule],
+	exports: [CommonModule, FormsModule, HighlightDirective]
 })
 export class SharedModule {
 	static forRoot(): ModuleWithProviders {
@@ -239,24 +259,41 @@ There's a few important things to notice here:
 lazy.module.ts
 ```JavaScript
 import { NgModule } from '@angular/core';
-import { Routes, RouterModule } from '@angular/router';
+// modules
 import { SharedModule } from './shared.module';
-
+import { LazyRoutingModule } from './lazy-routing.module';
+// services
 import { LazyCounterService } from './lazy-counter.service';
-
+// components
 import { LazyComponent } from './lazy.component';
 
+@NgModule({
+	declarations: [LazyComponent],
+	providers: [LazyCounterService],
+	imports: [SharedModule, LazyRoutingModule],
+	exports: []
+})
+export class LazyModule {
+}
+```
+
+lazy-routing.module.ts
+```JavaScript
+import { NgModule } from '@angular/core';
+import { Routes, RouterModule } from '@angular/router';
+// components
+import { LazyComponent } from './lazy.component';
+
+// Routes configuration
 const LAZY_ROUTES: Routes = [
 	{ path: '', component: LazyComponent }
 ];
 
 @NgModule({
-	declarations: [LazyComponent],
-	providers: [LazyCounterService],
-	imports: [SharedModule, RouterModule.forChild(LAZY_ROUTES)],
-	exports: []
+	imports: [RouterModule.forChild(LAZY_ROUTES)],
+	exports: [RouterModule]
 })
-export class LazyModule {
+export class LazyRoutingModule {
 }
 ```
 
@@ -273,6 +310,7 @@ export class LazyCounterService {
 lazy.component.ts
 ```JavaScript
 import { Component } from '@angular/core';
+// services
 import { CounterService } from './counter.service';
 import { LazyCounterService } from './lazy-counter.service';
 
