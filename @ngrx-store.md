@@ -40,6 +40,9 @@
 		+ Install a bunch of external packages
 			```
 			npm install @ngrx/store --save
+			npm install @ngrx/effects --save
+			npm install @ngrx/router-store --save
+			npm install @ngrx/store-devtools --save
 			```
 
 		+ The first thing to do in a Redux application is to define your store and start attaching reducers to it.
