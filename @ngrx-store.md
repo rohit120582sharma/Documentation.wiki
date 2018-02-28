@@ -5,13 +5,13 @@
 		+ `Redux` is all about simplyfying how we store and update application state. It also ensures a one-directional flow, by making the state read-only.
 		+ There are 3 major components which help to build this system:
 			+ Store
-				+ The store is where all of application state lives.
+				+ The store is where all of application state lives, acting as the database for the web application. The state is immutable, but it can be altered by explicitly defined actions.
+			+ Reducer
+				+ If the store is the database of the application, the reducers are the tables.
+				+ A `reducer` is a pure function that will accept a state and an action as parameters, and based on the action, will give you a new representation of the state. That means, it takes the state, makes a copy of it and then applies the changes to the copy.
 			+ Action
 				+ An `action` decribes what to change in the `store`. The 'action' is only mechanism the app has to communicate with the `store`.
-			+ Reducer
-				+ A `reducer` is a pure function that will accept a state and an action as parameters, and based on the action, will give you a new representation of the state. That means, it takes the state, makes a copy of it and then applies the changes to the copy.
-				+ A `reducer` is kind of intermediary which determines what the final state will be for an `action`. While `actions` define what you would like to do, the exact specifics of what happens and how new `state` is defined is handled by `reducer`.
-		+ The way we can see everything working is by calling the `dispatch` method on the store object and specifying an action. It enforces a chain of command to update the state of application as following. Fire an `action` which tells what to do. Then relies on `reducer` which in-turn updates the state stored in the `store`. Then `store` tends to fire back to application with updates.
+				+ Actions represent payloads of information that are dispatched to the store from the application and are usually triggered by user interaction. An action is composed a type and a payload.
 
 		+ References
 			+ https://malcoded.com/posts/angular-ngrx-guide
@@ -19,9 +19,17 @@
 			+ https://blog.angular-university.io/how-does-angular-2-change-detection-really-work/
 
 
+	+ Overview
+		+ The store encompasses the whole state. When an action is dispatched, the reducer takes it along with the previous state, applies the payload depending on the action type, and outputs the new state. The reducers return fragments of the state, and actions are pre-defined, user-triggered events that communicate how a given fragment of the state should change. Middlewares are used in cases the actions require asynchronous requests.
+
+			[image]
+
+
 	+ Principles
 		+ The `state` of entire application is stored in a single location. You don't have to search across a variety of data stores to find the part of your state you want to update. Keeping everything stored in a single location also ensures you don't have to worry about keeping all of this data in-sync!
+
 		+ The state should be read-only and can only be modified through `actions`. You should ensure random parts of application can't access the store and modify the state stored inside it. The only way app can modify is by relying on `actions`.
+
 		+ You just specify what the final state should be. To keep things simple, your state is never modified or mutated. You use a `reducer` to just specify what the final result of your state should be. The `reducer` responsibility is to maintain the integrity of the data. So we can go forward or backward if we need to undo an action. There are 3 things can't be done with reducer
 				+ Mutate it's arguments
 				+ Perform side effects like API calls and routing transitions
@@ -31,59 +39,58 @@
 	+ Setup
 		+ Install a bunch of external packages
 			```
-			npm install @ngrx/core --save
 			npm install @ngrx/store --save
-			npm install @ngrx/effects --save
 			```
 
-		+ Actions: Events in Redux
-			+ actions are events. They report that something happened. They do not describe, how the state has to be changed.
-			+ Every action has a type. The type is typically a string, that describes what happened. For example `MouseDown`.
-			+ Actions can also carry a (optional) payload. This payload can be any JavaScript object.
+		+ The first thing to do in a Redux application is to define your store and start attaching reducers to it.
+
+			+ actions are events. They report that something happened. They do not describe, how the state has to be changed. Every action has a type. The type is typically a string, that describes what happened. For example `MouseDown`. Actions can also carry a (optional) payload. This payload can be any JavaScript object.
 
 			counter.action.ts
 			```JavaScript
 			import { Action } from '@ngrx/store';
 
-			export const INCREMENT = 'INCREMENT';
-			export const DECREMENT = 'DECREMENT';
-			export const RESET = 'RESET';
+			export const ActionTypes = {
+				INCREMENT: 'increment count',
+				DECREMENT: 'decrement count',
+				RESET: 'reset count'
+			};
 
 			export class ResetAction implements Action {
-				public type = RESET;
+				public type = ActionTypes.RESET;
 				constructor(public payload?: number) {
 				}
 			}
 			export class IncrementAction implements Action {
-				public type = INCREMENT;
+				public type = ActionTypes.INCREMENT;
 				constructor(public payload?: number) {
 				}
 			}
 			export class DecrementAction implements Action {
-				public type = DECREMENT;
+				public type = ActionTypes.DECREMENT;
 				constructor(public payload?: number) {
 				}
 			}
+
+			export type Actions = ResetAction | IncrementAction | DecrementAction;
 			```
 
-		+ Reducers: Events handler in Redux
-			+ Now that we have events in form of actions, we need corresponding event listeners. These listeners are called reducers. These reducers are the only structure that is allowed to alter the state. All state changes are implemented inside of reducers.The combination of these reducers will make up your application state:
+			+ For each action that is dispatched to the reducer (or, to put it simply, every time the reducer function is called), a switch operator creates a new state, depending on the action type, with the changes applied. If the action type does not match any of the defined actions, the state is simply returned.
 
 			counter.reducer.ts
 			```JavaScript
-			// counter.ts
 			import { Action } from '@ngrx/store';
-			import * as CounterAction from './counter.action';
+			import * as counter from './counter.action';
 
-			export function counterReducer(state: number = 0, action: Action) {
+			export function counterReducer(state: number = 0, action: counter.Actions) {
 				switch (action.type) {
-					case CounterAction.INCREMENT:
+					case counter.ActionTypes.INCREMENT:
 						return (state + Number(action.payload));
 
-					case CounterAction.DECREMENT:
+					case counter.ActionTypes.DECREMENT:
 						return (state - Number(action.payload));
 
-					case CounterAction.RESET:
+					case counter.ActionTypes.RESET:
 						return 0;
 
 					default:
@@ -92,10 +99,9 @@
 			}
 			```
 
-		+ State: Single source of truth in Redux
-			+ Next, we need to create one "Application State". This is, because our Redux store can only consist of one JavaScript object.
+		+ Next, we need to create one "Application State". This is, because our Redux store can only consist of one JavaScript object. Also create a Meta-Reducer, which is essential for having more than one state. Meta-Reducers are a map of all the reducer functions in the state tree. It contains a reference for each of the state slices and their reducers. When an action gets dispatched, the Meta-Reducer goes through the map of all reducers, looking for the one that matches the action type and calls the function.
 
-			app.state.ts
+			app.reducers.ts
 			```JavaScript
 			import { counterReducer } from './counter.reducer';
 
@@ -110,14 +116,13 @@
 			};
 			```
 
-		+ Register: Congifure all reducers in the store
-			+ In your app's main module, import reducers and use the `StoreModule.forRoot(reducers)` function to provide them to Angular's injector:
+		+ Next, put the reducers into the store.
 
 			app.module.ts
 			```JavaScript
 			import { NgModule } from '@angular/core'
 			import { StoreModule } from '@ngrx/store';
-			import { reducers } from './app.state';
+			import { reducers } from './app.reducers';
 
 			@NgModule({
 			imports: [
@@ -128,15 +133,17 @@
 			export class AppModule {}
 			```
 
-		+ Dispatching Actions
-			+ You can then inject the `Store` service into your components and services.
-			+ Use `store.select` to select slice(s) of state. Selectors are a concept of ngrx-store. They are just small and simple functions, that allow us, to get only the part of the application state, that we are interested in.
+		+ Next, get the state from store and dispatch the actions.
+			+ By injecting the store and using `store.select()`, you can access one of the states in the application. The store always returns an observable, so you have to subscribe to it, or, if you are passing it in a child component, use the async pipe.
 			+ The `async` pipe is a little helper angular provides. It allows us, to resolve observables directly form our template's HTML code. It takes care of all the technical difficulties, including unsubscribing from the observable.
+
+			+ The state of the store is updated through pre-defined actions, which are dispatched from user events and are used as input for the reducer functions. The action is dispatched using the built-in `dispatch()` function in the store provided by `@ngrx/store`.
+			
 			
 			```JavaScript
 			import { Store } from '@ngrx/store';
-			import { AppState } from './app.state';
-			import { IncrementAction, DecrementAction, ResetAction } from './counter';
+			import { AppState } from './app.reducers';
+			import * as counter from './counter.action';
 
 			@Component({
 				selector: 'my-app',
@@ -156,21 +163,94 @@
 				}
 
 				increment(){
-					this.store.dispatch(new IncrementAction(1));
+					this.store.dispatch(new counter.IncrementAction(1));
 				}
 
 				decrement(){
-					this.store.dispatch(new DecrementAction(1));
+					this.store.dispatch(new counter.DecrementAction(1));
 				}
 
 				reset(){
-					this.store.dispatch(new ResetAction());
+					this.store.dispatch(new counter.ResetAction());
 				}
 			}
 			```
+			
 
 
 	+ Dealing with Side-Effects
-		+ side-effects are considered "evil" in the ngrx ecosystem. But sometimes, they can not be avoided.
+		+ Side-Effects are considered "evil" in the ngrx ecosystem. But sometimes, they can not be avoided.
 		+ The most common example of an side effect is a http-request. We make it at some point, but we don't know when it comes back. It is an asynchronous operation. To deal with this kind of side-effects, the ngrx team has created a module called `ngrx/effects`.
+		+ Redux handles server-side requests through a middleware - a piece of logic that stays between the server and the reducer functions. In Redux, server-side requests are regarded as side effects from actions that cannot be entirely handled through a reducer. Such actions call impure functions, making the reducers unable to handle the recreation of the action because the function does not depend entirely on its input.
+
+		+ The standard for handling server-side requests requires the implementation of three actions:
+			+ Action that indicates the start of the server-side request: This action is dispatched just before the request is made.
+			+ Action that indicates a successful request: This action is dispatched when te request is done. Its payload contains the request response. The reducer simply adds the response to its corresponding state property.
+			+ Action that indicates a failed request This action is dispatched if the request fails. The action payload may contain the error reason or simply return nothing.
+
+		+ Setup
+			+ Install an external package
+				```
+				npm install @ngrx/effects --save
+				```
+
+			+ Next, add a new action
+
+				counter.action.ts
+				```JavaScript
+				export const ActionTypes = {
+					MULTIPLY: 'multiply count'
+				};
+
+				export class MultiplyAction implements Action {
+					public type = ActionTypes.MULTIPLY;
+					constructor(public payload: number = 1) {
+					}
+				}
+
+				export type Actions = ResetAction | IncrementAction | DecrementAction | MultiplyAction;
+				```
+
+			+ Next, we are going to implement the side-effect for handling the action. `_actions.ofType()` returns an observable which watches for newly dispatched events that match the type of the action.
+
+				counter.effects.ts
+				```JavaScript
+				import { Injectable } from '@angular/core';
+				import { Actions, Effect } from '@ngrx/effects';
+				import * as counter from './counter.action';
+				import 'rxjs/add/operator/map';
+
+				@Injectable()
+				export class CounterEffects {
+					@Effect({dispatch: false})
+					multiplyCount = this._actions
+										.ofType(counter.ActionTypes.MULTIPLY)
+										.map((action: counter.MultiplyAction)=>{
+											console.log(action);
+										});
+
+					constructor(private _actions: Actions){
+					}
+				}
+				```
+
+			+ The final step for handling effects to register the effects to the `app.module`.
+
+				app.module.ts
+				```JavaScript
+				import { NgModule } from '@angular/core'
+				import { StoreModule } from '@ngrx/store';
+				import { reducers } from './app.reducers';
+				import { EffectsModule } from '@ngrx/effects';
+				import { CounterEffects } from './counter.effects';
+
+				@NgModule({
+				imports: [
+					BrowserModule,
+					StoreModule.forRoot(reducers),
+					EffectsModule.forRoot([CounterEffects])
+				]
+				})
+				export class AppModule {}
+				```
 </pre>
