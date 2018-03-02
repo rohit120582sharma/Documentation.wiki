@@ -39,6 +39,7 @@
 * [Directives](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Directive)
 * [Pipes]
 * [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Dependency-Injection-&-Providers)
+* [@ngrx/store](https://github.com/rohit120582sharma/Documentation/wiki/@ngrx-store)
 * [Forms](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Forms)
 * [Http](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Http)
 * [Authentication]
