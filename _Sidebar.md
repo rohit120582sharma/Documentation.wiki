@@ -32,27 +32,27 @@
 
 
 # Angular
-* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Bootstrapping-an-app)
-* [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Packages)
-* [Modules & NgModules](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Module)
-* [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Component)
-* [Directives](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Directive)
+* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Bootstrapping-an-app)
+* [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Packages)
+* [Modules & NgModules](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Module)
+* [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Component)
+* [Directives](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Directive)
 * [Pipes]
-* [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Dependency-Injection-&-Providers)
+* [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Dependency-Injection-&-Providers)
 * [@ngrx/store](https://github.com/rohit120582sharma/Documentation/wiki/@ngrx-store)
-* [Forms](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Forms)
-* [Http](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Http)
+* [Forms](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Forms)
+* [Http](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Http)
 * [Authentication]
 * [RxJS & Observables](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
-* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Routing)
-* [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Testing)
+* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Routing)
+* [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
 * [Performance](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Performance)
 * [Deployment]
 
 ### Tools
 * [webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
 * [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
-* [karma.conf.js](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Testing)
+* [karma.conf.js](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
 
 
 # Node Server
