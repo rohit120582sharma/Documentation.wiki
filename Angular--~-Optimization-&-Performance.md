@@ -1,12 +1,14 @@
 # Table of contents
-* Bundle Size
-    * Compress images and Minify code
-    * Tree Shaking
-    * Compilation
+* Optimization
+    * Minification
+    * Uglification
+    * Bundling
+    * Dead code elimination
+    * Ahead-of-time (AOT) Compilation
 * Application Performance
     * Change Detection
     * Use `trackBy` option for `*ngFor` directive
-    * Remove subscription in ngOnDestroy lifecycle hook
+    * Remove subscription in `ngOnDestroy` life-cycle hook
     * Using Lazy Loading
 * Other techniques
     * Angular Universal
@@ -25,7 +27,11 @@
 
 
 # Compilation
-Angular offers two types of compiling the code. It means compiling templates into JavaScript.
+Every Angular application involves a compilation step to compile the template code into JavaScript code.
+
+When our application starts, Angular compiler is going to kick in and to walk down the tree of components. It is going to parse the template of each component and produce the JavaScript code to create the same structure in the DOM.
+
+Angular offers two types of compiling the code.
 
 ## JIT
 It is default compilation.
@@ -33,7 +39,7 @@ It is default compilation.
 We develope our code. Next, we ship the code in production which can be served in the browser. Next, we view it in a browser, so the app (whole source code) gets downloaed. Next, Angular bootstraps the application. In this step, it parses and compiles all templates (to JavaScript).
 
 ## AOT
-We develop our code. Next, we allow angular to parse and compile all templates (to JavaScript) ahead of time. In other words, allow angular to understand our templates at an earlier point of time. Next, we ship the code in production. Next, we view it in a browser, so the app gets downloaded.
+We develop our code. Next, we allow angular to parse and compile all templates (to JavaScript) ahead of time. In other words, allow angular to understand our templates at an earlier point of time. Next, we ship the code in production. Next, we view it in a browser, so the app (pre-compiled code) gets downloaded.
 
 Faster Startup since Parsing and Compilation doen't happen in browser.
 
