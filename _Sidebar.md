@@ -46,7 +46,7 @@
 * [RxJS & Observables](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4-~-Routing)
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular4--~-Testing)
-* [Optimizations]
+* [Performance](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Performance)
 * [Deployment]
 
 ### Tools
