@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 Angular provides `Unit testing`, `Integration testing` and `E2E (End-to-End) testing` all of which are very different from each other.
 
 Unit testing works by isolating small "units" of code so that it can be tested from every angle while E2E testing works by testing full areas of the application by running a test through its entire stack of operations against a special HTTP server from the start to the end (hence end to end).
@@ -25,17 +25,20 @@ Main concepts:
 
 ### References
 [Jasmine Matchers](https://jasmine.github.io/edge/introduction.html#section-Included_Matchers)
+***
 
 
 
 
 
-## Set up a testing environment
+
+
+# Set up a testing environment
 The recommended approach is to install Karma (and all the plugins your project needs) locally in the project directory.
 
 You will need to install `karma-cli` globally if you want to run Karma on Windows from the command line. Then you can run Karma simply by `karma` from anywhere and it will always run the local version.
 
-### Packages
+## Packages
 ```Console
 # Install Karma Commandline Interface:
 npm install karma-cli -g
@@ -59,7 +62,9 @@ npm install jasmine-core --save-dev
 npm install @types/jasmine --save-dev
 ```
 
-### Configuration
+
+
+## Configuration
 In order to serve you well, Karma needs to know about your project in order to test it and this is done via a configuration file. The easiest way to generate an initial configuration file is by using the below command which will ask some configuration questions and will generate `karma.conf.js`.
 ```Console
 karma init
@@ -176,7 +181,9 @@ module.exports = function(config) {
 }
 ```
 
-### Run
+
+
+## Run
 To run the test, we need to start Karma test runner. By default, Karma will look for `karma.conf.js` file.
 ```Console
 karma start
@@ -184,16 +191,19 @@ karma start
 ```Console
 karma start --code-coverage
 ```
+***
 
 
 
 
 
-## Testing
+
+
+# Testing
 Unit testing is also called Isolated testing. It’s the practice of testing small isolated pieces of code. If your test uses some external resource, like the network or a database, it’s not a unit test.
 
 
-### Setup and teardown
+## Setup and teardown
 Sometimes in order to test a feature, we need to perform some setup. These activities are called setup and teardown (for cleaning up) and Jasmine has a few functions we can use to make this easier:
 * **beforeAll** - This function is called once, before all the specs in `describe` test suite are run.
 * **afterAll** - This function is called once after all the specs in a test suite are finished.
@@ -201,7 +211,8 @@ Sometimes in order to test a feature, we need to perform some setup. These activ
 * **afterEach** - This function is called after each test specification has been run.
 
 
-### Testing with Mocks & Spies
+
+## Testing with Mocks & Spies
 Testing with real instances of dependencies causes our test code to know about the inner workings of other classes resulting in tight coupling and brittle code.
 
 The goal is to test pieces of code in isolation without needing to know about the inner workings of their dependencies.
@@ -278,7 +289,8 @@ describe('Component: Login', () => {
 ```
 
 
-### Angular Test Bed
+
+## Angular Test Bed
 The Angular Test Bed (ATB) is a higher level Angular Only testing framework that allows us to easily test behaviours that depend on the Angular Framework.
 * It allows us to test the interaction of a directive or component with it’s template.
 * It allows us to easily test change detection.
@@ -286,7 +298,8 @@ The Angular Test Bed (ATB) is a higher level Angular Only testing framework that
 * It allows us to test user interaction via clicks & input fields.
 * By using the ATB and fixtures we can inspect the components view through `fixture.debugElement` and also trigger a change detection run by calling `fixture.detectChanges()`.
 
-#### Configuring
+
+### Configuring
 We configure a testing module using the `TestBed` class. This creates a test Angular Module which we can use to instantiate components, perform dependency injection and so on.
 ```JavaScript
 import { BrowserDynamicTestingModule, platformBrowserDynamicTesting } from '@angular/platform-browser-dynamic/testing';
@@ -317,7 +330,8 @@ describe('Component: Login', () => {
 });
 ```
 
-#### Fixtures and DI
+
+### Fixtures and DI
 * Once the ATB is setup we can then use it to instantiate components and resolve dependencies.
 * A `fixture` is a wrapper for a component and it’s template.
 * We create an instance of a component fixture through the TestBed, this injects the AuthService into the component constructor.
@@ -336,7 +350,8 @@ beforeEach(() => {
 });
 ```
 
-#### Change Detection
+
+### Change Detection
 * By using the ATB and `fixtures` we can inspect the components view through `fixture.debugElement` and also trigger a change detection run by calling `fixture.detectChanges()` in order to update the view.
 * A DebugElement is a wrapper to the low level DOM element that represents the components view, via the `fixture.debugElement` property.
 * We can get references to other child nodes by querying this `debugElement` with a `By` class.
@@ -369,15 +384,15 @@ it('login button hidden when the user is authenticated', () => {
 
 
 
-
-
-### Testing Asynchronous Code
+## Testing Asynchronous Code
 There are a few ways we can handle asynchronous code in our tests, one is the Jasmine way and two are Angular specific.
 
-#### Jasmines done function
+
+### Jasmines done function
 * The jasmine `done` function and spy callbacks. We attach specific callbacks to spies so we know when promises are resolves, we add our test code to those callbacks and then we call the `done` function. This works but means we need to know about all the promises in our application and be able to hook into them.
 
-#### async and whenStable
+
+### async and whenStable
 * We can use the Angular `async` and `whenStable` functions, we don’t need to track the promises ourselves but we still need to lay our code out via callback functions which can be hard to read.
 * We wrap our test spec function in another function called `async`.
 * This `async` function executes the code inside it’s body in a special async test zone. This intercepts and keeps track of all promises created in it’s body.
@@ -398,7 +413,8 @@ it('Button label via async() and whenStable()', async(() => {
 }));
 ```
 
-#### fakeAsync and tick
+
+### fakeAsync and tick
 * We can use the Angular `fakeAsync` and `tick` functions, this additionally lets us lay out our async test code as if it were synchronous.
 * Like `async` we wrap the test spec function in a function called `fakeAsync`. The `fakeAsync` function executes the code inside it’s body in a special fake async test zone.
 * We call `tick()` when there are pending asynchronous activities we want to complete. The `tick()` function blocks execution and simulates the passage of time until all pending asynchronous activities complete.
