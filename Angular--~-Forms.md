@@ -1,27 +1,33 @@
-## Introduction
+# Introduction
 Angular provides two ways to work with forms: `template-driven forms` and `reactive forms`, the latter also sometimes called `model-driven forms`.
 
 The two technologies belong to the `@angular/forms` library and share a common set of form control classes.
 
 ### References
 [Reactive Forms Introduction](https://alligator.io/angular/reactive-forms-introduction/)
+***
 
 
 
 
 
-## Template-Driven Forms
+
+
+# Template-Driven Forms
 When we apply `ngModel` directive on a input field, Angular will create a FormControl object and associate it with the input field under the hood. If `ngModel` is used within a form tag, we need to set `name` attribute as well on input field to distinguish it from other control objects.
 
 In Angular, we have one directive called `ngForm` which creates a top-level `FormGroup` instance and binds it to a form to track aggregate form value and validation status. If we have not set this directive on the form element in the template, Angular will apply it automatically under the hood. The `ngForm` directive exposes an output property `ngSubmit` which is used to handle a submit event of a form.
 
 In Angular, we have `ngModelGroup` directive which creates and binds a `FormGroup` instance to a DOM element.
+***
 
 
 
 
 
-## Reactive or Model-Driven Forms
+
+
+# Reactive or Model-Driven Forms
 Reactive forms are also referred to as `model-driven` forms.
 
 With reactive forms, you create a tree of Angular form control objects in the component class and bind them to native form control elements in the component template.
@@ -35,7 +41,7 @@ In a model-driven form to reset the form, we just need to call the function `res
 Reactive forms are synchronous and easy for unit test.
 
 
-### Setup
+## Setup
 In order to use a reactive form in an angular application, we need `npm install @angular/forms` npm package and import the `ReactiveFormsModule` in the application module.
 
 ```JavaScript
@@ -51,7 +57,8 @@ export class AppModule {
 ```
 
 
-### Building Blocks
+
+## Building Blocks
 We represent the form as a model composed of instances of `FormGroups` and `FormControls`.
 
 On the form, we must declare `[formGroup]` as a binding, and `formControlName` as a directive with the corresponding Object key name.
@@ -75,7 +82,8 @@ Angular uses following fundamental block (Essential form classes and directives)
     * **formArrayName** - Syncs a nested `FormArray` to a DOM element.
 
 
-### Validators
+
+## Validators
 Validators are rules which an input control has to follow. If the input doesn’t match the rule then the control is said to be invalid.
 
 When building a reactive form, we don't use HTML 5 attributes on input element in the template for validation. Instead, we assign validators when creating a `FormControl` object.
@@ -91,7 +99,8 @@ Angular comes with a Validators class that has some static methods (validators) 
 * `Validators.pattern(regex-pattern: string)`
 
 
-### Form control state
+
+## Form control state
 The form control instance on our model encapsulates the state of the control itself such as:
 * Dirty & Pristine
     * `dirty` is `true` if the user has changed the value of the control otherwise, it’s `false`.
@@ -173,9 +182,15 @@ class RegistrationComponent implements OnInit {
 	}
 }
 ```
+***
 
 
-### FormBuilder
+
+
+
+
+
+# FormBuilder
 As mentioned earlier, the creation of our form model looks quite wordy as we have to call `new FormGroup()` and `new FormControl` several times to construct the model. Luckily, we’ve used rather low level APIs and we can use a higher level API that makes this task a bit more pleasant.
 
 Angular has a utility class `FormBuilder` which is like a factory that creates FormGroup’s and FormControl’s for us. You have to inject a `FormBuilder` into the component constructor.
