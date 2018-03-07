@@ -34,7 +34,7 @@
 # Angular
 * [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Bootstrapping-an-app)
 * [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Packages)
-* [Modules & NgModules](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Module)
+* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Module)
 * [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Component)
 * [Directives](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Directive)
 * [Pipes]
@@ -47,7 +47,7 @@
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Routing)
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
 * [Optimization & Performance](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Optimization-&-Performance)
-* [Deployment]
+* [Deployment](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Deployment)
 
 ### Tools
 * [webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
