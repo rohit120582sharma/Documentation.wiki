@@ -48,6 +48,7 @@
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
 * [Optimization & Performance](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Optimization-&-Performance)
 * [Deployment](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Deployment)
+* [Tools](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Tools)
 
 ### Tools
 * [webpack.config.js](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
