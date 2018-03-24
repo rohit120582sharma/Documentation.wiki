@@ -1,6 +1,11 @@
 # Git
 Git is an open source, distributed version control system founded in command line interaction. This guide provides the day-to-day setup and commands to use Git locally and connect repositories to GitHub for a complete collaboration workflow.
 
+### References
+* [Git / Github cheat-sheet](https://github.com/github/training-kit/blob/master/downloads/github-git-cheat-sheet.pdf)
+<br>
+<br>
+
 
 
 
@@ -17,6 +22,8 @@ A parallel version of repository. It is contained within the repository, but doe
 
 ### Remote
 The connection of a local repository with one on GitHub. It permits revision history to be synchronized by publishing local commits and downloading any new changes from GitHub.
+<br>
+<br>
 
 
 
@@ -25,10 +32,17 @@ The connection of a local repository with one on GitHub. It permits revision his
 ## Configuring
 The first thing to configure user information for all local repositories when using `Git`. This allows appropriate credit and tractability for project contributions.
 
+Sets the name you want attached to your commit transactions
 ``` 
 $ git config --global user.name "Mona Lisa Octocat"
+```
+
+Sets the email you want attached to your commit transactions
+``` 
 $ git config --global user.email "mona@github.com"
 ```
+<br>
+<br>
 
 
 
@@ -46,6 +60,8 @@ Or downloads a project and its entire version history
 ```
 $ git clone [url]
 ```
+<br>
+<br>
 
 
 
@@ -53,5 +69,29 @@ $ git clone [url]
 
 ## Make changes
 Review edits and craft a commit transaction.
+<br>
+<br>
+
+
+
+
+
+## Integrating Changes
+<br>
+<br>
+
+
+
+
+
+## Sharing & Retrieving
+<br>
+<br>
+
+
+
+
+
+## Save fragments
 
 
