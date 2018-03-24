@@ -2,6 +2,9 @@
 * [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
 * [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
 
+### Tools
+* [Git & GitHub](https://github.com/rohit120582sharma/Documentation/wiki/Git-&-GitHub)
+
 
 # JavaScript
 ### Topics
@@ -10,6 +13,7 @@
 * [Execution Context and Lexical Environment](https://github.com/rohit120582sharma/Documentation/wiki/Execution-Context-and-Lexical-Environment)
 * [Functions](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript:-Functions)
 * [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
+* [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
 ### ES6 / ES7
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
 ### Libraries
