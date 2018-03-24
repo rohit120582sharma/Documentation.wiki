@@ -53,3 +53,19 @@ The prototype property is used primarily for inheritance; you add methods and pr
 When a function is used as a constructor and called with the `new` keyword. Then it creates a new instance object with `__proto__` property which points to function’s prototype object.
 
 The `__proto__` is the actual object that is used in the lookup chain to resolve variables or methods.
+
+***
+
+
+
+
+
+
+
+
+
+# Object-Oriented JavaScript
+## Object Decorator Pattern
+## Functional Class
+## Prototypal Class
+## Pseudoclassical Pattern
