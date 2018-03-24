@@ -24,6 +24,7 @@ A parallel version of repository. It is contained within the repository, but doe
 The connection of a local repository with one on GitHub. It permits revision history to be synchronized by publishing local commits and downloading any new changes from GitHub.
 <br>
 <br>
+<br>
 
 
 
