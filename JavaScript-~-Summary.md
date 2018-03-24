@@ -1,5 +1,5 @@
-# Summary
-## Execution Context (Scope)
+# Core concepts
+## Scope / Execution Context
 Whenever any code is run in JavaScript, it is run inside an `Execution Context`. In other words, every time a function is invoked, a new execution context is created for that function and put on top of the `Call Stack`.
 
 It is read-only and exposed as `[[Scope]]` by browser.
@@ -42,7 +42,7 @@ When a function is used as a constructor and called with the `new` keyword. Then
 
 
 
-## Prototype
+## Prototype chain
 JavaScript has a prototype-based inheritance mechanism where objects (or Classes in some languages) can inherit properties and methods from other objects (or Classes).
 
 ### Prototype property
