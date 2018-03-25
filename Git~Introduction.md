@@ -1,8 +1,18 @@
 # Git
 Git is an open source, distributed version control system founded in command line interaction. This guide provides the day-to-day setup and commands to use Git locally and connect repositories to GitHub for a complete collaboration workflow.
 
+### Flags
+* -a / --all
+* -d
+* -e / --edit
+* -f / --force
+* -i
+* -n / --no-commit
+* -u / --include-untracked
+* -x
+
 ### References
-* [Git / Github cheat-sheet](https://github.com/github/training-kit/blob/master/downloads/github-git-cheat-sheet.pdf)
+* [git-cheatsheet.pdf](https://github.com/rohit120582sharma/Documentation/raw/master/pdf/git-cheatsheet.pdf)
 <br>
 <br>
 
@@ -30,69 +40,12 @@ The connection of a local repository with one on GitHub. It permits revision his
 
 
 
-## Configuring
-The first thing to configure user information for all local repositories when using `Git`. This allows appropriate credit and tractability for project contributions.
+## Git's internal state management system
+### Working directory
+It is in sync with the local filesystem and is representative of the immediate changes made to content in files and directories.
 
-Sets the name you want attached to your commit transactions
-``` 
-$ git config --global user.name "Mona Lisa Octocat"
-```
+### Staging index
+It as a buffer between the working directory and the project history. It tracks "Working Directory" changes, that have been promoted with `git add`, to be stored in the next commit. It is a complex internal caching mechanism.
 
-Sets the email you want attached to your commit transactions
-``` 
-$ git config --global user.email "mona@github.com"
-```
-<br>
-<br>
-
-
-
-
-
-## Create repository
-Start a new repository or obtain one from an existing URL.
-
-Creates a new local repository with the specified name
-```
-$ git init [project-name]
-```
-
-Or downloads a project and its entire version history
-```
-$ git clone [url]
-```
-<br>
-<br>
-
-
-
-
-
-## Make changes
-Review edits and craft a commit transaction.
-<br>
-<br>
-
-
-
-
-
-## Integrating Changes
-<br>
-<br>
-
-
-
-
-
-## Sharing & Retrieving
-<br>
-<br>
-
-
-
-
-
-## Save fragments
-
-
+### Local repository
+Instead of making a change and committing it directly to the central repo, Git developers have the opportunity to accumulate commits in their local repo. The `git commit` command adds changes to a permanent snapshot that lives in the Commit History. Git Snapshots are always committed to the local repository.
