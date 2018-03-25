@@ -2,8 +2,13 @@
 * [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
 * [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
 
-### Tools
-* [Git & GitHub](https://github.com/rohit120582sharma/Documentation/wiki/Git-&-GitHub)
+### Git
+* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
+* [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git~Setting-up-a-repository)
+* [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Saving-changes)
+* [Undoing commits & changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Undoing-commits-&-changes)
+* [Rewriting history](https://github.com/rohit120582sharma/Documentation/wiki/Git~rewriting-history)
+* [Advanced](https://github.com/rohit120582sharma/Documentation/wiki/Git~Advanced)
 
 
 # JavaScript
