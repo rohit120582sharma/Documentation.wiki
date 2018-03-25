@@ -1,18 +1,27 @@
 # Git
-Git is an open source, distributed version control system founded in command line interaction. This guide provides the day-to-day setup and commands to use Git locally and connect repositories to GitHub for a complete collaboration workflow.
+Git is an open source, distributed version control system that allow you to store your code or program on cloud. It also offers features that makes it easy for multiple people to work on same code base.
 
-### Flags
-* -a / --all
-* -d
-* -e / --edit
-* -f / --force
-* -i
-* -n / --no-commit
-* -u / --include-untracked
-* -x
+Each Git repository is tied to a specific directory - the directory where you ran `git init`. Only files from that directory (and sub-directories inside that directory) will be contained in that repository, and you can have different repositories in different directories.
 
 ### References
 * [git-cheatsheet.pdf](https://github.com/rohit120582sharma/Documentation/raw/master/pdf/git-cheatsheet.pdf)
+<br>
+<br>
+
+
+
+
+
+## Solution of major problems
+### Hard-disk failure
+Git saves the code on cloud and synch the files to your local computer. The cloud is basically some remote machine which is much more stable than your local computer.
+
+### Multi-user contribution
+Multi-user have a copy of code on their individual computers and can work on local files offline. Whenever they are ready, they can push those changes to cloud over the internet. If multi-user are working on same file and pushing updates to cloud; then they can use merge tool to resolve the conflicts.
+
+### Version tracking
+VCS (Version Control System) maintains version history, you can revert to any of the previous state of your code. GIT is a distributed version control system where the version history is maintained on your local computer as well as it is maintained on cloud.
+<br>
 <br>
 <br>
 
@@ -32,7 +41,16 @@ A parallel version of repository. It is contained within the repository, but doe
 
 ### Remote
 The connection of a local repository with one on GitHub. It permits revision history to be synchronized by publishing local commits and downloading any new changes from GitHub.
-<br>
+
+### Flags
+* -a / --all
+* -d
+* -e / --edit
+* -f / --force
+* -i
+* -n / --no-commit
+* -u / --include-untracked
+* -x
 <br>
 <br>
 
