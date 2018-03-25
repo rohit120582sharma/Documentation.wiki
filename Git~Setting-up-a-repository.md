@@ -66,10 +66,10 @@ git push origin master
 ## Configuration & Set up
 In addition to configuring a <remote_repo_url>, you may also need to set global/local Git configuration options such as username, or email. The `git config` is a helper tool that provides a shortcut to editing raw git config files on disk.
 
-Git stores configuration options in three separate files:
-* Local: `<repo>/.git/config` – Repository-specific settings
-* Global: `/.gitconfig` – User-specific settings
-* System: `$(prefix)/etc/gitconfig` – System-wide settings
+#### Git stores configuration options in three separate files:
+* **Local** - `<repo>/.git/config` – Repository-specific settings
+* **Global** - `/.gitconfig` – User-specific settings
+* **System** - `$(prefix)/etc/gitconfig` – System-wide settings
 
 #### Define the author name and email to be used for all commits in the current repository
 ```Console
