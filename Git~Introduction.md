@@ -6,7 +6,6 @@ Each Git repository is tied to a specific directory - the directory where you ra
 ### References
 * [git-cheatsheet.pdf](https://github.com/rohit120582sharma/Documentation/raw/master/pdf/git-cheatsheet.pdf)
 <br>
-<br>
 
 
 
@@ -51,7 +50,6 @@ The connection of a local repository with one on GitHub. It permits revision his
 * -n / --no-commit
 * -u / --include-untracked
 * -x
-<br>
 <br>
 
 
