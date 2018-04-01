@@ -240,53 +240,6 @@
 
 
 
-+ Routing
-	+ Install
-		`npm install --save react-router-dom`
-	+ Setup
-		`import { BrowserRouter } from 'react-router-dom'`
-	+ Configuration & Loading component / render JSX
-		+ Route mapping
-			```
-			import { Route, Switch } from 'react-router-dom';
-			...
-			<Switch>
-				<Route path="/" exact component={Posts} />
-				<Route path="/posts/:id" exact component={FullPost} />
-			</Switch>
-			```
-		+ Redirection
-			```
-			import { Redirect } from 'react-router-dom';
-			...
-			<Redirect from="/" to="/posts" />
-			```
-	+ Navigation
-		+ Template
-			+ <Link to="/">Home</Link>
-			+ <NavLink
-				exact
-				to={{
-					pathname: `/posts/${id}`,
-					hash: '#submit',
-					search: '?querySubmit=true'
-				}}>Home</NavLink>
-		+ Programmatically
-			+ this.props.history.push('/');
-		+ Absolute/Relative path
-	+ Extracting route parameters (params, query string, hash)
-		+ High Order Component
-			```
-			import { withRouter } from 'react-router-dom';
-			```
-		+ this.props.location.params
-		+ this.props.match.hash
-		+ this.props.match.search
-	+ Lazy Loading
-	+ Gaurd
-
-
-
 + Third-Party Libraries
 	+ PropTypes for strict type checking
 		```
