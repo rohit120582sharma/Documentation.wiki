@@ -265,6 +265,15 @@ class AppComponent extends Component {
 
 
 
+# Gaurds
+------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
 # API
 ## BrowserRouter Component
 It uses the HTML5 history API (pushState, replaceState and the popstate event) to keep your UI in sync with the URL.
@@ -351,12 +360,3 @@ A match object contains information about how a <Route path> matched the URL. ma
 * **isExact** - (boolean) true if the entire URL was matched (no trailing characters)
 * **path** - (string) The path pattern used to match. Useful for building nested `<Route>s`
 * **url** - (string) The matched portion of the URL. Useful for building nested `<Link>s`
-------------------------------------------------------------------------------------------------
-
-
-
-
-
-
-
-# Gaurds
