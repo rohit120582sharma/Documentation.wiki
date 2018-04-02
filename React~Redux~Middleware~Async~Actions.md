@@ -40,7 +40,7 @@ index.js
 ------------------------------*/
 import thunk from 'redux-thunk';
 ...
-const store = createStore(rootReducer, applyMiddleware(thunk));
+const store = createStore(rootReducer, applyMiddleware(loggingMiddleware, thunk));
 ```
 
 
