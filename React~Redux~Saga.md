@@ -34,7 +34,7 @@ npm install --save redux-saga
 
 
 
-## Create a Saga that watches for actions
+## Create a Saga that watches for actions and triggers an API call
 ```JavaScript
 /*-----------------------------
 sagas.js
