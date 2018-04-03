@@ -82,15 +82,3 @@ const mapDispatchToProps = (dispatch)=>{
 	};
 }
 ```
-***
-<br />
-
-
-
-
-
-
-
-# Redux-Saga
-definition...
-
