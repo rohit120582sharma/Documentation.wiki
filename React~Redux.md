@@ -4,8 +4,20 @@ Redux is a great pattern for centralizing state management with immutable data s
 Redux is all about simplyfying how we store and update application state. It also ensures a one-directional flow, by making the state read-only.
 
 
+### References
+* [https://redux.js.org/introduction](https://redux.js.org/introduction)
+* [https://github.com/markerikson/react-redux-links](https://github.com/markerikson/react-redux-links)
+* [https://github.com/markerikson/redux-ecosystem-links](https://github.com/markerikson/redux-ecosystem-links)
+***
+<br />
 
-## Principals
+
+
+
+
+
+
+# Principals
 ### Single Source of Truth
 Redux uses only one store for all its application state. Since all state resides in one place, Redux calls this the `single source of truth`.
 
@@ -24,10 +36,16 @@ Reducers should be written as `pure` functions, a function with the following ch
 * Its return value depends solely on the values of its parameters.
 * Its arguments should be considered "immutable", meaning they should not be changed.
 * Calling a pure function with the same set of arguments will always return the same value.
+***
+<br />
 
 
 
-## Install
+
+
+
+
+# Install
 We need to install `redux` package to build the store and `react-redux` package that will help us tie together `react` and `redux`.
 
 ```Console
@@ -46,13 +64,13 @@ npm install --save react-redux
 # Configuration and setup (Connecting React to Redux)
 The different parts of the app need to be wired up together. This happens in setup.
 
-## Define action types
+## Define actions
 Actions are plain objects describing what happens in the app, and serve as the sole way to describe an intention to mutate the data.
 
 The only way to modify the state is through emitting an `action` to `store`, which is an object that describes what should change.
 
 
-## Define reducers & action types
+## Define reducers
 The reducer function is responsible to return a representation of the state of the application.
 
 When an `action` is dispatched, a `Reducer` is the function that actually changes the `state` appropriate to that `action` – or returns the existing `state` if the `action` is not applicable to that reducer. The `reducer` function will be called with the current state of the application and the action that causes the state to update.
