@@ -15,7 +15,8 @@ Watcher saga's see every action that is dispatched to the redux store, if it mat
 
 
 ### References
-* [https://redux-saga.js.org/docs/introduction/](https://redux-saga.js.org/docs/introduction/)
+* [https://redux-saga.js.org/](https://redux-saga.js.org/)
+* [https://redux-saga.js.org/docs/api/](https://redux-saga.js.org/docs/api/)
 * [https://redux-saga.js.org/docs/ExternalResources.html](https://redux-saga.js.org/docs/ExternalResources.html)
 ***
 <br />
