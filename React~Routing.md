@@ -266,6 +266,51 @@ class AppComponent extends Component {
 
 
 # Gaurds
+Protected routes (routes that only certain users can access based on their authentication status or some set of criteria) are an important part of any web application.
+
+```JavaScript
+/* -----------------------
+PrivateRoute.js
+----------------------- */
+import React from 'react';
+import { Route, Redirect } from 'react-router-dom';
+
+const PrivateRoute = ({ component: Component, ...rest }) => (
+	<Route {...rest} render={(props) => (
+	    fakeAuth.isAuthenticated === true
+	      ? <Component {...props} />
+	      : <Redirect to={{
+	          pathname: '/login',
+	          state: { from: props.location }
+	        }} />
+	  )} />
+)
+
+export default PrivateRoute;
+```
+
+
+```JavaScript
+/* -----------------------
+App.js
+----------------------- */
+import React, { Component } from 'react';
+import { Switch, Route, Redirect } from 'react-router-dom';
+import PrivateRoute from './PrivateRoute';
+import Public from './Public';
+import Protected from './Protected';
+
+class App extends Component {
+	render(){
+		return (
+			<Switch>
+				<Route path="/public" component={Public} />
+				<PrivateRoute path="/protected" component={Protected} />
+			</Switch>
+		);
+	}
+}
+```
 ------------------------------------------------------------------------------------------------
 
 
