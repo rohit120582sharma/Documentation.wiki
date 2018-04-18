@@ -21,7 +21,10 @@
 * [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
 * [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
 ### ES6 / ES7
-* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
+* [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6#new-syntax)
+* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6#modules)
+* [Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6#generators)
+* [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6#proxy-api)
 ### Libraries
 * [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
 
