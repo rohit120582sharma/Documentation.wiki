@@ -1,7 +1,7 @@
-# Code Splitting
+# Code Splitting / Lazy Loading
 Instead of downloading the entire app before users can use it, code splitting allows you to split your code into small chunks which you can then load on demand.
 
-It is also referred as lazy loading. So lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints, and then loading it once the user has done something that requires, or will require, a new block of code. This speeds up the initial load of the application and lightens its overall weight as some blocks may never even be loaded.
+It is also referred as `lazy loading`. So lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints, and then loading it once the user has done something that requires, or will require, a new block of code. This speeds up the initial load of the application and lightens its overall weight as some blocks may never even be loaded.
 
 The project setup supports code splitting via `dynamic import()`. The `import()` function-like form takes the module name as an argument and returns a Promise which always resolves to the namespace object of the module.
 
