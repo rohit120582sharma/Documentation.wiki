@@ -2,9 +2,11 @@
 React is not a full MVC framework and used to manage specific parts of an application's UI and not others. React provides a virtual DOM implemented entirely as JavaScript classes. React will periodically diff the virtual DOM against the browser DOM, and make the minimal set of changes needed to bring the browser DOM into sync.
 
 
-**Props**: Any data that is passed to a component as part of it’s creation is classed as props. The data flows from the top downwards, ie. from parent to child. If a parent passes new props to an existing child this will trigger the child to re-render. The props are saved for reference throughout the life of the component but the component itself does not have the power to change them.
+#### Props
+Any data that is passed to a component as part of it’s creation is classed as props. The data flows from the top downwards, ie. from parent to child. If a parent passes new props to an existing child this will trigger the child to re-render. The props are saved for reference throughout the life of the component but the component itself does not have the power to change them.
 
-**State**: Any data that a component decides to store within itself is it’s state. State is the sanctuary over which a component can retain complete control. Every time a component’s setState() function is called, it performs the dual actions of both updating the state, and re-rendering the component.
+#### State
+Any data that a component decides to store within itself is it’s state. State is the sanctuary over which a component can retain complete control. Every time a component’s setState() function is called, it performs the dual actions of both updating the state, and re-rendering the component.
 
 
 ### References
@@ -26,19 +28,26 @@ React really forces you to think carefully about the structure of your app, as b
 </div>
 
 Let's understand each area of this architecture:
-**React Views**: React has become the most preferred choice when it comes to writing client side JavaScript applications. It’s code re-usability, writing code in JSX and virtual DOM has made react popular and easy to work with. React Views makes a request for action based on interactions on/with the application. A React component can contain local state, but we avoid this. A functional (stateless) React component will always render the same UI given the same props. By keeping the state in Redux, we can always produce the same UI state given the same store contents.
 
-**Store and Immutable.js**: Store is a single object that holds the complete state of your application. It delegates the reducer with the responsibility of changing state when an action is dispatched. We use Redux which is a library that controls the state of our application. It provides a “unidirectional data flow” that helps to manage and organise data better and makes debugging a lot easier.
+#### React Views
+React has become the most preferred choice when it comes to writing client side JavaScript applications. It’s code re-usability, writing code in JSX and virtual DOM has made react popular and easy to work with. React Views makes a request for action based on interactions on/with the application. A React component can contain local state, but we avoid this. A functional (stateless) React component will always render the same UI given the same props. By keeping the state in Redux, we can always produce the same UI state given the same store contents.
+
+#### Store and Immutable.js
+Store is a single object that holds the complete state of your application. It delegates the reducer with the responsibility of changing state when an action is dispatched. We use Redux which is a library that controls the state of our application. It provides a “unidirectional data flow” that helps to manage and organise data better and makes debugging a lot easier.
 
 We're also using "immutable.js" which is efficient data structure library providing immutable Lists, Maps and more. It relies on structural sharing to reduce memory footprint while staying immutable. It's cheap to determine if a component needs to re-render because Immutable data structures cannot be mutated.
 
-**Saga**: It is a Redux middleware for handling async operations like fetching data from Fusion Production APIs. It makes asynchronous operations look like standard Javascript synchronous code making it easy to read, test, and reason.
+#### Saga
+It is a Redux middleware for handling async operations like fetching data from Fusion Production APIs. It makes asynchronous operations look like standard Javascript synchronous code making it easy to read, test, and reason.
 
-**Action handlers**: It's commonly called action creator which returns a formatted object of the action type and optional payload. They are passed via the Middlewares to the Reducers.
+#### Action handlers
+It's commonly called action creator which returns a formatted object of the action type and optional payload. They are passed via the Middlewares to the Reducers.
 
-**Reducers**: They are simply pure functions whose purpose in life is to accept the state tree and an action from the store; make a copy of the previous state, transform it and then return a new state to the store.
+#### Reducers
+They are simply pure functions whose purpose in life is to accept the state tree and an action from the store; make a copy of the previous state, transform it and then return a new state to the store.
 
-**Selectors**: We use selectors to:
+#### Selectors
+We use selectors to:
 * Reduce the complexity of reducers & components
 * Decouple the rest of app from your state shape
 * Obey the single source of truth principle, even within reducer
@@ -111,11 +120,12 @@ We're using Jest (Read about it [here](https://facebook.github.io/jest/)) becaus
 * Awesome interactive watch mode that reruns only tests that are relevant to your changes.
 * Helpful fail messages.
 * Simple configuration.
-***
+<br />
 
 We're also using Enzyme which is testing utility for React for below reasons:
 * Convenient utilities to work with shallow rendering, static rendered markup or DOM rendering.
 * jQuery-like API to find elements, read props, etc.
+<br />
 
 Here are the libraries which we use along with jest:
 * [babel-jest](https://github.com/facebook/jest/tree/master/packages/babel-jest)  — To support ES6 and ES7 for our tests.
@@ -123,6 +133,7 @@ Here are the libraries which we use along with jest:
 * [react-addons-test-utils](https://www.npmjs.com/package/react-addons-test-utils) — Provides the React TestUtils which we won’t use directly but it is required as a dependency to enzyme.
 * [react-test-renderer](https://github.com/facebook/react/tree/master/packages/react-test-renderer) — Used to grab snapshot of DOM tree rendered by React DOM/ React Native components
 * [redux-mock-store](https://github.com/arnaudbenard/redux-mock-store) — Used to mock our Redux store.
+***
 <br />
 
 
