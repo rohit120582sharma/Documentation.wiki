@@ -70,16 +70,18 @@
 
 
 # React
+* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
 * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React~Bootstrap)
 * [Components](https://github.com/rohit120582sharma/Documentation/wiki/React)
 * [Http](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
-* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing)
 * [Redux](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux)
-* [Redux Middleware Pattern](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Middleware)
-* [Redux Thunk](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Thunk)
-* [Redux Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
+* [Redux - Middleware Pattern](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Middleware)
+* [Redux - Thunk](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Thunk)
+* [Redux - Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
+* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing)
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/React~Testing)
-* [Optimization & Performance](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Development-Workflow)
+* [Performance & Optimization](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization)
+* [Building Tools](https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools)
 
 
 # Node Server
