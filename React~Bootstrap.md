@@ -49,7 +49,7 @@ Install React Bootstrap and Bootstrap from npm. React Bootstrap does not include
 npm install --save react-bootstrap bootstrap@3
 ```
 
-Import Bootstrap CSS and optionally Bootstrap theme CSS in the beginning of your src/index.js file:
+Import Bootstrap CSS and optionally Bootstrap theme CSS in the beginning of your `src/index.js` file:
 ```JavaScript
 import 'bootstrap/dist/css/bootstrap.css';
 import 'bootstrap/dist/css/bootstrap-theme.css';
@@ -57,7 +57,7 @@ import 'bootstrap/dist/css/bootstrap-theme.css';
 // components takes precedence over default styles.
 ```
 
-Import required React Bootstrap components within src/App.js file or your custom component files:
+Import required React Bootstrap components within `src/containers/App/App.js` file or your custom component files:
 ```
 import { Navbar, Jumbotron, Button } from 'react-bootstrap';
 ```
@@ -71,6 +71,8 @@ import { Navbar, Jumbotron, Button } from 'react-bootstrap';
 
 
 # Folders & Files Structure
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_1.png" />
+
 ***
 <br />
 
