@@ -72,7 +72,8 @@
 # React
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
 * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React~Bootstrap)
-* [Components](https://github.com/rohit120582sharma/Documentation/wiki/React)
+* [Components](https://github.com/rohit120582sharma/Documentation/wiki/React~Component)
+* [Components - Advance Features](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Advance)
 * [Http](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
 * [Redux](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux)
 * [Redux - Middleware Pattern](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Middleware)
