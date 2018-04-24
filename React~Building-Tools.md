@@ -56,6 +56,30 @@ export default hot(module)(App)
 
 # Tools
 ## React Dev Tool
+React Developer Tools lets you inspect the React component hierarchy, including component props and state.
+
+
 ## Redux Dev Tool
-## jsprettier
-## sublimelinter
+A live-editing time travel environment for `Redux`.
+
+### Features
+* Lets you inspect every state and action payload
+* Lets you go back in time by “cancelling” actions
+* If you change the reducer code, each “staged” action will be re-evaluated
+* If the reducers throw, you will see during which action this happened, and what the error was
+* With `persistState()` store enhancer, you can persist debug sessions across page reloads
+
+```JavaScript
+import { createStore, combineReducers, applyMiddleware, compose } from 'redux';
+
+// Create Enhancers
+let composeEnhancers = compose;
+/* eslint-disable no-underscore-dangle */
+if(process.env.NODE_ENV === 'development' && window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__){
+	composeEnhancers = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__;
+}
+/* eslint-enable */
+
+// Create store
+const store = createStore(rootReducer, composeEnhancers(applyMiddleware(sagaMiddleware)));
+```
