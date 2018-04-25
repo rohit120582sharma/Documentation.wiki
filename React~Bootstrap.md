@@ -70,6 +70,68 @@ import { Navbar, Jumbotron, Button } from 'react-bootstrap';
 
 
 
+# Add SASS/SCSS
+### Eject
+First you’ll need to eject your project if you haven’t already.
+```Console
+npm run eject
+```
+
+### Install SASS
+The SASS precompiler runs at build time not runtime, therefore we save it with the save-dev switch.
+```Console
+npm install sass-loader node-sass --save-dev
+```
+
+### Edit Webpack Config
+Open file **`config/webpack.config.dev.js`**, locate the existing **css rule** block, duplicate it, and use it as a reference to create a new **scss rule** block. Edit file **`config/webpack.config.prod.js`** in same style.
+
+```
+{
+	test: /\.scss$/,
+	use: [
+		{
+			loader: require.resolve('style-loader'),
+		},
+		{
+			loader: require.resolve('css-loader'),
+			options: {
+				importLoaders: 1,
+			}
+		},
+		{
+			loader: require.resolve('sass-loader'),
+		},
+		{
+			loader: require.resolve('postcss-loader'),
+			options: {
+				ident: 'postcss',
+				plugins: () => [
+					require('postcss-flexbugs-fixes'),
+					autoprefixer({
+						browsers: [
+							'>1%',
+							'last 4 versions',
+							'Firefox ESR',
+							'not ie < 9',  
+						],
+						flexbox: 'no-2009',
+					}),
+				],
+			},
+		},
+	]
+},
+```
+***
+<br />
+
+
+
+
+
+
+
 # Folders & Files Structure
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_1.png" />
 
