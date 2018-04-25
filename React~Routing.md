@@ -6,8 +6,9 @@ Routing is the process of keeping the browser URL in sync with what’s being re
 ### References
 * [https://reacttraining.com/react-router/web/guides/basic-components](https://reacttraining.com/react-router/web/guides/basic-components)
 * [https://www.sitepoint.com/react-router-v4-complete-guide/](https://www.sitepoint.com/react-router-v4-complete-guide/)
-------------------------------------------------------------------------------------------------
-
+* [https://github.com/ReactTraining/react-router/tree/master/packages/react-router-redux](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-redux)
+***
+<br />
 
 
 
@@ -29,10 +30,8 @@ npm install --save react-router-dom
 ## Core Building Blocks
 
 There are three types of components in React Router: router components, route matching components, and navigation components. They are used to set up a basic route from the React Router API.
-
 ***
-
-
+<br />
 
 
 
@@ -58,8 +57,8 @@ ReactDOM.render((
 	</BrowserRouter>
 ), holder)
 ```
-------------------------------------------------------------------------------------------------
-
+***
+<br />
 
 
 
@@ -98,7 +97,8 @@ import { Route, Switch } from 'react-router-dom';
 	<Route component={NoMatch}/>
 </Switch>
 ```
-------------------------------------------------------------------------------------------------
+***
+<br />
 
 
 
@@ -110,14 +110,14 @@ import { Route, Switch } from 'react-router-dom';
 ## Template
 There are three navigation components: `<Link>`, `<NavLink>`, and `<Redirect>`
 
-### Link Component
-A `<Link>` component creates a link in the application. Wherever you render a `<Link>`, an anchor (`<a>`) will be rendered in your application’s HTML. However, using anchor links would result in a browser refresh, which we don’t want. So instead, we can use `<Link>` to navigate to a particular URL and have the view re-rendered without a browser refresh.
+### `Link`
+> A `<Link>` component creates a link in the application. Wherever you render a `<Link>`, an anchor (`<a>`) will be rendered in your application’s HTML. However, using anchor links would result in a browser refresh, which we don’t want. So instead, we can use `<Link>` to navigate to a particular URL and have the view re-rendered without a browser refresh.
 
-### NavLink Component
-The `<NavLink>` is a special type of `<Link>` that can style itself as “active” when its to prop matches the current location.
+### `NavLink`
+> The `<NavLink>` is a special type of `<Link>` that can style itself as “active” when its to prop matches the current location.
 
-### Redirect Component
-Any time that you want to force navigation, you can render a `<Redirect>`. When a `<Redirect>` renders, it will navigate using its prop.
+### `Redirect`
+> Any time that you want to force navigation, you can render a `<Redirect>`. When a `<Redirect>` renders, it will navigate using its prop.
 
 ```JavaScript
 /* -----------------------
@@ -155,7 +155,8 @@ navigateHandler = ()=>{
 	this.props.history.push('/home');
 }
 ```
-------------------------------------------------------------------------------------------------
+***
+<br />
 
 
 
@@ -174,7 +175,7 @@ componentDidMount(){
 }
 ```
 
-## withRouter
+### withRouter
 It is a higher-order component. You can get access to the `history` object’s properties and the closest `<Route>'s match` via the `withRouter` higher-order component. It will pass updated `match`, `location`, and `history` props to the wrapped component whenever it renders.
 ```JavaScript
 /* -----------------------
@@ -183,7 +184,39 @@ MyComponent.js
 import { withRouter } from 'react-router-dom';
 export default withRouter(MyComponent)
 ```
-------------------------------------------------------------------------------------------------
+***
+<br />
+
+
+
+
+
+
+
+# Route Change Events
+```JavaScript
+import React, { Component } from 'react';
+import { withRouter } from 'react-router-dom';
+class App extends Component {
+	constructor(props) {
+		super(props);
+
+		//Here ya go
+		this.props.history.listen((location, action) => {
+			console.log("on route change");
+		});
+	}
+
+	render() {
+		return (
+			<h1>App Component...</h1>
+		);
+	}
+}
+export default withRouter(App);
+```
+***
+<br />
 
 
 
@@ -257,7 +290,8 @@ class AppComponent extends Component {
 	}
 }
 ```
-------------------------------------------------------------------------------------------------
+***
+<br />
 
 
 
@@ -311,7 +345,70 @@ class App extends Component {
 	}
 }
 ```
-------------------------------------------------------------------------------------------------
+***
+<br />
+
+
+
+
+
+
+
+# Router Redux
+## Installation
+```Console
+npm install --save history
+npm install --save react-router-redux@next
+```
+
+
+## Usage
+```JavaScript
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+import { createStore, combineReducers, applyMiddleware } from 'redux';
+import { Provider } from 'react-redux';
+
+import { Route } from 'react-router-dom';
+import { ConnectedRouter, routerReducer, routerMiddleware, push } from 'react-router-redux';
+import createHistory from 'history/createBrowserHistory';
+
+// Create a history of your choosing (we're using a browser history in this case)
+const history = createHistory()
+
+// Build the middleware for intercepting and dispatching navigation actions
+const middlewareRouter = routerMiddleware(history)
+
+// Add the reducer to your store on the `router` key
+// Also apply our middleware for navigating
+const store = createStore(
+	combineReducers({
+		...reducers,
+		router: routerReducer
+	}),
+	applyMiddleware(middlewareRouter)
+)
+
+// Now you can dispatch navigation actions from anywhere!
+// store.dispatch(push('/foo'))
+
+ReactDOM.render(
+	<Provider store={store}>
+		{ /* ConnectedRouter will use the store from Provider automatically */ }
+		<ConnectedRouter history={history}>
+			<div>
+				<Route exact path="/" component={Home}/>
+				<Route path="/about" component={About}/>
+				<Route path="/topics" component={Topics}/>
+			</div>
+		</ConnectedRouter>
+	</Provider>,
+	document.getElementById('root')
+);
+```
+***
+<br />
 
 
 
