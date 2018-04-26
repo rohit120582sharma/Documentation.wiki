@@ -133,8 +133,23 @@ Open file **`config/webpack.config.dev.js`**, locate the existing **css rule** b
 
 
 # Folders & Files Structure
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_1.png" />
+#### Complete source
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_2.png" />
 
+#### Assets
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_3.png" />
+
+#### Components
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_4.png" />
+
+#### Screens
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_5.png" />
+
+#### Services
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_6.png" />
+
+#### Redux & Test
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_1.png" />
 ***
 <br />
 
