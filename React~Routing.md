@@ -22,7 +22,7 @@ The React Router library comprises three packages: `react-router`, `react-router
 
 It’s a third-party library that’s widely popular for its design and simplicity.
 
-```
+```Console
 npm install --save react-router-dom
 ```
 
