@@ -95,10 +95,9 @@ Each JSX element is just syntactic sugar for calling `React.createElement(compon
 
 React DOM uses camelCase property naming convention instead of HTML attribute names. For example, `tabindex` becomes `tabIndex` in JSX. The attribute `class` is also written as `className` since `class` is a reserved word in JavaScript.
 
-### Specifying The React Element Type
-The first part of a JSX tag determines the type of the React element.
-
-When an element type starts with a lowercase letter, it refers to a built-in component like `<div>` or `<span>` and results in a string `'div'` or `'span'` passed to React.createElement. Types that start with a capital letter like `<Foo />` compile to `React.createElement(Foo)` and correspond to a component defined or imported in your JavaScript file.
+#### Specifying The React Element Type
+> The first part of a JSX tag determines the type of the React element.
+> When an element type starts with a lowercase letter, it refers to a built-in component like `<div>` or `<span>` and results in a string `'div'` or `'span'` passed to React.createElement. Types that start with a capital letter like `<Foo />` compile to `React.createElement(Foo)` and correspond to a component defined or imported in your JavaScript file.
 
 
 
@@ -121,7 +120,20 @@ Whenever `state` changes the component will re-render and reflect the new state.
 
 
 ## Events
-The event handlers are triggered by an event in the bubbling phase. To register an event handler for the capture phase, append `Capture` to the event name; for example, instead of using `onClick`, you would use `onClickCapture` to handle the click event in the capture phase.
+In React, you listen to an event by specifying inside your markup both the event you’re listening for and the event handler that will get called.
+
+In React, when you specify an event in JSX, you’re not directly dealing with regular DOM events. Instead, you’re dealing with a React-specific event type known as a `SyntheticEvent`. Your event handlers don’t get native event arguments of type `MouseEvent`, `KeyboardEvent`, and so on. They always get event arguments of type `SyntheticEvent` that wrap your browser’s native event instead.
+
+The event handlers are triggered by an event in the bubbling phase. To register an event handler for the capture phase, append Capture to the event name; for example, instead of using onClick, you would use onClickCapture to handle the click event in the capture phase.
+
+Returning false from an event handler will no longer stop event propagation. Instead, `e.stopPropagation()` or `e.preventDefault()` should be triggered manually, as appropriate.
+
+#### Browser Compatibility
+* A cross-browser wrapper around the browser’s native event. It has the same interface as the browser’s native event, except the events work identically across all browsers. By wrapping all the native events as an object of type `SyntheticEvent`, React frees you from dealing with event-handling quirks.
+
+#### Improved Performance
+* In complex UIs, the more event handlers you have, the more memory your app takes up. Manually dealing with that isn’t difficult, but it is a bit tedious as you try to group events under a common parent.
+* React never directly attaches event handlers to the DOM elements. It uses one event handler at the root of your document that is responsible for listening to all events and calling the appropriate event handler as necessary.
 ***
 <br />
 
@@ -192,45 +204,55 @@ ReactDOM.render(<ul>{listItems}</ul>, document.getElementById('root'));
 # State & Lifecycle - Creation
 We can declare special methods on the component class to run some code when a component creates, mounts and unmounts:
 
-## Creation phase
-* **constructor(props)**
-    * Do: call `super(props)` and setup `state`
-    * Don't: cause side-effects
-* **componentWillMount()**
-    * Do: update `state`, last minute optimization
-    * Don't: cause side-effects
-* **render()**
-    * Prepare & structure your JSX code
-* **Render child components**
-* **componentDidMount()**
-    * Do: cause side-effects
-    * Don't: update `state` (triggers re-render)
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/life-cycle_phase.jpg" />
+</div>
+
+## The Initial Rendering Phase
+When your component is about to start its life and make its way to the DOM, the following lifecycle methods get called.
+
+#### Default Props
+This property on the component allows you to specify the default value of `this.props`. This gets run before your component is even created or any props from parent components are passed in.
+
+#### constructor(props)
+This steps happens when a component is initiated. You get the chance to call `super(props)` method and specify the default value of `this.state` as part of your component’s creation.
+
+#### componentWillMount
+This is the last method that gets called before your component gets rendered to the DOM.
+
+#### render
+Prepare & structure your JSX code. If you don’t want to render anything, simply return null or false.
+
+#### componentDidMount
+This method gets called immediately after your component renders and gets placed on the DOM. At this point, you can safely perform any side-effects calls.
 
 
 
-## Updating phase (triggered by Internal Change)
-* **componentWillReceiveProps(nextProps)**
-    * triggered by enternal change (Parent)
-    * Do: sync `state` to `props`
-    * Don't: cause side-effects
-* **shouldComponentUpdate(nextProps, nextState)**
-    * Do: decide whether to continue or not
-    * Don't: cause side-effects
-* **componentWillUpdate(nextProps, nextState)**
-    * Do: sync `state` to `props`
-    * Don't: cause side-effects
-* **render()**
-    * prepare & structure your JSX code
-* **Update child component props**
-* **componentDidUpdate()**
-    * Do: cause side-effects
-    * Don't: update `state` (triggers re-render)
+## The Updating phase
+After your components get added to the DOM, they can potentially update and re-render when a prop or state change occurs. During this time, a different collection of lifecycle methods gets called.
+
+#### componentWillReceiveProps(newProps)
+This method is called when the component’s prop value changes. This method receives one argument, and this argument contains the new prop value that is about to be assigned to it.
+
+#### shouldComponentUpdate(newProps, newState)
+Sometimes you don’t want your component to update when a state change occurs. This method allows you to control this updating behavior. If you use this method and return a true value, the component will update. If this method returns a false value, this component will skip updating.
+
+#### componentWillUpdate(newProps, newState)
+This method gets called just before your component is about to update.
+
+#### render
+If you didn’t override the update via `shouldComponentUpdate`, the code inside render gets called again to ensure that your component displays itself properly.
+
+#### componentDidUpdate(currentProps, currentState)
+This method gets called after your component updates and the render method has been called. At this point, you can safely perform any side-effects calls.
 
 
 
-## Removed phase
-* **componentWillUnmount()**
-    * It is one Lifecycle method which gets executed right before a Component is removed from the DOM.
+## The Unmounting/Removing phase
+The last phase to look at is when your component is about to be destroyed and removed from the DOM.
+
+#### componentWillUnmount
+You perform cleanup-related tasks here, such as removing event listeners and stopping timers. After this method gets called, your component is removed from the DOM and you can say goodbye to it.
 ***
 <br />
 
