@@ -134,10 +134,10 @@ Open file **`config/webpack.config.dev.js`**, locate the existing **css rule** b
 
 # Folders & Files Structure
 #### Complete source
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_2.png" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/39f3a22b9815a0d2ac8fbf5202517482317cdebc/images/react_redux_file_architecture_2.png" />
 
 #### Assets
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_3.png" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/39f3a22b9815a0d2ac8fbf5202517482317cdebc/images/react_redux_file_architecture_3.png" />
 
 #### Components
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_4.png" />
@@ -146,7 +146,7 @@ Open file **`config/webpack.config.dev.js`**, locate the existing **css rule** b
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_5.png" />
 
 #### Services
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_6.png" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/39f3a22b9815a0d2ac8fbf5202517482317cdebc/images/react_redux_file_architecture_6.png" />
 
 #### Redux & Test
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_redux_file_architecture_1.png" />
