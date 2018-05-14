@@ -1,4 +1,3 @@
-### Introduction
 Webpack is a module bundling system which means a bundler compiles JavaScript written using some kind of module system like AMD, CommonJS, ES-6 Module etc into plain JavaScript to run in browser. It takes modules with dependencies and generates static assets representing those modules.
 
 Webpack roams over your application source code, looking for `import` statements, building a dependency graph, and emitting one or more bundles. With plugins and rules, Webpack can preprocess and minify different non-JavaScript files such as TypeScript, SASS, and LESS files.
@@ -11,119 +10,247 @@ Webpack can bundle any kind of file: JavaScript, TypeScript, CSS, SASS, LESS, im
 * Mainly used to transpile (compile) JS modules
 * Various "loaders" and "plug-ins" need to be involved for specific transpilations
 * Configured through "webpack.config.js"
+***
+<br />
 
-### Steps
-```Console
-npm install --save-dev webpack
-npm install --save-dev ts-loader
-npm install --save-dev babel-core babel-loader babel-preset-es2015
-npm install --save-dev url-loader raw-loader file-loader
-npm install --save-dev style-loader css-loader
-npm install --save-dev sass-loader node-sass
-npm install --save-dev extract-text-webpack-plugin
-npm install --save-dev html-webpack-plugin
-npm install --save-dev rimraf
-npm install --save-dev webpack-dev-server
+
+
+
+
+
+
+# Packages
+### Webpack
+The Command Line Interface (CLI) to configure and interact with your build. It is simply used to kick off the process using a configuration file and a few flags (e.g. `--env`).
+
+```console
+yarn add webpack -D
 ```
 
-### Configuration
-You determine what webpack does and how it does with a JavaScript configuration file, **`webpack.config.js`**
-* The configuration `imports` dependencies with require statements and exports several objects as properties of a `module.exports` object.
-* entry — the entry-point files that define the bundles. Webpack inspects that file and traverses its `import` dependencies recursively.
-* output — the output folder path and output bundled file-name.
-* module.rules — module is an object with rules for deciding how files are loaded.
-* plugins — creates instances of the plugins.
-```javascript
-const path = require('path');
-const webpack = require('webpack');
-const HtmlWebpackPlugin = require('html-webpack-plugin');
-const ExtractTextPlugin = require('extract-text-webpack-plugin');
+
+### Transpiling
+Babel doesn’t transpile any code without explicitly telling it what to do. It just moves the files from one place to another. The `.babelrc` file is the configuration file for Babel to give instructions on what to do by installing plugins and presets.
+
+The `babel-loader` allows transpiling JavaScript files using Babel and webpack.
+
+The `babel-preset-env` compiles `ES2015+` down to `ES5` by automatically determining the Babel plugins and polyfills you need based on your targeted browser or runtime environments. You can also configure it to only include the polyfills and transforms needed for the browsers you support.
+
+The `babel-preset-react` allows Babel to parse the `JSX` syntax and turns them into React function calls. It includes the following plugins/presets:
+* preset-flow
+* syntax-jsx
+* transform-react-jsx
+* transform-react-display-name
+
+```console
+yarn add babel-core babel-loader babel-preset-env babel-preset-react -D
+```
 
 
-const extractSASS = new ExtractTextPlugin({
-	filename: 'assets/css/style.bundle.css'
-});
-const extractHTML = new HtmlWebpackPlugin({
-	title: 'Todo-App',
-	filename: 'index_dist.html',
-	template: './src/index.html',
-	hash: true
-});
+### Loading Assets (CSS, SCSS, Images)
+The `css-loader` interprets `@import` and `url()` like `import/require()` and will resolve them.
+
+The `style-loader` adds CSS to the DOM by injecting a `<style>` tag. It's recommended to combine style-loader with the `css-loader`.
+
+The `sass-loader` loads a Sass/SCSS file and compiles it to CSS. The `sass-loader` is dependent on another loader `node-sass` which allows you to natively compile `.scss` files to `css` at incredible speed and automatically via a connect middleware.
+
+The `file-loader` instructs Webpack to emit the required object as file and to return its public URL. Usually used for images etc.
+
+```console
+yarn add css-loader style-loader sass-loader node-sass file-loader raw-loader image-webpack-loader -D
+```
 
 
-module.exports = function(env){
-	return {
-		entry: './src/app/app.bootstrap.ts',
-		devtool: 'source-map',
-		devServer: {
-			contentBase: './'
-		},
-		output: {
-			path: path.resolve(__dirname, 'src'),
-			filename: 'assets/js/script.bundle.js'
-		},
-		module: {
-			rules: [
-				{
-					test: /\.html$/,
-					exclude: /node_modules/,
-					use: {
-						loader: 'raw-loader'
-					}
-				},
-				{
-					test: /\.ts$/,
-					exclude: [
-						"node_modules",
-						"./src/**/*.spec.ts"
-					],
-					use: {
-						loader: 'ts-loader'
-					}
-				},
-				{
-					test: /\.js$/,
-					exclude: /node_modules/,
-					use: {
-						loader: 'babel-loader',
-						options: {
-							presets: ['es2015']
-						}
-					}
-				},
-				{
-					test: /\.(png|woff|woff2|eot|ttf|svg)$/,
-					use: {
-						loader: "url-loader"
-					}
-				},
-				{
-					test: /\.(css|scss)$/,
-					use: extractSASS.extract({
-						fallback: 'style-loader', // use style-loader in development
-						use: [
-							{ loader: "css-loader" },  // translates CSS into CommonJS
-							{ loader: "sass-loader" } // compiles Sass to CSS
-						]
-					})
-				}
-			]
-		},
-		plugins: [
-			extractSASS,
-			//extractHTML,
-			new webpack.ProvidePlugin({
-				$: "jquery",
-				jQuery: "jquery",
-				"window.jQuery": "jquery"
-			}),
-			new webpack.ContextReplacementPlugin(
-				/angular(\\|\/)core/,
-				path.resolve(__dirname, '../src')
-			)
-		],
-		cache: true,
-		watch: false
-	};
+### Create landing html
+The `html-webpack-plugin` simplifies creation of HTML files to serve your bundles.
+
+```console
+yarn add html-webpack-plugin -D
+```
+
+
+### Performance increase
+The `CommonsChunkPlugin` is an opt-in feature that creates a separate file (known as a `chunk`), consisting of common modules shared between multiple entry points.
+
+Cache busting - we use `[hash:x]` to create a hash with x, the number of characters you need.
+
+Cleanup
+
+```console
+yarn add rimraf -D
+```
+
+
+### Webpack Dev Server
+Use webpack with a development server that provides live reloading. This should be used for development only.
+
+```console
+yarn add webpack-dev-server -D
+```
+
+
+### Webpack Based Deployments
+The `DefinePlugin` allows you to create global constants which can be configured at compile time. This can be useful for allowing different behavior between development builds and release builds.
+***
+<br />
+
+
+
+
+
+
+
+# Configuration
+You determine what webpack does and how it does with a JavaScript configuration file, **`webpack.config.js`**. The configuration imports dependencies with `require` statements and exports several objects as properties of a `module.exports` object.
+* **entry** — the entry-point files that define the bundles. Webpack inspects that file and traverses its `import` dependencies recursively.
+* **output** — the output folder path and output bundled file-name.
+* **module.rules** — module is an object with rules for deciding how files are loaded.
+* **plugins** — creates instances of the plugins.
+***
+<br />
+
+
+
+
+
+
+
+# React
+### Hot Module Replacement
+There are two ways to achieve it based on other packages used in the project:
+1. `devServer.hot` and `hotModuleReplacementPlugin` enable webpack's Hot Module Replacement feature.
+1. [https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools#hot-module-replacement](https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools#hot-module-replacement)
+
+### React Router and Code Splitting
+Lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints, and then loading it once the user has done something that requires, or will require, a new block of code.
+
+The `babel-plugin-syntax-dynamic-import` package allows parsing of `import()`.
+
+The `react-loadable` is a higher order component for loading components with dynamic imports.
+
+```console
+yarn add react-loadable
+yarn add babel-plugin-syntax-dynamic-import -D
+```
+***
+<br />
+
+
+
+
+
+
+
+# Final
+```JavaScript
+// package.json
+"scripts": {
+	"start:dev": "webpack-dev-server",
+	"clean": "rimraf dist",
+	"build": "NODE_ENV=production && yarn clean && webpack -p"
 }
+```
+
+```JavaScript
+// .babelrc
+{
+	"presets": ["babel-preset-env", "react"],
+	"plugins": ["syntax-dynamic-import"]
+}
+```
+
+```JavaScript
+// webpack.config.js
+const webpack = require('webpack');
+const path = require('path');
+const htmlWebpackPlugin = require('html-webpack-plugin');
+
+const BUILD_PATH = path.join(__dirname, 'dist');
+const APP_PATH = path.join(__dirname, 'src');
+
+const VENDOR_LIBS = ['react', 'react-dom', 'react-router-dom', 'axios', 'redux', 'redux-saga', 'react-redux'];
+
+var config = {
+	entry: {
+		bundle: APP_PATH + '/index.js',
+		vendor: VENDOR_LIBS
+	},
+	output: {
+		path: path.resolve(__dirname, 'dist'),
+		filename: '[name].[hash:8].js', // change with '[name].[chunkhash:8].js' in production
+		publicPath: '/'
+	},
+	module: {
+		rules: [
+			{
+				test: /\.html$/,
+				exclude: /node_modules/,
+				use: {
+					loader: 'raw-loader'
+				}
+			},
+			{
+				test: /\.(js|jsx)$/,
+				exclude: '/node_modules/',
+				loader: 'babel-loader',
+				options: {
+					babelrc: false,
+					presets: ["babel-preset-env", "react"],
+					plugins: ["syntax-dynamic-import"]
+				}
+			},
+			{
+				test: /\.ts$/,
+				exclude: [
+					"node_modules",
+					"./src/**/*.spec.ts"
+				],
+				use: 'ts-loader'
+			},
+			{
+				test: /\.css$/,
+				use: ['style-loader', 'css-loader']
+			},
+			{
+				test: /\.scss$/,
+				use: ['style-loader', 'css-loader', 'sass-loader']
+			},
+			{
+				test: /\.(jpe?g|png|gif|svg)$/i,
+				use: 'file-loader'
+			}
+		]
+	},
+	devServer: {
+		contentBase: BUILD_PATH,
+		port: 9000,
+		compress: true,
+		disableHostCheck: false,
+		open: true,
+		hot: true
+	},
+	plugins: [
+		new htmlWebpackPlugin({
+			template: 'src/index.html'
+		}),
+		new webpack.optimize.CommonsChunkPlugin({
+			names: ['vendor', 'manifest']
+		}),
+		new webpack.HotModuleReplacementPlugin(), // only for development
+		new webpack.DefinePlugin({
+			'process.env.NODE_ENV': JSON.stringify(process.env.NODE_ENV)
+		}),
+		new webpack.ProvidePlugin({
+			$: "jquery",
+			jQuery: "jquery",
+			"window.jQuery": "jquery"
+		}),
+		new webpack.ContextReplacementPlugin(
+			/angular(\\|\/)core/,
+			path.resolve(__dirname, '../src')
+		)
+	],
+	cache: true,
+};
+
+module.exports = config;
 ```
