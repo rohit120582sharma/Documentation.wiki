@@ -28,7 +28,7 @@ yarn add webpack -D
 ```
 
 
-### Transpiling
+### Babel (Transpiling)
 Babel doesn’t transpile any code without explicitly telling it what to do. It just moves the files from one place to another. The `.babelrc` file is the configuration file for Babel to give instructions on what to do by installing plugins and presets.
 
 The `babel-loader` allows transpiling JavaScript files using Babel and webpack.
@@ -46,7 +46,7 @@ yarn add babel-core babel-loader babel-preset-env babel-preset-react -D
 ```
 
 
-### Loading Assets (CSS, SCSS, Images)
+### Loading assets (CSS, SCSS, Images)
 The `css-loader` interprets `@import` and `url()` like `import/require()` and will resolve them.
 
 The `style-loader` adds CSS to the DOM by injecting a `<style>` tag. It's recommended to combine style-loader with the `css-loader`.
@@ -69,7 +69,7 @@ yarn add html-webpack-plugin -D
 
 
 ### Performance increase
-The `CommonsChunkPlugin` is an opt-in feature that creates a separate file (known as a `chunk`), consisting of common modules shared between multiple entry points.
+The `SplitChunksPlugin` is an opt-in feature that creates a separate file (known as a `chunk`), consisting of common modules shared between multiple entry points.
 
 Cache busting - we use `[hash:x]` to create a hash with x, the number of characters you need.
 
@@ -101,6 +101,7 @@ The `DefinePlugin` allows you to create global constants which can be configured
 
 # Configuration
 You determine what webpack does and how it does with a JavaScript configuration file, **`webpack.config.js`**. The configuration imports dependencies with `require` statements and exports several objects as properties of a `module.exports` object.
+* **devtool** — this option controls if and how source maps are generated.
 * **entry** — the entry-point files that define the bundles. Webpack inspects that file and traverses its `import` dependencies recursively.
 * **output** — the output folder path and output bundled file-name.
 * **resolve** — configure how modules are resolved. `resolve.extensions` automatically resolve certain extensions.
@@ -124,14 +125,20 @@ There are two ways to achieve it based on other packages used in the project:
 ### React Router and Code Splitting
 Lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints, and then loading it once the user has done something that requires, or will require, a new block of code.
 
+The `babel-preset-stage-2` includes the following plugins which allow parsing `state` property and any other class level properties:
+* syntax-dynamic-import
+* transform-class-properties
+
 The `babel-plugin-syntax-dynamic-import` package allows parsing of `import()`.
 
 The `react-loadable` is a higher order component for loading components with dynamic imports.
 
 ```console
 yarn add react-loadable
-yarn add babel-plugin-syntax-dynamic-import -D
+yarn add babel-preset-stage-2 babel-plugin-syntax-dynamic-import -D
 ```
+Or custom higher order component for loading components with dynamic imports.
+[https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#lazy-loading](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#lazy-loading)
 ***
 <br />
 
@@ -147,14 +154,14 @@ yarn add babel-plugin-syntax-dynamic-import -D
 "scripts": {
 	"start:dev": "webpack-dev-server",
 	"clean": "rimraf dist",
-	"build": "NODE_ENV=production && yarn clean && webpack -p"
+	"build": "NODE_ENV=production && yarn clean && webpack --config webpack.prod.config.js -p"
 }
 ```
 
 ```JavaScript
 // .babelrc
 {
-	"presets": ["babel-preset-env", "react"],
+	"presets": ["env", "stage-2", "react"],
 	"plugins": ["syntax-dynamic-import"]
 }
 ```
@@ -171,13 +178,14 @@ const APP_PATH = path.join(__dirname, 'src');
 const VENDOR_LIBS = ['react', 'react-dom', 'react-router-dom', 'axios', 'redux', 'redux-saga', 'react-redux'];
 
 var config = {
+	devtool: 'cheap-module-eval-source-map',
 	entry: {
 		bundle: APP_PATH + '/index.js',
 		vendor: VENDOR_LIBS
 	},
 	output: {
 		path: path.resolve(__dirname, 'dist'),
-		filename: '[name].[hash:8].js', // change with '[name].[chunkhash:8].js' in production
+		filename: '[name].[hash:8].js',
 		publicPath: '/'
 	},
 	resolve: {
@@ -198,7 +206,7 @@ var config = {
 				loader: 'babel-loader',
 				options: {
 					babelrc: false,
-					presets: ["babel-preset-env", "react"],
+					presets: ["env", "stage-2", "react"],
 					plugins: ["syntax-dynamic-import"]
 				}
 			},
@@ -236,10 +244,13 @@ var config = {
 		new htmlWebpackPlugin({
 			template: 'src/index.html'
 		}),
-		new webpack.optimize.CommonsChunkPlugin({
+		/*new webpack.optimize.CommonsChunkPlugin({
 			names: ['vendor', 'manifest']
+		}),*/
+		new webpack.optimize.SplitChunksPlugin({
+			names: true
 		}),
-		new webpack.HotModuleReplacementPlugin(), // only for development
+		new webpack.HotModuleReplacementPlugin(),
 		new webpack.DefinePlugin({
 			'process.env.NODE_ENV': JSON.stringify(process.env.NODE_ENV)
 		}),
@@ -253,7 +264,27 @@ var config = {
 			path.resolve(__dirname, '../src')
 		)
 	],
-	cache: true,
+	cache: true
+};
+
+module.exports = config;
+```
+
+```JavaScript
+// webpack.prod.config.js
+var config = {
+	devtool: 'cheap-module-source-map',
+	output: {
+		filename: '[name].[chunkhash:8].js',
+	},
+	plugins: [
+		new htmlWebpackPlugin({
+			title: 'My Demo App',
+			filename: 'index.html',
+			template: 'src/index.html',
+		}),
+		new webpack.optimize.UglifyJsPlugin()
+	]
 };
 
 module.exports = config;
