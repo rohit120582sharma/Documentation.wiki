@@ -71,9 +71,9 @@ yarn add html-webpack-plugin -D
 ### Performance increase
 The `SplitChunksPlugin` is an opt-in feature that creates a separate file (known as a `chunk`), consisting of common modules shared between multiple entry points.
 
-Cache busting - we use `[hash:x]` to create a hash with x, the number of characters you need.
+**Cache busting** - we use `[hash:x]` to create a hash with x, the number of characters you need.
 
-Cleanup
+**Cleanup**
 
 ```console
 yarn add rimraf -D
@@ -154,6 +154,26 @@ output: {
 
 ### Prevent Duplication
 The `SplitChunksPlugin` allows us to extract common dependencies into an existing entry chunk or an entirely new chunk.
+
+```JavaScript
+plugins: [
+	new webpack.optimize.SplitChunksPlugin({
+		name: true
+	})
+]
+```
+
+### Lazy Loading (Dynamic Imports)
+Two similar techniques are supported by webpack when it comes to dynamic code splitting. The first and more preferable approach is to use the `import()` syntax for dynamic imports. Note the use of `chunkFilename`, which determines the name of non-entry chunk files.
+
+```JavaScript
+output: {
+	filename: '[name].[hash:8].bundle.js',
+	chunkFilename: '[name].bundle.js',
+	path: path.resolve(__dirname, 'dist'),
+	publicPath: '/'
+}
+```
 ***
 <br />
 
