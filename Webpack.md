@@ -99,6 +99,70 @@ The `DefinePlugin` allows you to create global constants which can be configured
 
 
 
+# Features
+## Hot Module Replacement
+HMR allows all kinds of modules to be updated at runtime without the need for a full refresh. HMR is not intended for use in production, meaning it should only be used in development.
+
+```JavaScript
+// webpack.config.js
+module.exports = {
+	devServer: {
+		hot: true
+	},
+	plugins: [
+		new webpack.HotModuleReplacementPlugin()
+	]
+}
+```
+
+
+
+## Tree Shaking
+The new webpack 4 release expands on this capability with a way to provide hints to the compiler via the "`sideEffects`" `package.json` flag to denote which files in your project are "pure" and therefore safe to prune if unused. So we can simply mark the property as false to inform webpack that it can safely prune unused exports.
+```JavaScript
+// package.json
+{
+	"sideEffects": false
+}
+```
+
+
+
+## Code Splitting
+Code splitting allows you to split your code into various bundles which can then be loaded on demand or in parallel. There are three general approaches to code splitting available:
+
+### Entry Points
+Manually split code using entry configuration.
+
+**Cache busting** - we use [hash:x] to create a hash with x, the number of characters you need.
+
+As mentioned there are some pitfalls to this approach:
+* If there are any duplicated modules between entry chunks they will be included in both bundles.
+* It isn't as flexible and can't be used to dynamically split code with the core application logic.
+
+```JavaScript
+entry: {
+	index: './src/index.js',
+	another: './src/another-module.js'
+},
+output: {
+	filename: '[name].[hash:8].bundle.js',
+	path: path.resolve(__dirname, 'dist'),
+	publicPath: '/'
+}
+```
+
+### Prevent Duplication
+The `SplitChunksPlugin` allows us to extract common dependencies into an existing entry chunk or an entirely new chunk.
+***
+<br />
+
+
+
+
+
+
+
 # Configuration
 You determine what webpack does and how it does with a JavaScript configuration file, **`webpack.config.js`**. The configuration imports dependencies with `require` statements and exports several objects as properties of a `module.exports` object.
 * **devtool** — this option controls if and how source maps are generated.
