@@ -96,7 +96,7 @@ Open file **`config/webpack.config.dev.js`**, locate the existing **css rule** b
 		{
 			loader: require.resolve('css-loader'),
 			options: {
-				importLoaders: 1,
+				importLoaders: 2,
 			}
 		},
 		{
