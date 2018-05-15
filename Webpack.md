@@ -103,6 +103,7 @@ The `DefinePlugin` allows you to create global constants which can be configured
 You determine what webpack does and how it does with a JavaScript configuration file, **`webpack.config.js`**. The configuration imports dependencies with `require` statements and exports several objects as properties of a `module.exports` object.
 * **entry** — the entry-point files that define the bundles. Webpack inspects that file and traverses its `import` dependencies recursively.
 * **output** — the output folder path and output bundled file-name.
+* **resolve** — configure how modules are resolved. `resolve.extensions` automatically resolve certain extensions.
 * **module.rules** — module is an object with rules for deciding how files are loaded.
 * **plugins** — creates instances of the plugins.
 ***
@@ -178,6 +179,9 @@ var config = {
 		path: path.resolve(__dirname, 'dist'),
 		filename: '[name].[hash:8].js', // change with '[name].[chunkhash:8].js' in production
 		publicPath: '/'
+	},
+	resolve: {
+		extensions: ['.json', '.js', '.jsx']
 	},
 	module: {
 		rules: [
