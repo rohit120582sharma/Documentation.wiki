@@ -225,7 +225,10 @@ export default withRouter(App);
 
 
 # Lazy Loading
-Load the mapped component when particular route gets activated.
+First we need to configure Webpack to allow parsing `dynamic import`.
+[https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react-router-and-code-splitting](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react-router-and-code-splitting)
+
+Then load the mapped component when particular route gets activated.
 
 ```JavaScript
 /* -----------------------
