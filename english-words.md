@@ -1,4 +1,10 @@
 <pre>
+<b>accordance - əˈkôrdns - अनुसार</b>
+
+accordance with - के अनुसार
+</pre>
+
+<pre>
 <b>admiration - ˌadməˈrāSHən - प्रशंसा</b>
 
 Definition:
@@ -7,7 +13,6 @@ Definition:
 Ex:
 1. their admiration for each other was genuine
 </pre>
-
 
 
 <pre>
@@ -21,6 +26,7 @@ Ex:
 </pre>
 
 
+----------------------------------------------------------------------------------------------------------------
 
 
 <pre>
@@ -29,6 +35,31 @@ Ex:
 1. the informal exchange of ideas by spoken words.
 </pre>
 
+<pre>
+<b>comply - kəmˈplī - पालन करना</b>
+
+Definition:
+1. act in accordance with a wish or command.
+
+Ex:
+1. we are unable to <u>comply with</u> your request
+</pre>
+
+<pre>
+<b>confirm - kənˈfərm - की पुष्टि करें</b>
+</pre>
+
+<pre>
+<b>conform - kənˈfôrm - अनुरूप</b>
+
+Definition:
+1. comply with rules, standards, or laws.
+
+conform with - के अनुरूप
+</pre>
+
+
+----------------------------------------------------------------------------------------------------------------
 
 
 <pre>
@@ -38,6 +69,21 @@ Ex:
 </pre>
 
 
+----------------------------------------------------------------------------------------------------------------
+
+
+<pre>
+<b>Excess - ˈekses - अधिक</b>
+
+1. an amount of something that is more than necessary
+
+in excess - अधिक मात्रा में
+in excess of - से अधिक
+</pre>
+
+
+----------------------------------------------------------------------------------------------------------------
+
 
 <pre>
 <b>genuine - ˈjenyo͞oin - वास्तविक</b>
@@ -45,6 +91,8 @@ Ex:
 1. truly what something is said to be; authentic.
 </pre>
 
+
+----------------------------------------------------------------------------------------------------------------
 
 
 <pre>
