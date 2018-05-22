@@ -202,7 +202,7 @@ You determine what webpack does and how it does with a JavaScript configuration 
 
 # React
 ### Hot Module Replacement
-There are two ways to achieve it based on other packages used in the project:
+There are two steps to achieve it based on other packages used in the project:
 1. `devServer.hot` and `hotModuleReplacementPlugin` enable webpack's Hot Module Replacement feature.
 1. [https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools#hot-module-replacement](https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools#hot-module-replacement)
 
