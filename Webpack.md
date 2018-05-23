@@ -121,6 +121,23 @@ The `DefinePlugin` allows you to create global constants which can be configured
 
 
 
+# Configuration
+You determine what webpack does and how it does with a JavaScript configuration file, **`webpack.config.js`**. The configuration imports dependencies with `require` statements and exports several objects as properties of a `module.exports` object.
+* **devtool** — this option controls if and how source maps are generated.
+* **entry** — the entry-point files that define the bundles. Webpack inspects that file and traverses its `import` dependencies recursively.
+* **output** — the output folder path and output bundled file-name.
+* **resolve** — configure how modules are resolved. `resolve.extensions` automatically resolve certain extensions.
+* **module.rules** — module is an object with rules for deciding how files are loaded.
+* **plugins** — creates instances of the plugins.
+***
+<br />
+
+
+
+
+
+
+
 # Features
 ## Hot Module Replacement
 HMR allows all kinds of modules to be updated at runtime without the need for a full refresh. HMR is not intended for use in production, meaning it should only be used in development.
@@ -198,23 +215,6 @@ output: {
 	publicPath: '/'
 }
 ```
-***
-<br />
-
-
-
-
-
-
-
-# Configuration
-You determine what webpack does and how it does with a JavaScript configuration file, **`webpack.config.js`**. The configuration imports dependencies with `require` statements and exports several objects as properties of a `module.exports` object.
-* **devtool** — this option controls if and how source maps are generated.
-* **entry** — the entry-point files that define the bundles. Webpack inspects that file and traverses its `import` dependencies recursively.
-* **output** — the output folder path and output bundled file-name.
-* **resolve** — configure how modules are resolved. `resolve.extensions` automatically resolve certain extensions.
-* **module.rules** — module is an object with rules for deciding how files are loaded.
-* **plugins** — creates instances of the plugins.
 ***
 <br />
 
