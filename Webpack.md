@@ -31,29 +31,51 @@ yarn add webpack -D
 ### Babel (Transpiling)
 Babel doesn’t transpile any code without explicitly telling it what to do. It just moves the files from one place to another. The `.babelrc` file is the configuration file for Babel to give instructions on what to do by installing plugins and presets.
 
-The `babel-loader` allows transpiling JavaScript files using Babel and webpack.
+* **babel-core** - Babel compiler core. The node API for babel has been moved to `babel-core`.
 
-The `babel-preset-env` compiles `ES2015+` down to `ES5` by automatically determining the Babel plugins and polyfills you need based on your targeted browser or runtime environments. You can also configure it to only include the polyfills and transforms needed for the browsers you support.
+* **babel-loader** - It allows transpiling JavaScript files using Babel and webpack.
 
-The `babel-preset-react` allows Babel to parse the `JSX` syntax and turns them into React function calls. It includes the following plugins/presets:
-* preset-flow
-* syntax-jsx
-* transform-react-jsx
-* transform-react-display-name
+* **babel-polyfill** - Since Babel only transforms syntax (like arrow functions), you can use `babel-polyfill` in order to support new globals such as Promise or new native methods like String.padStart (left-pad).
+
+In order to start compiling various features you need to install plugins.
+
+* **babel-plugin-syntax-dynamic-import** - This plugin allows parsing of `import()`.
+
+* **babel-plugin-transform-class-properties** - In JavaScript, current class syntax only allows for you to define methods inside of a class, nothing else. This plugin will transform class properties in such a way that you can define class properties using property initializer syntax (ie. by using the `=` assignment operator).
+
+* **babel-plugin-transform-object-rest-spread** - This plugin allows Babel to transform rest properties for object destructuring assignment and spread properties for object literals.
+
+These dependencies aren’t easy to keep track and if you don’t want to manually specify them all you may install a preset instead.
+
+* **babel-preset-env** - It compiles `ES2015+` down to `ES5` by automatically determining the Babel plugins and polyfills you need based on your targeted browser or runtime environments. You can also configure it to only include the polyfills and transforms needed for the browsers you support.
+
+* **babel-preset-react** - It allows Babel to parse the `JSX` syntax and turns them into React function calls. It includes the following plugins/presets:
+    * preset-flow
+    * syntax-jsx
+    * transform-react-jsx
+    * transform-react-display-name
+
+* **babel-preset-stage-2** - It includes the following plugins which allow parsing `state` property and any other class level properties:
+    * syntax-dynamic-import
+    * transform-class-properties
 
 ```console
-yarn add babel-core babel-loader babel-preset-env babel-preset-react -D
+yarn add babel-core babel-loader babel-polyfill -D
+
+yarn add babel-preset-env babel-preset-react babel-preset-stage-2 -D
+
+yarn add babel-plugin-syntax-dynamic-import babel-plugin-transform-class-properties babel-plugin-transform-object-rest-spread -D
 ```
 
 
 ### Loading assets (CSS, SCSS, Images)
-The `css-loader` interprets `@import` and `url()` like `import/require()` and will resolve them.
+* **css-loader** - It interprets `@import` and `url()` like `import/require()` and will resolve them.
 
-The `style-loader` adds CSS to the DOM by injecting a `<style>` tag. It's recommended to combine style-loader with the `css-loader`.
+* **style-loader** - It adds CSS to the DOM by injecting a `<style>` tag. It's recommended to combine style-loader with the `css-loader`.
 
-The `sass-loader` loads a Sass/SCSS file and compiles it to CSS. The `sass-loader` is dependent on another loader `node-sass` which allows you to natively compile `.scss` files to `css` at incredible speed and automatically via a connect middleware.
+* **sass-loader** - It loads a Sass/SCSS file and compiles it to CSS. The `sass-loader` is dependent on another loader `node-sass` which allows you to natively compile `.scss` files to `css` at incredible speed and automatically via a connect middleware.
 
-The `file-loader` instructs Webpack to emit the required object as file and to return its public URL. Usually used for images etc.
+* **file-loader** - It instructs Webpack to emit the required object as file and to return its public URL. Usually used for images etc.
 
 ```console
 yarn add css-loader style-loader sass-loader node-sass file-loader raw-loader image-webpack-loader -D
@@ -129,12 +151,14 @@ The new webpack 4 release expands on this capability with a way to provide hints
 
 
 ## Code Splitting
-Code splitting allows you to split your code into various bundles which can then be loaded on demand or in parallel. There are three general approaches to code splitting available:
+Code splitting allows you to split your code into various bundles which can then be loaded on demand or in parallel.
+
+There are three general approaches to code splitting available:
 
 ### Entry Points
 Manually split code using entry configuration.
 
-**Cache busting** - we use [hash:x] to create a hash with x, the number of characters you need.
+`Cache busting` - we use [hash:x] to create a hash with x, the number of characters you need.
 
 As mentioned there are some pitfalls to this approach:
 * If there are any duplicated modules between entry chunks they will be included in both bundles.
@@ -206,23 +230,23 @@ There are two steps to achieve it based on other packages used in the project:
 1. `devServer.hot` and `hotModuleReplacementPlugin` enable webpack's Hot Module Replacement feature.
 1. [https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools#hot-module-replacement](https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools#hot-module-replacement)
 
-### React Router and Code Splitting
-Lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints, and then loading it once the user has done something that requires, or will require, a new block of code.
+### React Router and Code Splitting (Route-based splitting vs. Component-based splitting)
+Lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints around components, and then loading it once the user has done something that requires, or will require, a new block of code.
 
-The `babel-preset-stage-2` includes the following plugins which allow parsing `state` property and any other class level properties:
-* syntax-dynamic-import
-* transform-class-properties
+We have 2 options for loading components with dynamic imports:
 
-The `babel-plugin-syntax-dynamic-import` package allows parsing of `import()`.
+* **react-loadable** - It is a small library that makes component-centric code splitting incredibly easy in React. `Loadable` is a higher-order component (a function that creates a component) which lets you dynamically load any module before rendering it into your app.
 
-The `react-loadable` is a higher order component for loading components with dynamic imports.
+* Custom higher order component [https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#lazy-loading](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#lazy-loading)
+
+Also we would require Babel with following presets for transpiling the code:
+* babel-plugin-syntax-dynamic-import
+* babel-preset-stage-2
 
 ```console
 yarn add react-loadable
 yarn add babel-preset-stage-2 babel-plugin-syntax-dynamic-import -D
 ```
-Or custom higher order component for loading components with dynamic imports.
-[https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#lazy-loading](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#lazy-loading)
 ***
 <br />
 
@@ -246,7 +270,7 @@ Or custom higher order component for loading components with dynamic imports.
 // .babelrc
 {
 	"presets": ["env", "stage-2", "react"],
-	"plugins": ["syntax-dynamic-import"]
+	"plugins": ["transform-object-rest-spread", "transform-class-properties", "syntax-dynamic-import"]
 }
 ```
 
@@ -291,7 +315,7 @@ var config = {
 				options: {
 					babelrc: false,
 					presets: ["env", "stage-2", "react"],
-					plugins: ["syntax-dynamic-import"]
+					plugins: ["transform-object-rest-spread", "transform-class-properties", "syntax-dynamic-import"]
 				}
 			},
 			{
