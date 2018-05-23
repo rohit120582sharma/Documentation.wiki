@@ -230,23 +230,8 @@ There are two steps to achieve it based on other packages used in the project:
 1. `devServer.hot` and `hotModuleReplacementPlugin` enable webpack's Hot Module Replacement feature.
 1. [https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools#hot-module-replacement](https://github.com/rohit120582sharma/Documentation/wiki/React~Building-Tools#hot-module-replacement)
 
-### React Router and Code Splitting (Route-based splitting vs. Component-based splitting)
-Lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints around components, and then loading it once the user has done something that requires, or will require, a new block of code.
-
-We have 2 options for loading components with dynamic imports:
-
-* **react-loadable** - It is a small library that makes component-centric code splitting incredibly easy in React. `Loadable` is a higher-order component (a function that creates a component) which lets you dynamically load any module before rendering it into your app.
-
-* Custom higher order component [https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#lazy-loading](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#lazy-loading)
-
-Also we would require Babel with following presets for transpiling the code:
-* babel-plugin-syntax-dynamic-import
-* babel-preset-stage-2
-
-```console
-yarn add react-loadable
-yarn add babel-preset-stage-2 babel-plugin-syntax-dynamic-import -D
-```
+### React Router and Code Splitting (Component-based splitting)
+[https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-router-and-code-splitting-component-based-splitting](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-router-and-code-splitting-component-based-splitting)
 ***
 <br />
 
