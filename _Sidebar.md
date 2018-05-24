@@ -19,6 +19,7 @@
 * [Execution Context and Lexical Environment](https://github.com/rohit120582sharma/Documentation/wiki/Execution-Context-and-Lexical-Environment)
 * [Functions](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript:-Functions)
 * [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
+* [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
 * [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
 ### ES6 / ES7
 * [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6#new-syntax)
