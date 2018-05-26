@@ -226,73 +226,10 @@ export default withRouter(App);
 
 # Lazy Loading
 First we need to configure Webpack to allow parsing `dynamic import`.
-[https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react-router-and-code-splitting](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react-router-and-code-splitting)
+[https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React#react-router-and-code-splitting-component-based-splitting](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React#react-router-and-code-splitting-component-based-splitting)
 
 Then load the mapped component when particular route gets activated.
-
-```JavaScript
-/* -----------------------
-asyncComponent.js
------------------------ */
-import React, { Component } from 'react';
-
-const asyncComponent = (importComponent)=>{
-	return class extends Component {
-		/* --------------------------
-		State
-		-------------------------- */
-		state = {
-			component: null
-		};
-
-
-
-		/* --------------------------
-		Constructor & Life-cycle
-		-------------------------- */
-		componentDidMount(){
-			importComponent()
-				.then((cmd)=>{
-					this.setState({
-						component: cmd.default
-					});
-				})
-				.catch((error)=>{
-					Promise.reject(error);
-				});
-		}
-		render(){
-			const LoadedComponent = this.state.component;
-			return (LoadedComponent ? <LoadedComponent {...this.props} /> : null);
-		}
-	}
-}
-export default asyncComponent;
-```
-
-```JavaScript
-/* -----------------------
-App.js
------------------------ */
-import React, { Component } from 'react';
-import { Route } from 'react-router-dom';
-import asyncComponent from './hoc/asyncComponent';
-
-const asyncPostsComponent = asyncComponent(()=>{
-	return import('./posts/posts.component');
-});
-
-class AppComponent extends Component {
-	render(){
-		return (
-			<div>
-				<h1>Routing</h1>
-				<Route path="/posts" exact component={asyncPostsComponent} />
-			</div>
-		);
-	}
-}
-```
+[https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading)
 ***
 <br />
 
