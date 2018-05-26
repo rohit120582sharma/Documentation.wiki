@@ -50,7 +50,6 @@ console.log(count); // 1
 
 
 # Modules
-## Introduction
 With ES2015 (ES6), we get built-in support for modules in JavaScript. Like with CommonJS, each file is its own module.
 
 Each module is a piece of code that is executed once it is loaded and executed in `strict` mode by default.
@@ -159,7 +158,6 @@ counter++; // TypeError
 
 
 # Iterators
-## Introduction
 A value is considered `iterable` if it has a method whose key is the `Symbol.iterator` that returns a so-called `iterator`. The `iterator` is an object that returns values via its method `next()`. We say: it enumerates items, one per method call.
 
 ```JavaScript
@@ -179,7 +177,6 @@ console.log(it.next()); // { done: true, value: undefined }
 
 
 # Generators
-## Introduction
 Generators are functions which can be exited and later re-entered. Their context (variable binding) will be saved across re-entrances.
 
 Generators are cooperative. which means that it chooses when it will allow an interruption so that it can cooperate with the rest of your program.
@@ -279,7 +276,6 @@ it.next(); // Get it all started
 
 
 # Proxy API
-## Introduction
 The Proxy object is used to define custom behavior for fundamental operations (e.g. property lookup, assignment, enumeration, function invocation, etc).
 
 We use proxies for the intention of blocking direct access to the target function or object.
