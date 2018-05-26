@@ -17,7 +17,7 @@ A live-editing time travel environment for `Redux`.
 * If the reducers throw, you will see during which action this happened, and what the error was
 * With `persistState()` store enhancer, you can persist debug sessions across page reloads
 
-### Configuration
+### Setup
 ```JavaScript
 import { createStore, combineReducers, applyMiddleware, compose } from 'redux';
 
