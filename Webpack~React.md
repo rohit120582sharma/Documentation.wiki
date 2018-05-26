@@ -57,21 +57,3 @@ export default hot(module)(App)
 ```
 ***
 <br />
-
-
-
-
-
-
-# Component-based Code Splitting
-Lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints around components, and then loading it once the user has done something that requires, or will require, a new block of code.
-
-We have 2 options for loading components with dynamic imports:
-
-* **react-loadable** - It is a small library that makes component-centric code splitting incredibly easy in React. `Loadable` is a higher-order component (a function that creates a component) which lets you dynamically load any module before rendering it into your app.
-
-* [Custom higher order component](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading)
-
-Also we would require [Babel](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#babel-transpiling) configuring [`.babelrc`](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#final) with following presets and plugins for transpiling the code:
-* [babel-plugin-syntax-dynamic-import](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#babel-transpiling)
-* [babel-preset-stage-2](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#babel-transpiling)
