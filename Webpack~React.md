@@ -63,7 +63,7 @@ export default hot(module)(App)
 
 
 
-# React Router and Code Splitting (Component-based splitting)
+# Component-based Code Splitting
 Lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints around components, and then loading it once the user has done something that requires, or will require, a new block of code.
 
 We have 2 options for loading components with dynamic imports:
