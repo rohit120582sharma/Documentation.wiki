@@ -72,9 +72,9 @@ We have 2 options for loading components with dynamic imports:
 
 * [Custom higher order component](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading)
 
-Also we would require [Babel](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#babel-transpiling) with following presets for transpiling the code:
-* babel-plugin-syntax-dynamic-import
-* babel-preset-stage-2
+Also we would require Babel with following presets for transpiling the code:
+* [babel-plugin-syntax-dynamic-import](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#babel-transpiling)
+* [babel-preset-stage-2](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#babel-transpiling)
 
 ```console
 yarn add react-loadable
