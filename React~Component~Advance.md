@@ -81,63 +81,60 @@ render() {
 
 
 
-# Context
-Context provides a way to pass data through the component tree without having to pass props down manually at every level.
+# Portal
+Portals provide a first-class way to render children into a DOM node that exists outside the DOM hierarchy of the parent component.
 
-In a typical React application, data is passed top-down (parent to child) via `props`, but this can be cumbersome for certain types of props (e.g. locale preference, UI theme) that are required by many components within an application. `Context` provides a way to share values like this between components without having to explicitly pass a prop through every level of the tree.
-
-Context is designed to share data that can be considered “global” for a tree of React components, such as the current authenticated user, theme, or preferred language.
-
-
-### Provider
-A React component that allows Consumers to subscribe to context changes.
-
-Accepts a `value` prop to be passed to Consumers that are descendants of this Provider. One Provider can be connected to many Consumers.
-
-
-### Consumer
-A React component that subscribes to context changes.
-
-Requires a function as a child. The function receives the current context value and returns a React node.
-
-All Consumers are re-rendered whenever the Provider value changes. Changes are determined by comparing the new and old values using the same algorithm as `Object.is`.
-
+By relying on portals, we have direct access to any element in our page’s DOM and can render content into it, bypassing the traditional parent/child hierarchy we’ve been living under so far.
 
 ```JavaScript
-// Create a context for the theme (with "light" as the default).
-const ThemeContext = React.createContext('light');
+ReactDOM.createPortal(child, container)
+```
 
-class App extends Component {
-	render(){
-		return (
-			<ThemeContext.Provider value="dark">
-				<Toolbar />
-			</ThemeContext.Provider>
+The first argument (child) is any renderable React child, such as an element, string, or fragment. The second argument (container) is a DOM element.
+
+A typical use case for portals is when a parent component has an `overflow: hidden` or` z-index` style, but you need the child to visually “break out” of its container. For example, dialogs, hovercards, and tooltips.
+
+```HTML
+/* Html : index.html */
+<body>
+	<h1 id="colorHeading">Colorizer</h1>
+	<div id="container"></div>
+</body>
+```
+
+```JavaScript
+/* Component : ColorParent.js */
+return (
+	<div className="colorArea">
+		<div style={squareStyle} className="colorSquare"></div>
+		<form onSubmit={this.setNewColor}>
+			<input
+				onChange={this.colorValue}
+				ref={
+					function(el){
+						self._input = el;
+					}
+				}
+				placeholder="Enter a color value"
+			/>
+			<button type="submit">go</button>
+		</form>
+		<ColorLabel color={this.state.bgColor}/>
+	</div>
+);
+```
+
+```JavaScript
+/* Component : ColorLabel.js */
+var heading = document.querySelector("#colorHeading");
+
+class ColorLabel extends React.Component {
+	render() {
+		return ReactDOM.createPortal(
+			": " + this.props.color,
+			heading
 		);
 	}
-}
-
-// A component in the middle doesn't have to pass the theme down explicitly anymore.
-function Toolbar(props) {
-	return (
-		<div>
-			<ThemedButton />
-		</div>
-	);
-}
-
-// Use a Consumer to read the current theme context.
-// React will find the closest theme Provider above and use its value.
-function ThemedButton(props) {
-	return (
-		<ThemeContext.Consumer>
-			{(theme)=>{
-				return (
-					<Button {...props} theme={theme} />
-				);
-			}}
-		</ThemeContext.Consumer>
-	);
 }
 ```
 ***
@@ -204,6 +201,74 @@ class CustomTextInput extends Component {
 			</div>
 		);
 	}
+}
+```
+***
+<br />
+
+
+
+
+
+
+
+# Context
+Context provides a way to pass data through the component tree without having to pass props down manually at every level.
+
+In a typical React application, data is passed top-down (parent to child) via `props`, but this can be cumbersome for certain types of props (e.g. locale preference, UI theme) that are required by many components within an application. `Context` provides a way to share values like this between components without having to explicitly pass a prop through every level of the tree.
+
+Context is designed to share data that can be considered “global” for a tree of React components, such as the current authenticated user, theme, or preferred language.
+
+
+### Provider
+A React component that allows Consumers to subscribe to context changes.
+
+Accepts a `value` prop to be passed to Consumers that are descendants of this Provider. One Provider can be connected to many Consumers.
+
+
+### Consumer
+A React component that subscribes to context changes.
+
+Requires a function as a child. The function receives the current context value and returns a React node.
+
+All Consumers are re-rendered whenever the Provider value changes. Changes are determined by comparing the new and old values using the same algorithm as `Object.is`.
+
+
+```JavaScript
+// Create a context for the theme (with "light" as the default).
+const ThemeContext = React.createContext('light');
+
+class App extends Component {
+	render(){
+		return (
+			<ThemeContext.Provider value="dark">
+				<Toolbar />
+			</ThemeContext.Provider>
+		);
+	}
+}
+
+// A component in the middle doesn't have to pass the theme down explicitly anymore.
+function Toolbar(props) {
+	return (
+		<div>
+			<ThemedButton />
+		</div>
+	);
+}
+
+// Use a Consumer to read the current theme context.
+// React will find the closest theme Provider above and use its value.
+function ThemedButton(props) {
+	return (
+		<ThemeContext.Consumer>
+			{(theme)=>{
+				return (
+					<Button {...props} theme={theme} />
+				);
+			}}
+		</ThemeContext.Consumer>
+	);
 }
 ```
 
