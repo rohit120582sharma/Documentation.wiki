@@ -111,6 +111,8 @@ sagaMiddleware.run(watchFetchUser);
 
 
 # Basic Concepts
+redux-saga provides us with a few different "effects" and helper methods that scoot things along.
+
 ## Saga Helpers
 ### takeEvery
 takes every matching action and runs the instructed saga, can run concurrent tasks.
@@ -132,10 +134,10 @@ function* watchLastAction(){
 
 ## Effect Creators
 ### call
-runs a function, if it returns a promise, pauses the saga until the promise is resolved.
+runs a function, if it returns a promise, pauses the saga until the promise is resolved. It is used when we need to get data asynchronously, and might need to do some stuff in between (like when you use fetch to make an API call). It takes two arguments - a callback, and an optional spread of additional arguments
 
 ### put
-dispatches an action
+tells the middleware to dispatch an action to the Redux store.
 
 ### Others
 fork, select, race, spawn, join, cancel
@@ -143,7 +145,7 @@ fork, select, race, spawn, join, cancel
 ```JavaScript
 function* effect(){
 	let result = yield call(fnToRun, optionalArgsToPassToFn);
-	yield put(actionToDispatch(result));
+	yield put(actionCreators.actionToDispatch(result));
 }
 ```
 
