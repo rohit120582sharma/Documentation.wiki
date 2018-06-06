@@ -14,7 +14,7 @@
 
 # JavaScript
 ### Concepts
-* [JavaScript Engine](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
+* [Runtime Environment & Engine](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
 * [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#concurrency--the-event-loop)
 * [Execution Context and Lexical Environment](https://github.com/rohit120582sharma/Documentation/wiki/Execution-Context-and-Lexical-Environment)
 * [Functions](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript:-Functions)
