@@ -101,6 +101,19 @@ When the event does happen, the event table will simply move the function over t
 ### Event Loop
 It is a process that constantly checks whether the call stack is empty, and whenever it’s empty, it checks if the event queue has any functions waiting to be invoked. If it does, then the first function in the queue gets invoked and moved over into the call stack. If the event queue is empty, then this monitoring process just keeps on running indefinitely.
 
+### Different execution strategy of tasks queued in `task` and `micro-task` queue
+As mentioned before, event loop will pick up a new task from a `task` queue only when `call stack` is empty and there is nothing to execute in a `micro-task` queue.
+
+When JS engine, traverses through the code within a function and encounters web API events such as click, keydown etc, it delegates the task to the runtime environment and now runtime decides where should it queue it’s callback handler (either in `task` queue or `micro-task` queue?).
+
+According to the standard specification, callback handlers of following events are queued in `task` queue
+* DOM/Web events (onclick, onkeydown, XMLHttpRequest etc)
+* Timer events (setTimeout(…), setInterval(…))
+
+Similarly, callback handlers following objects are queued in a `micro-task` queue
+* Promises (resolve(), reject())
+* Browser observers (Mutation observer, Intersection Observer, Performance Observer, Resize Observer)
+
 
 
 
