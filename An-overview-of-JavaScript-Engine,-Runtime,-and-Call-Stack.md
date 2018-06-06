@@ -1,25 +1,36 @@
-## JavaScript Engine
-There are actually several different implementations of JavaScript engines but by far the most popular version is Google Chrome’s V8 engine (which is not limited to the browser but also exists in the server via NodeJS).
+# JavaScript Runtime Environment
+A runtime environment is the execution environment provided to an application by the operating system. In a runtime environment, the application can send instructions or commands to the processor and access other system resources such as RAM, DISK etc. JS engine, Event queues, Event loop and Web/Dom APIs forms the Runtime Environment.
 
-The Engine consists of two main components:
-* _**Memory Heap**_ — this is where the memory allocation happens
-* _**Call Stack**_ — this is where your stack frames are as your code executes
-
-![JavaScript Engine inside](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/javascript_engine.png)
-
-
-
-
-
-## The Runtime
 There are APIs in the browser that have been used by almost any JavaScript developer out there (e.g. `setTimeout`). Those APIs, however, are not provided by the Engine.
 
 We have those things called Web APIs which are provided by browsers, like the DOM, AJAX, setTimeout and much more.
 
 ![Runtime](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/runtime.png)
+***
+<br />
 
 
 
+
+
+
+
+# JavaScript Engine
+A JavaScript engine is a program or an interpreter which executes JavaScript code. A JavaScript engine can be implemented as a standard interpreter, or just-in-time compiler that compiles JavaScript to bytecode in some form.
+
+It does not handle any kind of web/DOM events such as click events, page load events, ajax calls etc.
+
+The Engine consists of two main components:
+* _**Memory Heap**_ — this is where the memory allocation happens
+* _**Call Stack**_ — this is where your stack frames are as your code executes
+
+Heap memory is used to allocate memory for the variables, functions etc whereas Call Stack is a data structure used to execute our JS code.
+
+There are actually several different implementations of JavaScript engines but by far the most popular version is Google Chrome’s V8 engine (which is not limited to the browser but also exists in the server via NodeJS).
+
+V8 was first designed to increase the performance of JavaScript execution inside web browsers. In order to obtain speed, V8 translates JavaScript code into more efficient machine code instead of using an interpreter. It compiles JavaScript code into machine code at execution by implementing a `JIT (Just-In-Time)` compiler like a lot of modern JavaScript engines do such as SpiderMonkey or Rhino (Mozilla). The main difference here is that V8 doesn’t produce bytecode or any intermediate code.
+
+![JavaScript Engine inside](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/javascript_engine.png)
 
 
 ## The Call Stack
@@ -44,11 +55,16 @@ secondFunction();
 * => I'm second!
 */
 ```
+***
+<br />
 
 
 
 
-## Concurrency & the Event Loop
+
+
+
+# Concurrency & the Event Loop
 JavaScript provides a mechanism to avoid blocking code via **`asynchronous callback`** functions.
 
 An asynchronous callback function is just like any other function you’re used to writing in JavaScript, with the added caveat that it doesn’t get executed till later.
