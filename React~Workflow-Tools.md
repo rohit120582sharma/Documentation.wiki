@@ -20,8 +20,20 @@ A live-editing time travel environment for `Redux`.
 ### Setup
 ```JavaScript
 import { createStore, combineReducers, applyMiddleware, compose } from 'redux';
+import createSagaMiddleware from 'redux-saga';
 
-// Create Enhancers
+import { formsReducer, constantReducer, watchFormsSaga } from '../../components/Form';
+
+/* -------------------- Combine reducer -------------------- */
+const rootReducer = combineReducers({
+	forms: formsReducer,
+	constants: constantReducer
+});
+
+/* -------------------- Create middlewares -------------------- */
+const sagaMiddleware = createSagaMiddleware();
+
+/* -------------------- Create Enhancers -------------------- */
 let composeEnhancers = compose;
 /* eslint-disable no-underscore-dangle */
 if(process.env.NODE_ENV === 'development' && window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__){
@@ -29,6 +41,12 @@ if(process.env.NODE_ENV === 'development' && window.__REDUX_DEVTOOLS_EXTENSION_C
 }
 /* eslint-enable */
 
-// Create store
+/* -------------------- Create store -------------------- */
 const store = createStore(rootReducer, composeEnhancers(applyMiddleware(sagaMiddleware)));
+
+/* -------------------- Run the saga -------------------- */
+sagaMiddleware.run(watchFormsSaga);
+
+/* -------------------- Export store -------------------- */
+export default store;
 ```
