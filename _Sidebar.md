@@ -78,6 +78,7 @@
 * [Components - Advance Features](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Advance)
 * [Http](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
 * [Redux](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux)
+* [Redux - Selectors](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Selector)
 * [Redux - Middleware Pattern](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Middleware)
 * [Redux - Thunk](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Thunk)
 * [Redux - Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
