@@ -66,7 +66,9 @@ export const getVisibleTodos = createSelector(
 
 
 # Composing Selectors
-A memoized selector can itself be an input-selector to another memoized selector. Here is `getVisibleTodos` being used as an input-selector to a selector that further filters the todos by keyword:
+The Composed Selectors are built through reselects `createSelector` function. The first argument is an array of selector functions. These can either be base selectors or other composed selectors. `createSelector` gets the values of those selectors and then passes them as variables into a callback that is provided as the second argument. The return value of this callback is going to be the return value of the selector.
+
+Here is `getVisibleTodos` being used as an input-selector to a selector that further filters the todos by keyword:
 
 ```JavaScript
 const getKeyword = state => state.keyword;
