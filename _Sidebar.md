@@ -83,6 +83,7 @@
     * [ Middleware Pattern](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Middleware)
     * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Thunk)
     * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
+    * [Dynamic Reducer](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Code-splitting)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing)
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/React~Testing)
 * [Performance & Optimization](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization)
