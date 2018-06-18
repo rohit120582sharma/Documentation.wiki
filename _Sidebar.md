@@ -99,6 +99,8 @@
 
 # React-Native
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
+* [Adding Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Adding-Icons)
+* [Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Navigation)
 
 
 # Node Server
