@@ -5,6 +5,9 @@ A Redux store's state tree is created from a single reducer function. `combineRe
 
 This library will help if you want to lazily load and execute pieces of your application but still manage your state in a global store. It allows Redux modules to be loaded on-demand, without requiring all Redux modules to be bundled in the main chunk for the store to correctly initialize.
 
+### References
+* [https://github.com/ioof-holdings/redux-dynamic-reducer](https://github.com/ioof-holdings/redux-dynamic-reducer)
+
 ***
 <br />
 
