@@ -179,9 +179,13 @@ console.log(it.next()); // { done: true, value: undefined }
 # Generators
 Generators are functions which can be exited and later re-entered. Their context (variable binding) will be saved across re-entrances.
 
-Generators are cooperative. which means that it chooses when it will allow an interruption so that it can cooperate with the rest of your program.
-
 Generators are declared using the special `*` keyword right after the word `function`.
+
+Calling generator function does not execute its body. Instead, you get a iterator object, with which you can control the execution of the body.
+
+The method call `iterator.next()` continues execution until the next yield.
+
+Generators are cooperative. which means that it chooses when it will allow an interruption so that it can cooperate with the rest of your program.
 
 ### References
 * [http://2ality.com/2015/03/es6-generators.html](http://2ality.com/2015/03/es6-generators.html)
@@ -267,6 +271,18 @@ function* main(){
 var it = main();
 it.next(); // Get it all started
 ```
+***
+<br />
+
+
+
+
+
+
+# Async and Await
+ECMAScript 2017 have async functions which are internally based on generators. Async functions are a syntax sugar to improve the language-level model for writing asynchronous code. Async functions are built on top of ECMAScript 6 features like generators.
+
+The `async` keyword allows us to declare functions that can be suspended with the `await` keyword, just like generators can be suspended with the `yield` keyword. `await` can only be used on Promises, and only within execution stacks of functions wrapped with async. async functions, when executed, return Promises.
 ***
 <br />
 
