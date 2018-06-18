@@ -177,43 +177,31 @@ console.log(it.next()); // { done: true, value: undefined }
 
 
 # Generators
-Generators are functions which can be exited and later re-entered. Their context (variable binding) will be saved across re-entrances.
+Functions that can return multiple values at different time interval, as per the user demands and can manage its internal state are generator functions. A function becomes a GeneratorFunction if it uses the `function*` syntax.
 
-Generators are declared using the special `*` keyword right after the word `function`.
+Generators functions can be exited and later re-entered. Their context (variable binding) will be saved across re-entrances.
 
-Calling generator function does not execute its body. Instead, you get a iterator object, with which you can control the execution of the body.
+Calling generator function does not execute its body. Instead, you get a iterator object, with which you can control the execution of the body. The pause and resume are done using `yield` & `next`.
 
-The method call `iterator.next()` continues execution until the next yield.
-
-Generators are cooperative. which means that it chooses when it will allow an interruption so that it can cooperate with the rest of your program.
+The method call `iterator.next()` continues execution until the next `yield`.
 
 ### References
 * [http://2ality.com/2015/03/es6-generators.html](http://2ality.com/2015/03/es6-generators.html)
 
 
-
 ## yield / *yield
-The `yield` expression is used to pause the function and give out a value.
+The `yield` expression is used to pause the function and give out a value. The `yield` can take in a value when we restart the function. The `*yield` is used to delegate to another outside generator function.
 
-The `yield` can take in a value when we restart the function.
-
-The `*yield` is used to delegate to another outside generator function.
-
+Once paused on a `yield` expression, the generator's code execution remains paused until the generator's `next()` method is called. Each time the generator's `next()` method is called, the generator resumes execution and return the iterator result.
 
 
 ## How to run the `function*`
 * We first invoke the function and store it in a variable
-
-* The invocation of the function returns an iterable object back
-
+* The invocation of the function returns an `iterable` object back
 * We can call `next` on this object to take us to the first `yield` point in the function
-
 * This call will give us back an object with the properties of value and done
-
 * The `done` indicates a true/false on whether the function is completed
-
 * We can continue iterating through this untill we are done or stop at any point
-
 
 
 ## Examples
@@ -280,9 +268,34 @@ it.next(); // Get it all started
 
 
 # Async and Await
-ECMAScript 2017 have async functions which are internally based on generators. Async functions are a syntax sugar to improve the language-level model for writing asynchronous code. Async functions are built on top of ECMAScript 6 features like generators.
+Async/Await is special syntax to work with promises in a more comfort fashion which is surprisingly easy to understand and use.
 
-The `async` keyword allows us to declare functions that can be suspended with the `await` keyword, just like generators can be suspended with the `yield` keyword. `await` can only be used on Promises, and only within execution stacks of functions wrapped with async. async functions, when executed, return Promises.
+Async keyword is used to define an asynchronous function.
+
+Await keyword is used to pause async function execution until a Promise is fulfilled, that is resolved or rejected, and to resume execution of the `async` function after fulfillments. When resumed, the value of the `await` expression is that of the fulfilled `Promise`.
+
+#### Key points:
+* Functions with the async keyword will always return a promise that will either resolve to the value X or throw an error.
+* Await can only be used inside and async function.
+* Multiple awaits will always run in sequential order under a same function.
+* If a promise resolves normally, then await promise returns the result. But in case of a rejection it throws the error, just if there were a throw statement at that line.
+
+```JavaScript
+async function asyncFunction() {
+    const promise = new Promise((resolve, reject) => {
+        setTimeout(() => resolve("i am resolved!"), 1000)
+    });
+
+    const result = await promise; 
+    // wait till the promise resolves (*)
+
+    console.log(result); // "i am resolved!"
+}
+
+asyncFunction();
+```
+
+Async functions are a syntax sugar to improve the language-level model for writing asynchronous code. Async functions are built on top of ECMAScript 6 features like generators.
 ***
 <br />
 
