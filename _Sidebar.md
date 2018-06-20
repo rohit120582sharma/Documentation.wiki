@@ -102,6 +102,8 @@
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
 * [Adding Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Adding-Icons)
 * [Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Navigation)
+* [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Linking-Libraries)
+    * [Custom Fonts](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Custom-fonts)
 
 
 # Node Server
