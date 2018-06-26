@@ -71,6 +71,19 @@ const store = createStore(combineReducers({
 	}, 'forms'), // <== specify the deep model path here
 }));
 ```
+<br/>
+
+### `combineForms` API
+Similar to `combineReducers()` in redux, the `combineForms()` helper function takes a `forms` object where:
+* each key is a string model path
+* each value is either:
+    * (Any) an initial state, or
+    * (Function) an existing reducer
+
+and turns it into a single reducing function:
+* each key/value pair is a `modelReducer()`
+* a `'forms'` key on the same object is a single `formReducer()` that handles all forms for all models.
+
 
 ***
 <br/>
