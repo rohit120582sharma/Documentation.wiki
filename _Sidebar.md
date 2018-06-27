@@ -118,3 +118,7 @@
 * [DBMS & Database Designing](https://github.com/rohit120582sharma/Documentation/wiki/DBMS)
 * [MySQL]()
 * [MangoDB]()
+
+
+# Trouble Shooting
+* [NPM](https://github.com/rohit120582sharma/Documentation/wiki/Trouble-Shooting-~-NPM)
