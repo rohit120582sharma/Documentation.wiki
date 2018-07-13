@@ -1,13 +1,17 @@
 # Introduction
-A versatile, fast, and intuitive library for creating complex and performant forms in React and Redux
+* A versatile, fast, and intuitive library for creating complex and performant forms in React and Redux
 
-Collection of reducer creators and action creators
+* RRF itself persist the state of the form into a model in the redux store. In other words, RRF stores form's data in a model in the redux store.
 
-Form data stored in Redux store in a model
+* RRF provides a collection of reducer creators and action creators that enables us to do all this work without writing much code.
 
-Validation support for forms
+* RRF supports for form validation
 
-If you want to use React-Redux-Form purely for its form validation and not require the form data to be persistent in the redux store, instead if you want it to be persistent in the local state of the component, then you can simply use a local form that is also supported by React-Redux-Form to create forms.
+* If you want to use React-Redux-Form purely for its form validation and not require the form data to be persistent in the redux store, instead if you want it to be persistent in the local state of the component, then you can simply use a `LocalForm` that is also supported by React-Redux-Form to create forms.
+    * Maps form model to local state of the component
+    * Suitable when you don't need form data persistence across component mouting/unmouting
+    * Can still perform form validation using support from React-Redux-Form
+    * Implement `onSubmit` as a arrow function
 
 ### References
 * [https://davidkpiano.github.io/react-redux-form/docs.html](https://davidkpiano.github.io/react-redux-form/docs.html)
@@ -26,24 +30,103 @@ If you want to use React-Redux-Form purely for its form validation and not requi
 
 
 # Getting start
-### Installation
+### Install the dependencies
 ```Console
-npm install react react-dom
-npm install --save redux react-redux
-npm install --save react-redux-form
+npm install react --save
+npm install react-dom --save
+npm install redux --save
+npm install react-redux --save
+npm install react-redux-form --save
 ```
 
 
-### Components
-#### Form
+### Setup your app
+```JavaScript
+import React from 'react';
+import ReactDOM from 'react-dom';
 
-#### LocalForm
-* Maps form model to local state of the component
-* Suitable when you don't need form data persistence across component mouting/unmouting
-* Can still perform form validation using support from React-Redux-Form
-* Implement `onSubmit` as a arrow function
+import { Provider } from 'react-redux';
 
-#### Error
+// We'll create this in next step
+import store from './store.js';
+
+// We'll create this in next step
+import MyForm from './components/MyForm.js';
+
+class App extends React.Component {
+    render() {
+        return (
+            <Provider store={ store }>
+                <MyForm />
+            </Provider>
+        );
+    }
+}
+ReactDOM.render(<App />, document.getElementById('app'));
+```
+
+
+### Setup your store
+```JavaScript
+import { createStore, combineReducers } from 'redux';
+import { combineForms } from 'react-redux-form';
+
+const initialUser = {
+    firstName: '',
+    lastName: '',
+};
+
+export const store = createStore(combineReducers({
+    forms: combineForms({
+        user: initialUser,
+    }, 'forms')
+}));
+```
+
+
+### Setup your form with Validators & Errors
+```JavaScript
+import React from 'react';
+import { Form, Control, Errors } from 'react-redux-form';
+
+class MyForm extends React.Component {
+    handleSubmit(values) {
+        // Do anything you want with the form value
+        console.log(values);
+    }
+    render() {
+        return (
+            <Form model="user" onSubmit={(val) => this.handleSubmit(val)}>
+                <label>Your name?</label>
+                <Control.text
+                    model="user.name"
+                    validators={{
+                        required: (val) => !!val.length,
+                        minLength: (val) => val.length > 8,
+                    }}
+                />
+                <Errors
+                    model="user.username"
+                    messages={{
+                        required: 'Username is required.',
+                        minLength: 'Username must be more than 8 characters.',
+                    }}
+                />
+
+                <label>
+                    <Control.checkbox model="user.remember" />
+                    Remember me
+                </label>
+                
+                <button>Submit!</button>
+            </Form>
+        );
+    }
+}
+
+// No need to connect()!
+export default MyForm;
+```
 
 ***
 <br/>
@@ -147,9 +230,7 @@ Any validation across models is best represented as a form-level validator. For 
 <Form
 	model="user"
 	validators={{
-		'': {
-			passwordsMatch: (vals) => vals.password === vals.confirmPassword,
-		},
+		'passwordsMatch': (vals) => vals.password === vals.confirmPassword,
 	}}>
 		<Control type="password" model=".password" />
 		<Control type="password" model=".confirmPassword" />
@@ -177,13 +258,20 @@ You can have deep validators in the `<Form validators={{...}}>` prop. The empty 
 </Form>
 ```
 
+***
+<br/>
 
 
-## Example
+
+
+
+
+
+# Example
 
 ```JavaScript
 import React, { Component } from 'react';
-import { Breadcrumb, BreadcrumbItem, Button, Row, Col, Label } from 'reactstrap';
+import { Button, Row, Col, Label } from 'reactstrap';
 import { Control, LocalForm, Errors } from 'react-redux-form';
 
 class ContactForm extends Component {
@@ -193,72 +281,111 @@ class ContactForm extends Component {
 	}
 	render(){
 		return (
-			<LocalForm
-				onSubmit={(values) => this.handleSubmit(values)}>
-					<Row className="form-group">
-                        <Label htmlFor="firstname" md={2}>First Name</Label>
-                        <Col md={10}>
-                            <Control.text
-                            	model=".firstname"
-                            	id="firstname"
-                            	name="firstname"
-                                placeholder="First Name"
-                                className="form-control" />
-                        </Col>
-                    </Row>
-                    <Row className="form-group">
-                        <Label htmlFor="lastname" md={2}>Last Name</Label>
-                        <Col md={10}>
-                            <Control.text
-                            	model=".lastname"
-                            	id="lastname"
-                            	name="lastname"
-                                placeholder="Last Name"
-                                className="form-control" />
-                        </Col>
-                    </Row>
-                    <Row className="form-group">
-						<Label htmlFor="email" md={2}>Email</Label>
-						<Col md={10}>
-							<Control.text
-								model=".email"
-								id="email"
-								name="email"
-								placeholder="Email"
-								className="form-control" />
-						</Col>
-					</Row>
-					<Row className="form-group">
-						<Col md={{size: 6, offset: 2}}>
-							<div className="form-check">
-								<Label check>
-									<Control.checkbox
-										model=".agree"
-										name="agree"
-										className="form-check-input"/>
-										{' '} <strong>May we contact you?</strong>
-								</Label>
-							</div>
-						</Col>
-						<Col md={{size: 3, offset: 1}}>
-							<Control.select
-								model=".contactType"
-								name="contactType"
-								className="form-control">
-									<option>Tel.</option>
-									<option>Email</option>
-							</Control.select>
-						</Col>
-					</Row>
-					<Row className="form-group">
-						<Col md={{size:10, offset: 2}}>
-							<Button
-								type="submit"
-								color="primary">
-									Send Feedback
-							</Button>
-						</Col>
-					</Row>
+			<LocalForm onSubmit={(values) => this.handleSubmit(values)}>
+                <Row className="form-group">
+                    <Label htmlFor="firstname" md={2}>First Name</Label>
+                    <Col md={10}>
+                        <Control.text
+                            model=".firstname"
+                            id="firstname"
+                            name="firstname"
+                            placeholder="First Name"
+                            className="form-control"
+                            validators={{
+                                required: (val) => val && val.length,
+                            }} />
+                        <Errors
+                            model=".firstname"
+                            show="touched"
+                            className="text-danger"
+                            messages={{
+                                required: 'Required'
+                            }} />
+                    </Col>
+                </Row>
+                <Row className="form-group">
+                    <Label htmlFor="lastname" md={2}>Last Name</Label>
+                    <Col md={10}>
+                        <Control.text
+                            model=".lastname"
+                            id="lastname"
+                            name="lastname"
+                            placeholder="Last Name"
+                            className="form-control"
+                            validators={{
+                                required: (val) => val && val.length,
+                            }} />
+                        <Errors
+                            model=".lastname"
+                            show="touched"
+                            className="text-danger"
+                            messages={{
+                                required: 'Required'
+                            }} />
+                    </Col>
+                </Row>
+                <Row className="form-group">
+                    <Label htmlFor="email" md={2}>Email</Label>
+                    <Col md={10}>
+                        <Control.text
+                            model=".email"
+                            id="email"
+                            name="email"
+                            placeholder="Email"
+                            className="form-control"
+                            validators={{
+                                required: (val) => val && val.length,
+                                validEmail: (val) => /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$/i.test(val)
+                            }} />
+                        <Errors
+                            model=".email"
+                            show="touched"
+                            className="text-danger"
+                            messages={{
+                                required: 'Required',
+                                validEmail: 'Invalid Email Address',
+                            }} />
+                    </Col>
+                </Row>
+                <Row className="form-group">
+                    <Col md={{size: 6, offset: 2}}>
+                        <div className="form-check">
+                            <Label check>
+                                <Control.checkbox
+                                    model=".agree"
+                                    name="agree"
+                                    className="form-check-input" />
+                                    {' '} <strong>May we contact you?</strong>
+                            </Label>
+                        </div>
+                    </Col>
+                    <Col md={{size: 3, offset: 1}}>
+                        <Control.select
+                            model=".contactType"
+                            name="contactType"
+                            className="form-control"
+                            validators={{
+                                required: (val) => val && val.length
+                            }}>
+                                <option>Tel.</option>
+                                <option>Email</option>
+                        </Control.select>
+                        <Errors
+                            model=".contactType"
+                            show="touched"
+                            className="text-danger"
+                            messages={{
+                                required: 'Required'
+                            }} />
+                    </Col>
+                </Row>
+                <Row className="form-group">
+                    <Col md={{size:10, offset: 2}}>
+                        <Button type="submit" color="primary">
+                            Send Feedback
+                        </Button>
+                    </Col>
+                </Row>
 			</LocalForm>
 		);
 	}
