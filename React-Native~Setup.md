@@ -1,4 +1,3 @@
-# Installation and Setup
 [Create React Native App](https://github.com/react-community/create-react-native-app) is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code
 
 ### References
