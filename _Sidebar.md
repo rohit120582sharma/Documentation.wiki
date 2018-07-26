@@ -92,7 +92,7 @@
     * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading)
 * [Workflow Tools](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools)
     * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#webpack)
-    * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
+    * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
     * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
 
 ### Tools
@@ -102,12 +102,17 @@
 
 # React-Native
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
-* [Installation and Setup](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Setup)
+* [Setup and Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Setup)
 * [Networking](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Networking)
 * [Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Navigation)
 * [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Linking-Libraries)
     * [Custom Fonts](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Custom-fonts)
     * [Adding Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Adding-Icons)
+* [Debugging]()
+* [Testing]()
+* [Performance]()
+* [Deployment]()
+* [Tools]()
 
 
 # Node Server
