@@ -2,6 +2,22 @@
 
 ### References
 * [https://facebook.github.io/react-native/docs/getting-started.html](https://facebook.github.io/react-native/docs/getting-started.html)
+* [https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/](https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/)
+
+#### Mobile features
+* [https://onesignal.com/what-are-push-notifications](https://onesignal.com/what-are-push-notifications)
+* [https://github.com/rebeccahughes/react-native-device-info](https://github.com/rebeccahughes/react-native-device-info)
+
+#### UI
+* [https://github.com/crazycodeboy/react-native-splash-screen](https://github.com/crazycodeboy/react-native-splash-screen)
+* [https://react-native-training.github.io/react-native-elements/](https://react-native-training.github.io/react-native-elements/)
+* [https://github.com/react-native-community/react-native-modal](https://github.com/react-native-community/react-native-modal)
+
+#### Navigation
+* [https://wix.github.io/react-native-navigation](https://wix.github.io/react-native-navigation)
+
+#### Trouble Shooting
+* [https://www.bugsnag.com/](https://www.bugsnag.com/)
 * [https://facebook.github.io/react-native/docs/troubleshooting](https://facebook.github.io/react-native/docs/troubleshooting)
 
 ***
