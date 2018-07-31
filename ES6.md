@@ -1,16 +1,42 @@
 # New Syntax
 #### let, const and Block Scoping
 
-#### Arrow Functions
+<br />
 
-#### Default Function Parameters
+### Arrow Functions
+The **arrow functions**, also known as **fat arrow functions**, are a concise way to write function expressions.
 
-#### Rest and Spread
+* `this` is bound lexically, meaning that fat arrow functions don’t have their own `this` and that `this` refers to the parent scope. The complete list of variables whose values are determined lexically is: `arguments`, `super`, `this`, `new.target`
+* It can’t be used as constructors or generators. Normal functions support `new` via the internal method `[[Construct]]` and the property `prototype`. Arrow functions have neither, which is why `new (() => {})` throws an error.
+* There’s no `arguments` variable available with arrow functions.
+
+Apart from that, there are no observable differences between an arrow function and a normal function. For example, `typeof` and `instanceof` produce the same results:
+```JavaScript
+> typeof (() => {})
+'function'
+> () => {} instanceof Function
+true
+
+> typeof function () {}
+'function'
+> function () {} instanceof Function
+true
+```
+
+<br />
+
+### Default Function Parameters
+
+<br />
+
+### Rest and Spread
 Rest refers to gathering up parameters and putting them all into single array.
 
 Spread refers to spliting out the elements of an array/object or even a string.
 
-#### for...of loop
+<br />
+
+### for...of loop
 ```JavaScript
 var categories = ['hardware', 'software', 'vaporware'];
 for(let item of categories){
@@ -18,8 +44,13 @@ for(let item of categories){
 }
 ```
 
-#### Template Literals
-#### Tag literal
+<br />
+
+### Template Literals
+
+<br />
+
+### Tag literal
 ```JavaScript
 function processInvoice(segments, ...values){
 	console.log(segments);
@@ -32,7 +63,9 @@ processInvoice `Invoice: ${invoiceNum} for ${amount}`;
 // [1350, 2000]
 ```
 
-#### Destructuring
+<br />
+
+### Destructuring
 ```JavaScript
 let count = 0;
 for(let [a, b] of [[5, 10]]){
