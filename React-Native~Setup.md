@@ -1,6 +1,7 @@
 [**Create React Native App**](https://github.com/react-community/create-react-native-app) is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code
 
 ### References
+* [https://alligator.io/react/roadmap-react-native-developer/](https://alligator.io/react/roadmap-react-native-developer/)
 * [https://facebook.github.io/react-native/docs/getting-started.html](https://facebook.github.io/react-native/docs/getting-started.html)
 * [https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/](https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/)
 
@@ -29,18 +30,21 @@
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN_XcodeCommandLineTools.png" />
 </div>
 
-#### Install Homebrew
-> You can skip below command if brew is already installed on your machine
+#### Install Homebrew, Node, and Watchman
+> First install Homebrew. You can skip below command if brew is already installed on your machine
 > ```
 > /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 > ```
 
-#### Install Node and Watchman
+> Then install Node.js which is a JavaScript runtime, to build your JavaScript code. Node comes with `npm`, which lets you install the other dependencies and tools. Make sure Node version is **8.3 or newer**.
 > ```
 > brew install node
+> ```
+
+> Then Watchman which is a file watcher from Facebook. This is used by React Native to figure out when your code changes and rebuild accordingly. It’s like having Xcode do a build each time you save your file.
+> ```
 > brew install watchman
 > ```
-> Node comes with `npm`, which lets you install the other dependencies and tools. Make sure Node version is **8.3 or newer**.
 
 #### Install Global Packages
 > ```
