@@ -42,7 +42,7 @@ React Native currently supports iOS and Android and there are plans to expand to
 
 # Architecture
 <div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_native_architecture.png" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/2b34794bb9c7e5fbfc2e243980f522b5da1d2a9b/images/react_native_architecture.png" />
 </div>
 
 ### Native
