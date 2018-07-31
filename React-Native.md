@@ -1,16 +1,15 @@
 # Introduction
-React Native is a framework developed by Facebook for building Native mobile apps in JavaScript. It's based on ReactJS, a Facebook library for building user interfaces.
+Building a mobile app for iOS and Android can be challenging, because of different programming languages these platforms use. And after you build two different versions of your app you will have to keep them in sync when you add new features.
 
-React introduced some amazing concepts to build UI, and these concepts can be applied not only to web browser, but also to mobile. They include better state management techniques, a unidirectional data flow in applications, component-based UI construction, and much more.
+If you want to build only one version of you app in one programming language which would work on both platforms. That’s when **`React Native`** comes into play.
 
-React Native application is written in JavaScript, it's compiled to Native code, so its performance is much better than so-called hybrid apps. These apps are written in JavaScript, HTML, and CSS and are executed in WebView (a browser embedded inside an app).
+It's a framework based on **`React`** library developed by Facebook for building Native mobile apps in **`JavaScript`**. React introduced some amazing concepts to build UI, and these concepts can be applied not only to web browser, but also to mobile. They include better state management techniques, a unidirectional data flow in applications, component-based UI construction, and much more.
 
-React Native does not depend on HTML or CSS. You write in JavaScript, but this JavaScript is compiled to platform-specific Native code using the React Native bridge. It happens all the time, but it's optimized in a way that the application will run smoothly in 60 fps.
+React Native application does not depend on HTML or CSS and is written in JavaScript, but this JavaScript is compiled to platform-specific **`Native code`** using the **`React Native bridge`**. It happens all the time, but it's optimised in a way that the application will run smoothly in 60 fps, so its performance is much better than so-called hybrid apps. These apps are written in JavaScript, HTML, and CSS and are executed in **`WebView`** (a browser embedded inside an app).
 
-In terms of layouting your application, layout engines for iOS and Android Native apps are different. React Native unites it under one way to layout your application using a modern web technique called `flexbox`.
+In terms of lay-outing your application, **`layout engines`** for iOS and Android Native apps are different. React Native unites it under one way to layout your application using a modern web technique called **`flexbox`**.
 
-### Notes
-* React Native currently supports iOS and Android and there are plans to expand to other platforms.
+React Native currently supports iOS and Android and there are plans to expand to other platforms.
 
 ### References
 * [https://facebook.github.io/react-native/docs/getting-started.html](https://facebook.github.io/react-native/docs/getting-started.html)
