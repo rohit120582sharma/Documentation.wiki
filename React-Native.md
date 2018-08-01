@@ -56,9 +56,16 @@ The `JavaScript` layer is an event loop. Once the `Bridge` passes `Serialized pa
 
 If you update the state, triggering your UI to rerender, for example, React Native will batch `Update UI` and send it to the `Bridge`. `Bridge` will pass this `Serialized batched response` to the `Native` layer, which will process all commands that it can distinguish from a serialized batched response and will `Update UI` accordingly.
 
+***
 <br />
 
-## Threading model
+
+
+
+
+
+
+# Threading model
 It's important to know that everything is done on three main threads:
 * UI (the application's main thread)
 * Native modules
