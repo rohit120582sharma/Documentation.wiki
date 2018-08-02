@@ -102,6 +102,7 @@
 
 # React-Native
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
+* [Application Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Application-Architecture)
 * [Setup and Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Setup)
 * [Networking](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Networking)
 * [Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Navigation)
