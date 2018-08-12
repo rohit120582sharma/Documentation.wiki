@@ -33,6 +33,19 @@ true
 
 
 # Default Function Parameters
+In order to help us create more flexible functions, ES6 introduces `default parameters` for functions.
+
+```JavaScript
+function greeting(name = "Anonymous") {
+	return "Hello " + name;
+}
+console.log(greeting("John")); // Hello John
+console.log(greeting(null)); // Hello John
+console.log(greeting(undefined)); // Hello Anonymous
+console.log(greeting()); // Hello Anonymous
+```
+
+The default parameter kicks in when the argument is not specified (it is `undefined`)
 ***
 <br />
 
