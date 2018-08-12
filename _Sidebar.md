@@ -23,8 +23,8 @@
 * [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
 * [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
 ### ES6 / ES7
-* [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6#new-syntax)
-* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6#modules)
+* [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6~Basic)
+* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6)
 * [Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6#generators)
 * [Async and Await](https://github.com/rohit120582sharma/Documentation/wiki/ES6#async-and-await)
 * [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6#proxy-api)
