@@ -24,6 +24,8 @@ The following page describes enrollment as an **Individual** or as a **Company**
 
 
 ## References
+* [https://www.raywenderlich.com/119-how-to-submit-an-app-to-apple-from-no-account-to-app-store-part-1](https://www.raywenderlich.com/119-how-to-submit-an-app-to-apple-from-no-account-to-app-store-part-2)
+*[https://www.raywenderlich.com/119-how-to-submit-an-app-to-apple-from-no-account-to-app-store-part-2](https://www.raywenderlich.com/119-how-to-submit-an-app-to-apple-from-no-account-to-app-store-part-2)
 * [https://www.raywenderlich.com/3858-publishing-to-the-app-store/lessons/1](https://www.raywenderlich.com/3858-publishing-to-the-app-store/lessons/1)
 
 ***
