@@ -5,7 +5,7 @@ The first step on the path to the App Store is to register as an `Apple develope
 If you don’t yet have an Apple developer account, go to the [Apple Developer](https://developer.apple.com/) site and create a new account.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/create_apple_developer_account.png" width="40%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/create_apple_developer_account.png" width="60%" />
 </div>
 
 Cool, you’re now an Apple developer! You have access to the libraries and tools, but you need to join the paid program to submit apps to the app store.
@@ -21,6 +21,10 @@ Once logged in Apple's [Developer Account](https://developer.apple.com/account/)
 The following page describes enrollment as an **Individual** or as a **Company**. There are two main benefits to enrolling as a company:
 * You’ll be able to invite other people to join your developer account (great for groups of developers working together on the same app).
 * The **Seller** field on the App Store will display your company name (and not your first and last name).
+
+
+## References
+* [https://www.raywenderlich.com/3858-publishing-to-the-app-store/lessons/1](https://www.raywenderlich.com/3858-publishing-to-the-app-store/lessons/1)
 
 ***
 <br />
@@ -46,14 +50,13 @@ The **Certificates, IDs & Profiles** area can also generate **push certificates*
 
 There are many things you’ll need to do from this area. Some of them you’ll only have to do once, such as generating your certificates and registering your devices. Others you’ll have to repeat for every app you make, such as generating development and distribution profiles.
 
-## Generating Certificates
-Make sure the drop down in the upper left says **iOS, tvOS, watchOS**, then click on the + in the upper right.
 
-On the next page, select **iOS App Development** as the certificate type and click **Continue** at the bottom:
+## Generating Certificates
+Make sure the drop down in the upper left says **iOS, tvOS, watchOS**, then click on the + in the upper right. On the next page, select **iOS App Development** as the certificate type and click **Continue** at the bottom:
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_1.png" width="40%" />
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_2.png" width="40%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_1.png" width="45%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_2.png" width="49%" />
 </div>
 <br />
 
@@ -62,8 +65,8 @@ The portal then shows an explanation of how to generate a CSR using **Keychain A
 In the **Certificate Assistant** window, fill in your email address and name, choose **Saved to disk** and click **Continue** to save the file somewhere on your Mac. That’s your CSR created, now to generate that certificate.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_3.png" width="40%" />
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_4.png" width="40%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_3.png" width="45%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_4.png" width="45%" />
 </div>
 <br />
 
@@ -78,10 +81,10 @@ You will now see a screen that says your certificate is ready. Click **Download*
 </div>
 <br />
 
-Click Add in the Keychain Access dialog to complete the installation.
+Click **Add** in the Keychain Access dialog to complete the installation.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_8.png" width="50%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_8.png" width="480" />
 </div>
 <br />
 
@@ -90,16 +93,82 @@ Now that you have your certificate for your development profiles, you need to cr
 Go through the same process as before to submit the same certificate signing request you used for your development certificate:
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_9.png" width="60%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_9.png" width="480" />
 </div>
 <br />
 
 
-## Registering Devices
+## Registering Devices (only for beta release)
+The next step is to register your devices. In your browser on the left-side menu, click **Devices\All** and then, on the right, +.
+
+You need to enter a device name (which can be anything you want) and paste the **UDID** of the device(s) you want to use to run your apps into the appropriate field. When you’re done, click **Continue**.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_10.png" width="53%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_11.png" width="44%" />
+</div>
+<br />
 
 
 ## Creating App IDs
+In a nutshell, an App ID is a combination of a 10-character “seed” prefix generated by Apple, and a suffix created by you, defined as a Bundle ID search string. Together they create a unique identifier for your app.
+
+Now that your device is registered, you need to create an **App ID**. Every app you build will need its own App ID. On the side menu, click **Identifiers\App IDs** and on the right side of the screen click +.
+
+Fill out the description (usually just your app’s name). The seed ID will usually be your Team ID. Now, make sure **Explicit App ID** is selected, and enter the Bundle ID – remember to use a reverse-domain name style string for this, including the name of the app at the end. Click **Continue** when done:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_12.png" width="25%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_13.png" width="45%" />
+</div>
+<br />
+
+You will be prompted to confirm your values, click **Register** at the bottom. Then you will see a Registration Complete message.
+
+You are now ready to create the provisioning profiles.
 
 
 ## Provisioning Profiles
+A provisioning profile brings together a certificate, an App ID and device identifiers. When you get back to Xcode (you’re almost there), you’ll use the provisioning profile you created to bring everything together.
+
+You use **Development** provisioning profiles to build and install versions of your app during your development process. You use **Distribution** provisioning profiles when you submit your apps to the App Store.
+
+1. On the side menu, click **Provisioning Profiles\All**
+1. On the right side of the screen click on the **+**
+1.Choose **iOS App Development**, then click **Continue**:
+1. The next screen asks you to select an App ID for this new profile. Choose the one you just created and click **Continue**:
+1. The next screen asks you to select the certificates for the profile. If you have multiple members on a team, they can be selected here. Select your certificate and click **Continue**:
+1. The next screen asks which registered devices this profile should include. Select the relevant device(s) and click **Continue**:
+1. Finally, enter a name for this profile. You will use the name you specify to identify the profile among other profiles, so make it as descriptive as possible. Click **Continue**:
+1. The final page shows your generated profile and allows you to download it. Go ahead and click **Download**.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_14.png" width="45%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_15.png" width="30%" />
+</div>
+<br />
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_16.png" width="33%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_17.png" width="33%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_18.png" width="33%" />
+</div>
+<br />
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_19.png" width="33%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_20.png" width="50%" />
+</div>
+<br />
+
+Now that you have your development profile, you need to generate the distribution profile. You won’t actually need this profile until you’re ready to submit the app for approval.
+
+In your browser, click **Add Another**. Under **Distribution** select **App Store**, and click **Continue** at the bottom as before.
+
+The next steps are the same as for the development profile. Follow the screens along, name the distribution profile something descriptive and unique, and download it as you did the development profile.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_21.png" width="40%" />
+</div>
+<br />
 
