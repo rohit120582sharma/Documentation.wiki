@@ -14,5 +14,89 @@ To add an internal tester, head to the **Users and Roles** section in iTunes Con
 </div>
 <br />
 
-> Note:
-> If the email address entered is not associated with an Apple ID, your tester will have to create an Apple ID to accept the invitation. This only applies to Internal Testers as they need to access iTunes Connect.
+> Note: If the email address entered is not associated with an Apple ID, your tester will have to create an Apple ID to accept the invitation. This only applies to Internal Testers as they need to access iTunes Connect.
+
+***
+<br />
+
+
+
+
+
+
+
+# Starting Beta Testing
+To start beta testing of your app, go to the **My Apps** section on the iTunes Connect home page and click on your app.
+
+Select the **Activity** tab. This is where you’ll find the build you uploaded earlier.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-33.png" width="70%" />
+</div>
+<br />
+
+Next, click the **TestFlight** tab. Once you’re done, the build status will change to **Ready to Test**:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-34.png" width="70%" />
+</div>
+<br />
+
+Next, click **Add iTunes Connect Users** in the left side menu. You’ll then see a list of your internal testers. Select the ones you’d like to add as internal testers for this build and click **Add**.
+
+All selected testers now receive an email with a link to download and install this build via the TestFlight app.
+
+***
+<br />
+
+
+
+
+
+
+
+# External Testers
+First, click **Test Information** in the left side menu, and fill in all of the necessary information. At a minimum, this includes:
+* Beta App Description
+* Feedback Email
+* Contact Information
+
+Now, click **Add External Testers** in the left side menu. iTunes Connect asks you to create a new testing group. Once you’ve created the group, you can start adding external testers to it. Click **Add Testers** in the pop-up.
+
+You now need to select a build for your external testers. On the **Builds** tab, click the **+** button. Then, select your build and click **Next**:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-35.png" width="45%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-36.png" width="45%" />
+</div>
+<br />
+
+iTunes Connect checks the **Automatically notify testers** check box by default.
+
+***
+<br />
+
+
+
+
+
+
+
+# Testers’ Point of View
+This section will walk you through the steps required from your tester in order to access the build you have just made available.
+
+### Installing TestFlight
+The TestFlight app is available on the AppStore. If you haven’t already, open the AppStore and search for TestFlight. Download the TestFlight app and launch it.
+
+
+### Redeeming Your App
+When a build becomes available, or when you add a new tester, the tester receives an invitation to test the build via TestFlight.
+
+Open the email on your testing device, then click **View in TestFlight**. This will launch TestFlight and redeem the invitation using the Apple ID currently in use in the TestFlight app. You’ll then see the app preview page for your app.
+
+Now tap **INSTALL** and the app will download and appear on your home screen! It’ll have an orange dot near the name in Springboard to indicate it’s a TestFlight install.
+
+From now on, whenever a new version of this app is available, you’ll see a notification from TestFlight. All you need to do is update your app and run the latest version.
+
+
+
