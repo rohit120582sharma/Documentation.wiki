@@ -278,6 +278,8 @@ Go to Xcode and choose **Generic iOS Device** in the scheme chooser:
 </div>
 <br />
 
+Building an app for distribution in the App Store requires using the **Release scheme** in Xcode. To configure your app to be built using the Release scheme, go to **Product → Scheme → Edit Scheme**. Select the **Run** tab in the sidebar, then set the Build Configuration dropdown to **Release**.
+
 Then choose **Product\Archive**:
 
 <div align="center">
