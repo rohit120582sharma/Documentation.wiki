@@ -114,6 +114,8 @@
 * [Performance]()
 * Deployment
     * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~iOS-Deployment)
+* Install & Test
+    * [TestFlight: iOS Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~TestFlight:-iOS-Beta-Testing)
 * [Tools]()
 
 
