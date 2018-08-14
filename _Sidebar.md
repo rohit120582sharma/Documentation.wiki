@@ -112,7 +112,8 @@
 * [Debugging]()
 * [Testing]()
 * [Performance]()
-* [iOS Deployment](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~iOS-Deployment)
+* Deployment
+    * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~iOS-Deployment)
 * [Tools]()
 
 
