@@ -1,5 +1,6 @@
 # Adding Internal Testers
 Apple defines two types of testers for TestFlight:
+
 * **Internal Tester**: This is an iTunes Connect user that has an Admin, App Manager, Legal, Developer, or Marketer role with access to your app. This is usually a team member or a client for whom you’re developing an app. You can add up to 25 internal testers.
 * **External Tester**: This is any user outside of your team that wants to test your app. An external tester has no access to your iTunes Connect account in any way, and can only download and install the app. You can add up to 10,000 external testers.
 
@@ -9,6 +10,7 @@ Internal testers, on the other hand, are instantaneously notified about new buil
 
 To add an internal tester, head to the **Users and Roles** section in iTunes Connect:
 
+<br />
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-32.png" width="70%" />
 </div>
@@ -30,6 +32,7 @@ To start beta testing of your app, go to the **My Apps** section on the iTunes C
 
 Select the **Activity** tab. This is where you’ll find the build you uploaded earlier.
 
+<br />
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-33.png" width="70%" />
 </div>
@@ -37,6 +40,7 @@ Select the **Activity** tab. This is where you’ll find the build you uploaded 
 
 Next, click the **TestFlight** tab. Once you’re done, the build status will change to **Ready to Test**:
 
+<br />
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-34.png" width="70%" />
 </div>
@@ -57,6 +61,7 @@ All selected testers now receive an email with a link to download and install th
 
 # External Testers
 First, click **Test Information** in the left side menu, and fill in all of the necessary information. At a minimum, this includes:
+
 * Beta App Description
 * Feedback Email
 * Contact Information
@@ -65,6 +70,7 @@ Now, click **Add External Testers** in the left side menu. iTunes Connect asks y
 
 You now need to select a build for your external testers. On the **Builds** tab, click the **+** button. Then, select your build and click **Next**:
 
+<br />
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-35.png" width="45%" />
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-36.png" width="45%" />
