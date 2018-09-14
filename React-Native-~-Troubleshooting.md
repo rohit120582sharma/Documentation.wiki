@@ -106,3 +106,18 @@ In Xcode, select Xcode menu, then Preferences, then Locations tab. Select your X
 Refer [link](https://stackoverflow.com/questions/39778607/error-running-react-native-app-from-terminal-ios) for more details
 
 <br />
+
+
+
+
+## “adb not found” error
+You might get the error “adb not found” when trying to run the app on an Android simulator or
+device.
+
+adb stands for [“Android Debug Bridge”](https://developer.android.com/studio/command-line/
+adb.html) and you may need to manually add it to your system PATH variable to ensure that you
+can run the command from anywhere on your system.
+
+#### Mac/ Linux
+Please check the following thread to find detailed instructions on how to add adb as a globally
+available command: [https://stackoverflow.com/questions/10303639/adb-command-not-found](https://stackoverflow.com/questions/10303639/adb-command-not-found)
