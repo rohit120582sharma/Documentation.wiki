@@ -15,7 +15,7 @@
 
 
 # Getting Start:
-## Install Required Software (Mac Steps)
+## Install Required Software
 #### Install Xcode
 > Install Xcode IDE is via the [Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12). You would require a `Apple Developer` account for this. If you don't have an account, first [create an account](https://appleid.apple.com/account).
 >
