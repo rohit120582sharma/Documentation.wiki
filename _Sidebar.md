@@ -102,8 +102,8 @@
 
 # React-Native
 * Architecture
-    * [React-Native Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
-    * [Application Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Application-Architecture)
+    * [React-Native](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
+    * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Application-Architecture)
 * Dev Environment Setup
     * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
     * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
