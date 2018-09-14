@@ -101,10 +101,12 @@
 
 
 # React-Native
-* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
-* [Application Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Application-Architecture)
+* Architecture
+    * [React-Native Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
+    * [Application Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Application-Architecture)
 * Dev Environment Setup
     * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
+    * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
 * [Networking](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Networking)
 * [Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Navigation)
 * [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Linking-Libraries)
@@ -118,6 +120,7 @@
 * Install & Test
     * [TestFlight: iOS Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~TestFlight:-iOS-Beta-Testing)
 * [Tools]()
+* [Troubleshooting](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting)
 
 
 # Node Server
