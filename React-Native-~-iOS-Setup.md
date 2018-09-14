@@ -14,8 +14,7 @@
 
 
 
-# Getting Start:
-## Installing dependencies
+# Installing dependencies
 #### Install Xcode
 > Install Xcode IDE is via the [Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12). You would require a `Apple Developer` account for this. If you don't have an account, first [create an account](https://appleid.apple.com/account).
 >
@@ -52,11 +51,16 @@
 > sudo npm install -g react-native-cli
 > ```
 
-
-
+***
 <br />
 
-## Build Your App
+
+
+
+
+
+
+# Build Your App
 #### Creating an App
 > This will create a directory called my-app inside the current working directory. Inside my-app, this will generate the initial project structure and install all of its dependencies.
 > ```
