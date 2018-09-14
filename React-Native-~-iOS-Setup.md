@@ -85,56 +85,6 @@
 > npm run ios
 > ```
 
-***
 <br />
-
-
-
-
-
-
-
-# Trouble shooting
-#### Cannot find module 'npmlog'
-> ```
-> If you get an error like Cannot find module 'npmlog', try installing npm directly: curl -0 -L https://npmjs.org/install.sh | sudo sh.
-> ```
-
-#### EACCES: permission denied
-> ```
-> npm ERR! Error: EACCES: permission denied, access '/usr/local/lib/node_modules'
-> ```
-> It is permission denied error (in iOS/Mac). Use `sudo` (superhero) prefix for permission.
-
-#### Error code ENOTFOUND
-> ```
-> error code ENOTFOUND
-> 18 error errno ENOTFOUND
-> 19 error network request to https://registry.npmjs.org/create-react-native-app failed, reason: getaddrinfo ENOTFOUND proxy.corp.globant.com proxy.corp.globant.com:3128
-> 20 error network This is a problem related to network connectivity.
-> 20 error network In most cases you are behind a proxy or have bad network settings.
-> 20 error network
-> 20 error network If you are behind a proxy, please make sure that the
-> 20 error network 'proxy' config is set properly.  See: 'npm help config'
-> ```
-> Do clear/comment the below code from C:\Users\<user-name>\.npmrc file
-> ```
-> proxy=http://proxy.corp.globant.com:3128/
-> https-proxy=http://proxy.corp.globant.com:3128
-> ```
-
-#### Unable to find utility 'instruments'
-> ```
-> Found Xcode project TestProject.xcodeproj
-> xcrun: error: unable to find utility "instruments", not a developer   
-> tool or in PATH
->
-> Command failed: xcrun instruments -s
-> xcrun: error: unable to find utility "instruments", not a developer 
-> tool or in PATH
-> ```
-> In Xcode, select Xcode menu, then Preferences, then Locations tab. Select your Xcode version from the dropdown and exit Xcode.
->
-> Refer [link](https://stackoverflow.com/questions/39778607/error-running-react-native-app-from-terminal-ios) for more details
 
 
