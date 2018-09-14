@@ -1,0 +1,183 @@
+[**Create React Native App**](https://github.com/react-community/create-react-native-app) is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code
+
+### References
+* [https://alligator.io/react/roadmap-react-native-developer/](https://alligator.io/react/roadmap-react-native-developer/)
+* [https://facebook.github.io/react-native/docs/getting-started.html](https://facebook.github.io/react-native/docs/getting-started.html)
+* [https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/](https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/)
+
+***
+<br />
+
+
+
+
+
+
+
+# Installing Dependencies
+### Install Homebrew, Node, and Watchman
+First install Homebrew. You can skip below command if brew is already installed on your machine
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Then install Node.js which is a JavaScript runtime, to build your JavaScript code. Node comes with `npm`, which lets you install the other dependencies and tools. Make sure Node version is **8.3 or newer**.
+```
+brew install node
+```
+
+Then Watchman which is a file watcher from Facebook. This is used by React Native to figure out when your code changes and rebuild accordingly. It’s like having Xcode do a build each time you save your file.
+```
+brew install watchman
+```
+<br />
+
+
+
+
+### Install Global Packages
+```
+sudo npm install -g create-react-native-app
+sudo npm install -g react-native-cli
+```
+<br />
+
+
+
+
+### Java Development Kit
+React Native requires a recent version of the Java SE Development Kit (JDK). [Download and install Oracle JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or newer if needed.
+
+<br />
+
+
+
+
+### Android development environment
+#### Install Android Studio
+This is the development environment for Android and it comes with all the tools you need to run Android apps on a simulator or a real device.
+
+[Download and install Android Studio](https://developer.android.com/studio/). Choose a "Custom" setup when prompted to select an installation type. Make sure the boxes next to all of the following are checked:
+
+* `Android SDK`
+* `Android SDK Platform`
+* `Performance (Intel ® HAXM)`
+* `Android Virtual Device`
+
+Then, click "Next" to install all of these components.
+
+> If the checkboxes are grayed out, you will have a chance to install these components later on.
+
+Once setup has finalized and you're presented with the Welcome screen, proceed to the next step.
+
+
+#### Install the Android SDK
+Android Studio installs the latest Android SDK by default. Building a React Native app with native code, however, requires the `Android 8.0 (Oreo)` SDK in particular. Additional Android SDKs can be installed through the SDK Manager in Android Studio.
+
+The SDK Manager can be accessed from the "Welcome to Android Studio" screen. Click on "Configure", then select "SDK Manager".
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_1.png" title="Install Android SDK" />
+</div>
+
+> The SDK Manager can also be found within the Android Studio "Preferences" dialog, under Appearance & Behavior → System Settings → Android SDK.
+
+Select the "SDK Platforms" tab from within the SDK Manager, then check the box next to "Show Package Details" in the bottom right corner. Look for and expand the `Android 8.0 (Oreo)` entry, then make sure the following items are all checked:
+
+* `Android SDK Platform 26`
+* `Google APIs Intel x86 Atom_64 System Image`
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_2.png" title="Install Android SDK" />
+</div>
+
+Next, select the "SDK Tools" tab and check the box next to "Show Package Details" here as well. Look for and expand the "Android SDK Build-Tools" entry, then make sure that 26.0.3 is selected.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_3.png" title="Install Android SDK" />
+</div>
+
+Finally, click "Apply" to download and install the Android SDK and related build tools.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_4.png" title="Install Android SDK" />
+</div>
+
+
+#### Configure the ANDROID_HOME environment variable
+To execute React Native command and run the react native app in emulator you need to setup the ANDROID_HOME environment variable.
+
+Add the following lines to your $HOME/.bash_profile config file:
+
+```cmd
+export ANDROID_HOME=$HOME/Library/Android/sdk
+export PATH=$PATH:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_HOME/tools/bin
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+export PATH=$PATH:$ANDROID_HOME/emulator
+```
+
+> `.bash_profile` is specific to `bash`. If you're using another shell, you will need to edit the appropriate shell-specific config file.
+
+Type `source $HOME/.bash_profile` to load the config into your current shell. Verify that ANDROID_HOME has been added to your path by running `echo $PATH`.
+
+> Please make sure you use the correct Android SDK path. You can find the actual location of the SDK in the Android Studio "Preferences" dialog, under **Appearance & Behavior → System Settings → Android SDK**.
+
+***
+<br />
+
+
+
+
+
+
+
+# Preparing the Android device
+You will need an Android device to run your React Native Android app. This can be either a physical Android device, or more commonly, you can use an Android Virtual Device which allows you to emulate an Android device on your computer.
+
+
+### Using a virtual device
+An Android Virtual Device (AVD) is a configuration that defines the characteristics of an Android phone, tablet, Wear OS, or Android TV device that you want to simulate in the Android Emulator. The AVD Manager is an interface you can launch from Android Studio that helps you create and manage AVDs.
+
+To open the AVD Manager, do one of the following:
+* Select **Tools > AVD Manager**.
+* Click **AVD Manager** the toolbar.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/avd-manager_1.png" title="AVD Manager" />
+</div>
+
+If you use Android Studio to open ./AwesomeProject/android, you can see the list of available Android Virtual Devices (AVDs) by opening the "AVD Manager" from within Android Studio.
+
+If you have just installed Android Studio, you will likely need to create a new AVD. Select "Create Virtual Device...", then pick any Phone from the list and click "Next".
+
+Select the "x86 Images" tab, then look for the `Oreo` API Level 26, x86_64 ABI image with a Android 8.0 (Google APIs) target.
+
+Click "Next" then "Finish" to create your AVD. At this point you should be able to click on the green triangle button next to your AVD to launch it, then proceed to the next step.
+
+
+
+### Using a physical Device
+If you have a physical Android device, you can use it for development in place of an AVD by plugging it in to your computer using a USB cable and following the instructions [here](https://facebook.github.io/react-native/docs/running-on-device).
+
+***
+<br />
+
+
+
+
+
+
+
+# Running your React Native application
+Run below command inside your React Native project folder:
+
+```cmd
+cd AwesomeProject
+react-native run-android
+```
+
+If everything is set up correctly, you should see your new app running in your Android emulator shortly.
+
+
+
