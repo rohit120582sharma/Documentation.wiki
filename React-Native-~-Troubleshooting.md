@@ -104,3 +104,5 @@ tool or in PATH
 In Xcode, select Xcode menu, then Preferences, then Locations tab. Select your Xcode version from the dropdown and exit Xcode.
 
 Refer [link](https://stackoverflow.com/questions/39778607/error-running-react-native-app-from-terminal-ios) for more details
+
+<br />
