@@ -37,7 +37,7 @@ Done! All libraries with native dependencies should be successfully linked to yo
 
 
 
-# Manual linking
+# Manual linking for iOS
 If the library has native code, there must be a `.xcodeproj` file inside it's folder. Drag this file to your project on Xcode (usually under the `Libraries` group on Xcode);
 
 <div align="center">
