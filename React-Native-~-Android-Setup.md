@@ -48,13 +48,17 @@ sudo npm install -g react-native-cli
 ### Java Development Kit
 React Native requires a recent version of the Java SE Development Kit (JDK). [Download and install Oracle JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or newer if needed.
 
+***
 <br />
 
 
 
 
-### Android development environment
-#### Install Android Studio
+
+
+
+# Android development environment
+## Install Android Studio
 This is the development environment for Android and it comes with all the tools you need to run Android apps on a simulator or a real device.
 
 [Download and install Android Studio](https://developer.android.com/studio/). Choose a "Custom" setup when prompted to select an installation type. Make sure the boxes next to all of the following are checked:
@@ -70,8 +74,10 @@ Then, click "Next" to install all of these components.
 
 Once setup has finalized and you're presented with the Welcome screen, proceed to the next step.
 
+<br />
 
-#### Install the Android SDK
+
+## Install the Android SDK
 Android Studio installs the latest Android SDK by default. Building a React Native app with native code, however, requires the `Android 8.0 (Oreo)` SDK in particular. Additional Android SDKs can be installed through the SDK Manager in Android Studio.
 
 The SDK Manager can be accessed from the "Welcome to Android Studio" screen. Click on "Configure", then select "SDK Manager".
@@ -103,8 +109,11 @@ Finally, click "Apply" to download and install the Android SDK and related build
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_4.png" title="Install Android SDK" />
 </div>
 
+<br />
 
-#### Configure the ANDROID_HOME environment variable
+
+
+## Configure the ANDROID_HOME environment variable
 To execute React Native command and run the react native app in emulator you need to setup the ANDROID_HOME environment variable.
 
 Follow the below steps to setup android home and adb home:
