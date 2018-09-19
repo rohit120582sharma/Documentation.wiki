@@ -107,8 +107,18 @@ Finally, click "Apply" to download and install the Android SDK and related build
 #### Configure the ANDROID_HOME environment variable
 To execute React Native command and run the react native app in emulator you need to setup the ANDROID_HOME environment variable.
 
-Add the following lines to your $HOME/.bash_profile config file:
-
+Follow the below steps to setup android home and adb home:
+* First open the terminal and type `android` and hit enter.
+* If you are getting error with 'Command not found', that means; still the path has not been configured properly or yet.
+* Repeat the same above step for identifying the adb. Open the terminal and type `adb` and hit enter.
+* If you are getting error with 'Command not found', that means; still the path has not been configured properly or yet.
+* Now type `vi ~/.bash_profile` on terminal and hit enter.
+* I am assuming my android SDK installed under below location. It could be different in your case.
+```
+/Users/rohit.sharma/Library/Android/sdk
+```
+* Now press `i` the bash_profile file will become editable.
+* Now add below lines to your config file:
 ```cmd
 export ANDROID_HOME=$HOME/Library/Android/sdk
 export PATH=$PATH:$ANDROID_HOME/tools
@@ -116,10 +126,17 @@ export PATH=$PATH:$ANDROID_HOME/tools/bin
 export PATH=$PATH:$ANDROID_HOME/platform-tools
 export PATH=$PATH:$ANDROID_HOME/emulator
 ```
+* Now in order to save and exit file, perform below key actions -
+    * Press escape (esc) key.
+    * Type `:wq` and hit enter.
+* Now type `source ~/.bash_profile` on console in order updates profile.
 
 > `.bash_profile` is specific to `bash`. If you're using another shell, you will need to edit the appropriate shell-specific config file.
 
-Type `source $HOME/.bash_profile` to load the config into your current shell. Verify that ANDROID_HOME has been added to your path by running `echo $PATH`.
+Verify that ANDROID_HOME has been added to your path by running:
+* `adb devices` on console and hit enter to check command is available
+* `android` on console, it open up the Android SDK Manager
+* `echo $PATH`
 
 > Please make sure you use the correct Android SDK path. You can find the actual location of the SDK in the Android Studio "Preferences" dialog, under **Appearance & Behavior → System Settings → Android SDK**.
 
