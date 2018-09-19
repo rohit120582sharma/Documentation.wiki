@@ -103,22 +103,22 @@
 # React-Native
 * Architecture
     * [React-Native](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
-    * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Application-Architecture)
+    * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
 * Dev Environment Setup
     * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
     * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
-* [Networking](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Networking)
-* [Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Navigation)
-* [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Linking-Libraries)
-    * [Custom Fonts](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Custom-fonts)
-    * [Adding Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~Adding-Icons)
+* [Networking](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Networking)
+* [Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Navigation)
+* [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-Libraries)
+    * [Custom Fonts](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Custom-fonts)
+    * [Adding Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Adding-Icons)
 * [Debugging]()
 * [Testing]()
 * [Performance]()
 * Deployment
-    * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~iOS-Deployment)
+    * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
 * Install & Test
-    * [TestFlight: iOS Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native~TestFlight:-iOS-Beta-Testing)
+    * [TestFlight: iOS Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
 * [Tools]()
 * [Troubleshooting](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting)
 
