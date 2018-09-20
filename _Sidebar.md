@@ -120,7 +120,11 @@
 * Install & Test
     * [TestFlight: iOS Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
 * [Tools]()
-* [Troubleshooting](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting)
+* Troubleshooting
+    * [General](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-General)
+    * [Common](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-Common-Build-Issues)
+    * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-iOS)
+    * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-Android)
 
 
 # Node Server
