@@ -86,6 +86,8 @@ curl -0 -L https://npmjs.org/install.sh | sudo sh
 
 ***
 <br />
+<br />
+<br />
 
 
 
@@ -159,6 +161,8 @@ rm -rf /tmp/haste-map-react-native-packager-*
 
 ***
 <br />
+<br />
+<br />
 
 
 
@@ -220,6 +224,8 @@ react-native unlink react-native-global-props
 Reference [link](https://github.com/Ajackster/react-native-global-props/issues/9) for more details.
 
 ***
+<br />
+<br />
 <br />
 
 
