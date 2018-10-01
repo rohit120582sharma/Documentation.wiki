@@ -39,8 +39,8 @@
     * [Selection Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#selection-sort)
     * [Insertion Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#insertion-sort)
     * [Merge Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#merge-sort)
-    * Quick Sort
-    * Radix Sort
+    * [Quick Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#quick-sort)
+    * [Radix Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#radix-sort)
 ### Data Structure
 
 
