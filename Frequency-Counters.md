@@ -21,7 +21,7 @@ It's time compexity is **0(N)**.
 
 ```JavaScript
 function validAnagram(str1, str2){
-    // Return false, if length is not same
+    // Corner cases
     if(str1.length !== str2.length){
         return false;
     }
@@ -30,7 +30,6 @@ function validAnagram(str1, str2){
     let frequencyCounter1 = {};
     let frequencyCounter2 = {};
 
-    // Loop over the strings
     // Add key(element of string) and set frequencies of elements as a key-value
     for(var element of str1){
         frequencyCounter1[element] = (frequencyCounter1[element] || 0) + 1;
