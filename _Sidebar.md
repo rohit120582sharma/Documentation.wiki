@@ -20,16 +20,16 @@
     * [Multiple Pointers](https://github.com/rohit120582sharma/Documentation/wiki/Multiple-Pointers)
     * [Sliding Window](https://github.com/rohit120582sharma/Documentation/wiki/Sliding-Window)
     * [Divide and Conquer](https://github.com/rohit120582sharma/Documentation/wiki/Divide-and-Conquer)
-* Recursion
-    * Pure Recursion
+* [Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion)
+    * [Pure Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion#pure-recursion)
     * Simple Problems
-        * Power
-        * Factorial
-        * Fibonacci
+        * [Power](https://github.com/rohit120582sharma/Documentation/wiki/Recursion---Simple-Problems#power)
+        * [Factorial](https://github.com/rohit120582sharma/Documentation/wiki/Recursion---Simple-Problems#factorial)
+        * [Fibonacci](https://github.com/rohit120582sharma/Documentation/wiki/Recursion---Simple-Problems#fibonacci)
     * Advance Problems
-        * Reverse
-        * isPalindrome
-        * flattern
+        * [Reverse](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#reverse)
+        * [isPalindrome](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#ispalindrome)
+        * [Flattern](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#flattern)
 * Search Algorithms
     * Linear Search
     * Binary Search
