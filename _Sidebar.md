@@ -12,6 +12,38 @@
 * [Advanced](https://github.com/rohit120582sharma/Documentation/wiki/Git~Advanced)
 
 
+# Algorithms & Data Structure
+### Algorithms
+* [Big O Notation](https://github.com/rohit120582sharma/Documentation/wiki/Big-O-Notation)
+* Patterns
+    * [Frequency Counters](https://github.com/rohit120582sharma/Documentation/wiki/Frequency-Counters)
+    * [Multiple Pointers](https://github.com/rohit120582sharma/Documentation/wiki/Multiple-Pointers)
+    * [Sliding Window](https://github.com/rohit120582sharma/Documentation/wiki/Sliding-Window)
+    * [Divide and Conquer](https://github.com/rohit120582sharma/Documentation/wiki/Divide-and-Conquer)
+* Recursion
+    * Pure Recursion
+    * Simple Problems
+        * Power
+        * Factorial
+        * Fibonacci
+    * Advance Problems
+        * Reverse
+        * isPalindrome
+        * flattern
+* Search Algorithms
+    * Linear Search
+    * Binary Search
+    * Naive String Search
+* Sorting Algorithms
+    * Bubble Sort
+    * Selection Sort
+    * Insertion Sort
+    * Merge Sort
+    * Quick Sort
+    * Radix Sort
+### Data Structure
+
+
 # JavaScript
 ### Concepts
 * [A Brief overview of Browser](https://github.com/rohit120582sharma/Documentation/wiki/Browser)
