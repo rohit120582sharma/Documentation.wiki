@@ -44,4 +44,64 @@ Unfortunately this has not been implemented across multiple browsers so it is no
 * Very common with more complex algorithms
 * It's sometimes a cleaner alternative to iteration
 
+***
+<br />
+
+
+
+
+
+
+
+# Pure Recursion
+Helper method recursion is an alternative that allows us to use an external scope in our recursive functions.
+
+```JavaScript
+function collectOddValues(arr){
+	// Create object
+	let result = [];
+
+	// Create helper function
+	function helper(helperInput){
+		if(helperInput.length === 0) {
+			return;
+		}
+		if(helperInput[0] % 2 !== 0){
+			result.push(helperInput[0])
+		}
+		// Call itselt with changed input
+		helper(helperInput.slice(1))
+	}
+	helper(arr);
+
+	// Return result
+	return result;
+}
+collectOddValues([1,2,3,4,5,6,7,8,9])
+```
+
+Pure recursion eliminates the need for helper method recursion, but can be trickier to understand at first.
+
+```JavaScript
+function collectOddValues(arr){
+	// Create object
+	let newArr = [];
+
+	if(arr.length === 0){
+		return newArr;
+	}
+
+	if(arr[0] % 2 !== 0){
+		newArr.push(arr[0]);
+	}
+
+	// Call itselt with changed input
+	newArr = newArr.concat(collectOddValues(arr.slice(1)));
+
+	// Return result
+	return newArr;
+}
+collectOddValues([1,2,3,4,5])
+```
+
 
