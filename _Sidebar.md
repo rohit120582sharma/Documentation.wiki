@@ -23,22 +23,22 @@
 * [Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion)
     * [Pure Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion#pure-recursion)
     * Simple Problems
-        * [Power](https://github.com/rohit120582sharma/Documentation/wiki/Recursion---Simple-Problems#power)
-        * [Factorial](https://github.com/rohit120582sharma/Documentation/wiki/Recursion---Simple-Problems#factorial)
-        * [Fibonacci](https://github.com/rohit120582sharma/Documentation/wiki/Recursion---Simple-Problems#fibonacci)
+        * [Power](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#power)
+        * [Factorial](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#factorial)
+        * [Fibonacci](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#fibonacci)
     * Advance Problems
         * [Reverse](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#reverse)
         * [isPalindrome](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#ispalindrome)
         * [Flattern](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#flattern)
-* Search Algorithms
-    * Linear Search
-    * Binary Search
-    * Naive String Search
-* Sorting Algorithms
-    * Bubble Sort
-    * Selection Sort
-    * Insertion Sort
-    * Merge Sort
+* [Search Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms)
+    * [Linear Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#linear-search)
+    * [Binary Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#binary-search)
+    * [Naive String Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#naive-string-search)
+* [Sorting Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms)
+    * [Bubble Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#bubble-sort)
+    * [Selection Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#selection-sort)
+    * [Insertion Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#insertion-sort)
+    * [Merge Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#merge-sort)
     * Quick Sort
     * Radix Sort
 ### Data Structure
