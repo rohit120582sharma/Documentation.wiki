@@ -1,19 +1,3 @@
-[**Create React Native App**](https://github.com/react-community/create-react-native-app) is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code
-
-### References
-* [https://alligator.io/react/roadmap-react-native-developer/](https://alligator.io/react/roadmap-react-native-developer/)
-* [https://facebook.github.io/react-native/docs/getting-started.html](https://facebook.github.io/react-native/docs/getting-started.html)
-* [https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/](https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/)
-
-***
-<br />
-
-
-
-
-
-
-
 # Installing dependencies
 #### Install Xcode
 > Install Xcode IDE is via the [Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12). You would require a `Apple Developer` account for this. If you don't have an account, first [create an account](https://appleid.apple.com/account).
@@ -47,7 +31,6 @@
 
 #### Install Global Packages
 > ```
-> sudo npm install -g create-react-native-app
 > sudo npm install -g react-native-cli
 > ```
 
@@ -62,32 +45,18 @@
 
 # Build Your App
 #### Creating an App
-> This will create a directory called my-app inside the current working directory. Inside my-app, this will generate the initial project structure and install all of its dependencies.
+> This will create a directory called AwesomeProject inside the current working directory. Inside AwesomeProject, this will generate the initial project structure and install all of its dependencies.
 > ```
-> create-react-native-app my-app
-> cd my-app
-> ```
-
-#### Run your app via Expo
-> This will start a development server for you.
-> ```
-> npm start
-> ```
-> Runs your app in development mode with an interactive prompt. To run it without a prompt, use the `--no-interactive` flag.
->
-> Open it in the [Expo app](https://expo.io/) on your phone to view it. It will reload if you save edits to your files, and you will see build errors and logs in the terminal.
-
-#### Eject
-> If you need to build IPAs and APKs for publishing to the App Store and/or Play Store, you can either eject and build them yourself using Xcode and Android Studio.
-> ```
-> npm run eject
+> react-native init AwesomeProject
 > ```
 
-#### Build and run your app on iOS Simulator
-> The command will automatically run your app on the iOS Simulator by default.
+#### Run your app
+> This will run new app in the iOS Simulator shortly.
 > ```
-> npm run ios
+> cd AwesomeProject
+> react-native run-ios
 > ```
+> react-native run-ios is just one way to run your app. You can also run it directly from within Xcode or [Nuclide](https://nuclide.io/).
 
 <br />
 
