@@ -1,52 +1,27 @@
-[**Create React Native App**](https://github.com/react-community/create-react-native-app) is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code
-
-### References
-* [https://alligator.io/react/roadmap-react-native-developer/](https://alligator.io/react/roadmap-react-native-developer/)
-* [https://facebook.github.io/react-native/docs/getting-started.html](https://facebook.github.io/react-native/docs/getting-started.html)
-* [https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/](https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/)
-
-***
-<br />
-
-
-
-
-
-
-
 # Installing Dependencies
-### Install Homebrew, Node, and Watchman
-First install Homebrew. You can skip below command if brew is already installed on your machine
-```
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
+#### Install Homebrew, Node, and Watchman
+> First install Homebrew. You can skip below command if brew is already installed on your machine
+> ```
+> /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+> ```
 
-Then install Node.js which is a JavaScript runtime, to build your JavaScript code. Node comes with `npm`, which lets you install the other dependencies and tools. Make sure Node version is **8.3 or newer**.
-```
-brew install node
-```
+> Then install Node.js which is a JavaScript runtime, to build your JavaScript code. Node comes with `npm`, which lets you install the other dependencies and tools. Make sure Node version is **8.3 or newer**.
+> ```
+> brew install node
+> ```
 
-Then Watchman which is a file watcher from Facebook. This is used by React Native to figure out when your code changes and rebuild accordingly. It’s like having Xcode do a build each time you save your file.
-```
-brew install watchman
-```
-<br />
+> Then Watchman which is a file watcher from Facebook. This is used by React Native to figure out when your code changes and rebuild accordingly. It’s like having Xcode do a build each time you save your file.
+> ```
+> brew install watchman
+> ```
 
+#### Install Global Packages
+> ```
+> sudo npm install -g react-native-cli
+> ```
 
-
-
-### Install Global Packages
-```
-sudo npm install -g create-react-native-app
-sudo npm install -g react-native-cli
-```
-<br />
-
-
-
-
-### Java Development Kit
-React Native requires a recent version of the Java SE Development Kit (JDK). [Download and install Oracle JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or newer if needed.
+#### Java Development Kit
+> React Native requires a recent version of the Java SE Development Kit (JDK). [Download and install Oracle JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or newer if needed.
 
 ***
 <br />
@@ -195,15 +170,21 @@ If you have a physical Android device, you can use it for development in place o
 
 
 
-# Running your React Native application
-Run below command inside your React Native project folder:
+# Build Your App
+#### Creating an App
+> This will create a directory called AwesomeProject inside the current working directory. Inside AwesomeProject, this will generate the initial project structure and install all of its dependencies.
+> ```
+> react-native init AwesomeProject
+> ```
 
-```cmd
-cd AwesomeProject
-react-native run-android
-```
-
-If everything is set up correctly, you should see your new app running in your Android emulator shortly.
+#### Run your app
+> ```
+> cd AwesomeProject
+> react-native run-android
+> ```
+> If everything is set up correctly, you should see your new app running in your Android emulator shortly.
+>
+> react-native run-android is just one way to run your app - you can also run it directly from within Android Studio or [Nuclide](https://nuclide.io/).
 
 
 
