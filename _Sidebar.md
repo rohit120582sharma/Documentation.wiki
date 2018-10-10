@@ -42,6 +42,11 @@
     * [Quick Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#quick-sort)
     * [Radix Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#radix-sort)
 ### Data Structure
+* [Singly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Singly-Linked-Lists)
+* [Doubly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Doubly-Linked-Lists)
+* [Stacks](https://github.com/rohit120582sharma/Documentation/wiki/Stacks)
+* [Queues](https://github.com/rohit120582sharma/Documentation/wiki/Queues)
+* [Trees](https://github.com/rohit120582sharma/Documentation/wiki/Trees)
 
 
 # JavaScript
