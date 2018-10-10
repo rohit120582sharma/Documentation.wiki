@@ -141,9 +141,11 @@
 * Architecture
     * [React-Native](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
     * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
-* Dev Environment Setup
-    * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
-    * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
+* Build Project
+    * [Expo](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Expo-Setup)
+    * React-Native-CLI
+        * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
+        * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
 * [Networking](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Networking)
 * [Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Navigation)
 * [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-Libraries)
