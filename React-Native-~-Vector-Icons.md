@@ -5,6 +5,7 @@ npm install react-native-vector-icons --save
 
 #### References
 * [https://www.npmjs.com/package/react-native-vector-icons](https://www.npmjs.com/package/react-native-vector-icons)
+* [https://medium.com/@kswanie21/custom-fonts-in-react-native-tutorial-for-ios-android](https://medium.com/@kswanie21/custom-fonts-in-react-native-tutorial-for-ios-android-76ceeaa0eb78)
 
 ***
 <br />
