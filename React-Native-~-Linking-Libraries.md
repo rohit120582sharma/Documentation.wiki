@@ -1,8 +1,14 @@
 # Introduction
 All the libraries we ship with React Native live on the Libraries folder in the root of the repository. Some of them are pure JavaScript, and you only need to require it. Other libraries also rely on some native code, in that case you'll have to add these files to your app, otherwise the app will throw an error as soon as you try to use the library.
 
-### References
-* [https://medium.com/@kswanie21/custom-fonts-in-react-native-tutorial-for-ios-android](https://medium.com/@kswanie21/custom-fonts-in-react-native-tutorial-for-ios-android-76ceeaa0eb78)
+
+#### Libraries
+* [React-Native-Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Linking-React-Native-Cookies) library for managing Cookie
+* [React-Native-Device-Info](https://www.npmjs.com/package/react-native-device-info) library for device information
+* [React-Native-Navigation](https://github.com/rohit120582sharma/Documentation/wiki/Linking-React-Native-Navigation) library for mobile navigation
+* [React-Native-Vector-Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Vector-Icons) library for vector icons
+* [React-Native-Linear-Gradient](https://www.npmjs.com/package/react-native-linear-gradient) library for gradient background
+* [React-Native-Splash-Screen](https://www.npmjs.com/package/react-native-splash-screen) library to hide and show the splash screen programatically
 
 ***
 <br />
@@ -23,10 +29,10 @@ npm install <library-with-native-dependencies> --save
 #### Link your native dependencies:
 
 ```Console
-react-native link
+react-native link <library-with-native-dependencies>
 ```
 
-Done! All libraries with native dependencies should be successfully linked to your iOS/Android project.
+Done! Library with native dependencies should be successfully linked to your iOS/Android project.
 
 ***
 <br />
