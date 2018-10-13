@@ -3,10 +3,10 @@ All the libraries we ship with React Native live on the Libraries folder in the 
 
 
 #### Libraries
-* [React-Native-Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Linking-React-Native-Cookies) library for managing Cookie
+* [React-Native-Cookies](https://www.npmjs.com/package/react-native-cookies) library for managing Cookie
 * [React-Native-Device-Info](https://www.npmjs.com/package/react-native-device-info) library for device information
-* [React-Native-Navigation](https://github.com/rohit120582sharma/Documentation/wiki/Linking-React-Native-Navigation) library for mobile navigation
-* [React-Native-Vector-Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Vector-Icons) library for vector icons
+* [React-Native-Navigation](https://www.npmjs.com/package/react-native-navigation) library for mobile navigation
+* [React-Native-Vector-Icons](https://www.npmjs.com/package/react-native-vector-icons) library for vector icons
 * [React-Native-Linear-Gradient](https://www.npmjs.com/package/react-native-linear-gradient) library for gradient background
 * [React-Native-Splash-Screen](https://www.npmjs.com/package/react-native-splash-screen) library to hide and show the splash screen programatically
 
