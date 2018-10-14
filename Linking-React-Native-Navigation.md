@@ -28,9 +28,24 @@ react-native link react-native-navigation
 ## iOS Manually
 * In Xcode, in Project Navigator (left pane), right-click on the `Libraries` > `Add files to [project name]`. Add `./node_modules/react-native-navigation/ios/ReactNativeNavigation.xcodeproj`
 
+	<div>
+	<img width="80%" src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN_AddToLibraries.png" />
+	</div>
+	<br />
+
 * In Xcode, in Project Navigator (left pane), click on your project (top), then click on your target row and select the `Build Phases` tab (right pane). In the `Link Binary With Libraries` section add `libReactNativeNavigation.a`
 
+	<div>
+	<img width="80%" src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN_AddToBuildPhases.png" />
+	</div>
+	<br />
+
 * In Xcode, in Project Navigator (left pane), click on your project (top), then click on your project row and select the `Build Settings` tab (right pane). In the `Header Search Paths` section add `$(SRCROOT)/../node_modules/react-native-navigation/ios`. Make sure on the right to mark this new path `recursive`
+
+	<div>
+	<img width="80%" src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN_AddToSearchPaths.png" />
+	</div>
+	<br />
 
 * In Xcode, you will need to edit this file: `AppDelegate.m`
 
