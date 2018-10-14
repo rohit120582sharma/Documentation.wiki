@@ -58,6 +58,13 @@
 > ```
 > react-native run-ios is just one way to run your app. You can also run it directly from within Xcode or [Nuclide](https://nuclide.io/).
 
+#### If you get an error when launching your app, please try these commands:
+> ```
+> npm install --save-dev @babel/core
+> npm install --save-dev @babel/runtime
+> ```
+> Thereafter, try running the app again (=> `react-native run-ios`). If that fails, simply run it again - the first run does some initialization work.
+
 <br />
 
 
