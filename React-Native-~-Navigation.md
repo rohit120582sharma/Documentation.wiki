@@ -3,58 +3,18 @@ Mobile apps are rarely made up of a single screen. Managing the presentation of,
 
 React Native Navigation provides 100% native platform navigation on both iOS and Android for React Native apps and has an easy to use Javascript API. React Native Navigation comes with optional redux support out of the box.
 
-### References
-* [https://wix.github.io/react-native-navigation](https://wix.github.io/react-native-navigation)
-
-***
-<br />
-
-
-
-
-
-
-
-# Installation
+### Installation
 Install `react-native-navigation` package
 
 ```Console
 npm install --save react-native-navigation@latest
 ```
 
-***
-<br />
+### Linking
+* [Linking-React-Native-Navigation](https://github.com/rohit120582sharma/Documentation/wiki/Linking-React-Native-Navigation)
 
-
-
-
-
-
-
-# iOS
-Open the project in Xcode by opening `ios/<Project-Name>.xcodeproj/`
-
-In Xcode, in Project Navigator (left pane), right-click on the `Libraries` > `Add files to [project name]` and select `./node_modules/react-native-navigation/ios/ReactNativeNavigation.xcodeproj`
-<div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN_AddToLibraries.png" />
-</div>
-<br />
-
-In Xcode, in Project Navigator (left pane), click on your project (top), then click on your `target` row (on the "project and targets list", which is on the left column of the right pane) and select the `Build Phases` tab (right pane). In the `Link Binary With Libraries` section add `libReactNativeNavigation.a`
-<div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN_AddToBuildPhases.png" />
-</div>
-<br />
-
-In Xcode, in Project Navigator (left pane), click on your project (top), then click on your `project` row (on the "project and targets list") and select the `Build Settings` tab (right pane). In the `Header Search Paths` section add `$(SRCROOT)/../node_modules/react-native-navigation/ios`. Make sure on the right to mark this new path `recursive`
-<div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN_AddToSearchPaths.png" />
-</div>
-<br />
-
-In Xcode, you will need to edit this file: `AppDelegate.m`. Replace all of its code with this [reference](https://github.com/wix/react-native-navigation/blob/master/example/ios/example/AppDelegate.m)
-
-> Replace `@"index.ios"` with `@"index"` if you are using `index.js` as your entry point instead of `index.ios.js` and `index.android.js`
+### References
+* [https://wix.github.io/react-native-navigation](https://wix.github.io/react-native-navigation)
 
 ***
 <br />
