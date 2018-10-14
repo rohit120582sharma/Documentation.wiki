@@ -49,7 +49,14 @@ react-native link react-native-navigation
     project(':react-native-navigation').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-navigation/android/app/')
     ```
 
-* Update project dependencies in `android/app/build.gradle`
+* Update project dependencies in `android/app/build.gradle`, leave the
+
+	```
+	compileSdkVersion rootProject.ext.compileSdkVersion
+	buildToolsVersion rootProject.ext.buildToolsVersion
+	```
+
+	as it is, do NOT replace it with
 
 	```
 	android {
@@ -57,13 +64,24 @@ react-native link react-native-navigation
 		buildToolsVersion "25.0.1"
 		...
 	}
+	```
 
+	In the same file (android/app/build.gradle), add these dependencies
+
+	```
 	dependencies {
-		compile fileTree(dir: "libs", include: ["*.jar"])
-		compile "com.android.support:appcompat-v7:23.0.1"
-		compile "com.facebook.react:react-native:+"
-		compile project(':react-native-navigation')
+		implementation fileTree(dir: "libs", include: ["*.jar"])
+		implementation "com.android.support:appcompat-v7:23.0.1"
+		implementation "com.facebook.react:react-native:+"
+		implementation 'com.android.support:design:27.1.0'
+		implementation project(':react-native-navigation')
 	}
+	```
+
+	This line which was added is especially important:
+
+	```
+	implementation 'com.android.support:design:27.1.0'
 	```
 
 * In `android/app/src/main/java/com/<yourproject>/MainActivity.java`
