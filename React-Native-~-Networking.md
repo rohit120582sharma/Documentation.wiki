@@ -49,6 +49,20 @@ import 'whatwg-fetch';
 
 #### Caveats
 * The Promise returned from `fetch()` **won't reject on HTTP error status** even if the response is an HTTP 404 or 500. Instead, it will resolve normally, and it will only reject on network failure or if anything prevented the request from completing.
+* fetch is a very explicit API, you don’t get anything unless you ask for it. In order to sending POST request to server; the JSON must be converted to a string and the ‘Content-Type’ header must indicate that the payload is JSON, otherwise the server will treat it as a string.
+
+	```
+	fetch('/user', {
+		method: 'POST',
+		headers: {
+			'Content-Type': 'application/json'
+		},
+		body: JSON.stringify({
+			firstName: 'Fred',
+			lastName: 'Flintstone'
+		})
+	});
+	```
 * For CORS requests, use `credentials: 'include'` to allow sending credentials to other domains:
 
 	```
