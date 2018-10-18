@@ -63,6 +63,7 @@ import 'whatwg-fetch';
 		})
 	});
 	```
+* fetch does not send cookies by default
 * For CORS requests, use `credentials: 'include'` to allow sending credentials to other domains:
 
 	```
