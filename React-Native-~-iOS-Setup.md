@@ -44,11 +44,23 @@
 
 
 # Build Your App
-#### Creating an App
+#### Create an App / Setup and existing App
 > This will create a directory called AwesomeProject inside the current working directory. Inside AwesomeProject, this will generate the initial project structure and install all of its dependencies.
 > ```
 > react-native init AwesomeProject
 > ```
+> 
+> ```
+> cd <project-name>
+> npm install
+> ```
+
+#### Linking third-party libraries
+> Some library are pure JavaScript, and you only need to require it. Other libraries also rely on some native code, in that case you'll have to add these files to your app.
+> ```
+> react-native link <library-name>
+> ```
+
 
 #### Run your app
 > This will run new app in the iOS Simulator shortly.
