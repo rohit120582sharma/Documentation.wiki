@@ -1,17 +1,8 @@
 # Installing Dependencies
 #### Install Homebrew, Node, and Watchman
-> First install Homebrew. You can skip below command if brew is already installed on your machine
 > ```
 > /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-> ```
-
-> Then install Node.js which is a JavaScript runtime, to build your JavaScript code. Node comes with `npm`, which lets you install the other dependencies and tools. Make sure Node version is **8.3 or newer**.
-> ```
 > brew install node
-> ```
-
-> Then Watchman which is a file watcher from Facebook. This is used by React Native to figure out when your code changes and rebuild accordingly. It’s like having Xcode do a build each time you save your file.
-> ```
 > brew install watchman
 > ```
 
@@ -23,16 +14,10 @@
 #### Java Development Kit
 > React Native requires a recent version of the Java SE Development Kit (JDK). [Download and install Oracle JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or newer if needed.
 
-***
 <br />
 
 
 
-
-
-
-
-# Android development environment
 ## Install Android Studio
 This is the development environment for Android and it comes with all the tools you need to run Android apps on a simulator or a real device.
 
@@ -50,6 +35,7 @@ Then, click "Next" to install all of these components.
 Once setup has finalized and you're presented with the Welcome screen, proceed to the next step.
 
 <br />
+
 
 
 ## Install the Android SDK
