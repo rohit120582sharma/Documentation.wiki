@@ -91,25 +91,25 @@ Finally, click "Apply" to download and install the Android SDK and related build
 ## Configure the ANDROID_HOME environment variable
 To execute React Native command and run the react native app in emulator you need to setup the ANDROID_HOME environment variable.
 
-Follow the below steps to setup android home and adb home:
+#### Follow the below steps to setup android home and adb home:
 * First open the terminal and type `android` and hit enter.
 * If you are getting error with 'Command not found', that means; still the path has not been configured properly or yet.
 * Repeat the same above step for identifying the adb. Open the terminal and type `adb` and hit enter.
 * If you are getting error with 'Command not found', that means; still the path has not been configured properly or yet.
 * Now type `vi ~/.bash_profile` on terminal and hit enter.
 * I am assuming my android SDK installed under below location. It could be different in your case.
-```
-/Users/rohit.sharma/Library/Android/sdk
-```
+    ```
+    /Users/rohit.sharma/Library/Android/sdk
+    ```
 * Now press `i` the bash_profile file will become editable.
 * Now add below lines to your config file:
-```cmd
-export ANDROID_HOME=$HOME/Library/Android/sdk
-export PATH=$PATH:$ANDROID_HOME/tools
-export PATH=$PATH:$ANDROID_HOME/tools/bin
-export PATH=$PATH:$ANDROID_HOME/platform-tools
-export PATH=$PATH:$ANDROID_HOME/emulator
-```
+    ```cmd
+    export ANDROID_HOME=$HOME/Library/Android/sdk
+    export PATH=$PATH:$ANDROID_HOME/tools
+    export PATH=$PATH:$ANDROID_HOME/tools/bin
+    export PATH=$PATH:$ANDROID_HOME/platform-tools
+    export PATH=$PATH:$ANDROID_HOME/emulator
+    ```
 * Now in order to save and exit file, perform below key actions -
     * Press escape (esc) key.
     * Type `:wq` and hit enter.
@@ -117,7 +117,7 @@ export PATH=$PATH:$ANDROID_HOME/emulator
 
 > `.bash_profile` is specific to `bash`. If you're using another shell, you will need to edit the appropriate shell-specific config file.
 
-Verify that ANDROID_HOME has been added to your path by running:
+#### Verify that ANDROID_HOME has been added to your path by running:
 * `adb devices` on console and hit enter to check command is available
 * `android` on console, it open up the Android SDK Manager
 * `echo $PATH`
@@ -171,11 +171,23 @@ If you have a physical Android device, you can use it for development in place o
 
 
 # Build Your App
-#### Creating an App
+#### Create an App / Setup and existing App
 > This will create a directory called AwesomeProject inside the current working directory. Inside AwesomeProject, this will generate the initial project structure and install all of its dependencies.
 > ```
 > react-native init AwesomeProject
 > ```
+> 
+> ```
+> cd <project-name>
+> npm install
+> ```
+
+#### Linking third-party libraries
+> Some library are pure JavaScript, and you only need to require it. Other libraries also rely on some native code, in that case you'll have to add these files to your app.
+> ```
+> react-native link <library-name>
+> ```
+
 
 #### Run your app
 > ```
