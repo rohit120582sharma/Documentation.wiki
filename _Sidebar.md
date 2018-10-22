@@ -156,9 +156,11 @@
 * [Debugging]()
 * [Testing]()
 * [Performance]()
-* Deployment
-    * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
-* Install & Test
+* Publishing
+    * [Adding Launcher Icons]()
+    * [Adding a Splash Screen](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen)
+    * [Publishing to Play Store]()
+    * [Publishing to App Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
     * [TestFlight: iOS Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
 * [Tools]()
 * Troubleshooting
