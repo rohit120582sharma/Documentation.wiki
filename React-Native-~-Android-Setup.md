@@ -12,7 +12,34 @@
 > ```
 
 #### Java Development Kit
-> React Native requires a recent version of the Java SE Development Kit (JDK). [Download and install Oracle JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or newer if needed.
+React Native requires a version 8 of the Java SE Development Kit (JDK). [Download and install Oracle JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
+1. ##### Determining the default version of the JDK
+	```
+	java -version
+	```
+
+1. ##### If JDK version is higher than 8 and you want to downgrade the version than uninstall Java on my Mac first
+	```
+	sudo rm -fr /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin 
+	sudo rm -fr /Library/PreferencePanes/JavaControlPanel.prefPane 
+	sudo rm -fr ~/Library/Application\ Support/Oracle/Java
+	```
+
+1. ##### Uninstall JDK
+	Navigate to `/Library/Java/JavaVirtualMachines` and remove the directory whose name matches the following format:
+	```
+	cd /Library/Java/JavaVirtualMachines/jdkmajor.minor.macro[_update].jdk
+	rm -rf jdk1.8.0_06.jdk
+	```
+
+1. ##### [Download and install Oracle JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
+1. ##### Set JAVA to JDK 8
+	```
+	export JAVA_HOME=$(/usr/libexec/java_home -v 1.8)
+	/usr/libexec/java_home -V
+	```
 
 <br />
 
