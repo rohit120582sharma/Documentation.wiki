@@ -78,23 +78,13 @@ Simply run the following in a terminal:
 
 ```
 $ cd android
+$ ./gradlew clean
 $ ./gradlew assembleRelease
 ```
 
 Gradle's assembleRelease will bundle all the JavaScript needed to run your app into the APK. If you need to change the way the JavaScript bundle and/or drawable resources are bundled, have a look at `android/app/build.gradle` to see how you can update it to reflect these changes.
 
 The generated APK can be found under `android/app/build/outputs/apk/app-release.apk`, and is ready to be distributed.
-
-<br />
-
-
-
-### Troubleshooting
-#### You may run into issues with `Couldn’t follow symbolic link`
-Remove `node_modules` and reinstall will eliminate some node packages that causes the problem.
-
-#### You may also run into `uncompiled PNG file passed as argument. Must be compiled first into a .flat file.. error: failed parsing overlays`.
-Add `android.enableAapt2=false` to `android/gradle.properties`
 
 <br />
 
@@ -108,6 +98,25 @@ $ react-native run-android --variant=release
 ```
 
 Note that `--variant=release` is only available if you've set up signing as described above.
+
+<br />
+
+
+
+### Troubleshooting
+#### You may run into issues with `Couldn’t follow symbolic link`
+Remove `node_modules` and reinstall will eliminate some node packages that causes the problem.
+
+#### You may also run into `uncompiled PNG file passed as argument. Must be compiled first into a .flat file.. error: failed parsing overlays`.
+Add `android.enableAapt2=false` to `android/gradle.properties`
+
+#### Release APK fails immediately on launch
+Refer below for sort description and this [link](https://github.com/facebook/react-native/issues/18357) for complete details.
+
+* Within your projects `build.gradle` change the buildScripts dependencies classpath to `com.android.tools.build:gradle:3.1.4`
+    > I wasn't able to get v3.2.0 to work, so I had to downgrade to 3.1.4. This might work with lower versions too, but I haven't tested it.
+
+* Placing `android.enableAapt2=false` within the `gradle.properties`
 
 
 
