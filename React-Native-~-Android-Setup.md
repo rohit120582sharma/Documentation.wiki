@@ -218,7 +218,62 @@ If you have a physical Android device, you can use it for development in place o
 > ```
 > Thereafter, try running the app again (=> `react-native run-android`). If that fails, simply run it again - the first run does some initialization work.
 
+***
 <br />
+
+
+
+
+
+
+
+# Troubleshooting
+#### `com.reactnativenavigation.Navigation` React Package not found
+Resolved this issue by changing the import statment in `<project>/app/src/main/java/com/MainApplication.java`
+
+* The previous import was like below:
+    ```
+    import com.reactnativenavigation.NavigationReactPackage;
+    ```
+
+* and new import is below (difference is bridge part of package name)
+    ```
+    import com.reactnativenavigation.bridge.NavigationReactPackage;
+    ```
+
+<br />
+
+#### The library `com.google.android.gms:play-services-basement` is being requested by various other libraries at [[15.0.1,15.0.1]], but resolves to 16.0.1. Disable the plugin and check your dependencies tree using `./gradlew :app:dependencies`.
+Refer below for sort description and this [link](https://github.com/evollu/react-native-fcm/issues/1026) for complete details.
+
+Add following code in `android/build.gradle`
+
+```
+ext {
+	...
+	googlePlayServicesVersion = "15.0.1"
+}
+```
+
+<br />
+
+#### Can’t find variable: Symbol in React Native
+This error only seems to appear on Android when you aren’t running in `Debug JS Remotely` mode
+
+* First install `es6-symbol`
+    ```
+    npm install --save es6-symbol
+    ```
+
+* And then just add the following to the top of your entry point(ie. index.android.js)
+    ```
+    import 'es6-symbol/implement';
+    ```
+
+<br />
+
+#### Remove 'Displaying over other apps' permission
+Refer this [link](https://facebook.github.io/react-native/docs/removing-default-permissions) for details.
 
 
 
