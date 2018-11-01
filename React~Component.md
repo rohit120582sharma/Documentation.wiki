@@ -220,6 +220,8 @@ This steps happens when a component is initiated. You get the chance to call `su
 #### getDerivedStateFromProps
 This is invoked right before calling the render method, both on the initial mount and on subsequent updates. It exists for only one purpose. It enables a component to update its internal state as the result of **changes in props**.
 
+This method doesn’t have access to the component instance. It should return an object to update the state, or null to update nothing.
+
 #### render
 Prepare & structure your JSX code. If you don’t want to render anything, simply return null or false.
 
