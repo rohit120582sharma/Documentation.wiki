@@ -205,7 +205,7 @@ ReactDOM.render(<ul>{listItems}</ul>, document.getElementById('root'));
 We can declare special methods on the component class to run some code when a component creates, mounts and unmounts:
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/life-cycle_phase.jpg" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/react_component_life_cycle.jpeg" />
 </div>
 
 ## The Initial Rendering Phase
@@ -217,8 +217,8 @@ This property on the component allows you to specify the default value of `this.
 #### constructor(props)
 This steps happens when a component is initiated. You get the chance to call `super(props)` method and specify the default value of `this.state` as part of your component’s creation.
 
-#### componentWillMount
-This is the last method that gets called before your component gets rendered to the DOM.
+#### getDerivedStateFromProps
+This is invoked right before calling the render method, both on the initial mount and on subsequent updates. It exists for only one purpose. It enables a component to update its internal state as the result of **changes in props**.
 
 #### render
 Prepare & structure your JSX code. If you don’t want to render anything, simply return null or false.
@@ -231,14 +231,8 @@ This method gets called immediately after your component renders and gets placed
 ## The Updating phase
 After your components get added to the DOM, they can potentially update and re-render when a prop or state change occurs. During this time, a different collection of lifecycle methods gets called.
 
-#### componentWillReceiveProps(newProps)
-This method is called when the component’s prop value changes. This method receives one argument, and this argument contains the new prop value that is about to be assigned to it.
-
 #### shouldComponentUpdate(newProps, newState)
 Sometimes you don’t want your component to update when a state change occurs. This method allows you to control this updating behavior. If you use this method and return a true value, the component will update. If this method returns a false value, this component will skip updating.
-
-#### componentWillUpdate(newProps, newState)
-This method gets called just before your component is about to update.
 
 #### render
 If you didn’t override the update via `shouldComponentUpdate`, the code inside render gets called again to ensure that your component displays itself properly.
