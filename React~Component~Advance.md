@@ -38,16 +38,7 @@ The `connect` is a function that returns another function. In other words, conne
 const enhance = connect(commentListSelector, commentListActions);
 const ConnectedComment = enhance(CommentList);
 ```
-***
-<br />
 
-
-
-
-
-
-
-# Validating Props via PropTypes and DefaultProps
 ***
 <br />
 
@@ -84,7 +75,7 @@ render() {
 # Portal
 Portals provide a first-class way to render children into a DOM node that exists outside the DOM hierarchy of the parent component.
 
-By relying on portals, we have direct access to any element in our page’s DOM and can render content into it, bypassing the traditional parent/child hierarchy we’ve been living under so far.
+Normally, when you return an element from a component’s render method, it’s mounted into the DOM as a child of the nearest parent node. However, sometimes it’s useful to insert a child into a different location in the DOM.
 
 ```JavaScript
 ReactDOM.createPortal(child, container)
@@ -93,6 +84,10 @@ ReactDOM.createPortal(child, container)
 The first argument (child) is any renderable React child, such as an element, string, or fragment. The second argument (container) is a DOM element.
 
 A typical use case for portals is when a parent component has an `overflow: hidden` or` z-index` style, but you need the child to visually “break out” of its container. For example, dialogs, hovercards, and tooltips.
+
+Even though a portal can be anywhere in the DOM tree, it behaves like a normal React child in every other way. Features like context work exactly the same regardless of whether the child is a portal, as the portal still exists in the React tree regardless of position in the DOM tree.
+
+This includes event bubbling. An event fired from inside a portal will propagate to ancestors in the containing React tree, even if those elements are not ancestors in the DOM tree.
 
 ```HTML
 /* Html : index.html */
