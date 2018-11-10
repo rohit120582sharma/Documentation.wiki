@@ -143,8 +143,8 @@
 * Architecture
     * [React-Native](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
     * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
-* Build Project
-    * [Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites)
+* [Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites)
+* Env setup and Bootstrap
     * [Expo](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Expo-Setup)
     * React-Native-CLI
         * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
