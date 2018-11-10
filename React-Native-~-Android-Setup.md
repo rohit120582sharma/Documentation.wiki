@@ -66,9 +66,11 @@ Once setup has finalized and you're presented with the Welcome screen, proceed t
 
 
 ## Install the Android SDK
-Android Studio installs the latest Android SDK by default. Building a React Native app with native code, however, requires the `Android 8.0 (Oreo)` SDK in particular. Additional Android SDKs can be installed through the SDK Manager in Android Studio.
+The Android SDK Manager helps you download the SDK tools, platforms, and other components you need to develop your apps.
 
-The SDK Manager can be accessed from the "Welcome to Android Studio" screen. Click on "Configure", then select "SDK Manager".
+Android Studio installs the latest Android SDK by default. Building a React Native app with native code, however, requires the **Android 8.0 (Oreo)** SDK in particular. Additional Android SDKs can be installed through the SDK Manager in Android Studio.
+
+The SDK Manager can be accessed from the **Welcome to Android Studio → Configure → SDK Manager** screen.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_1.png" title="Install Android SDK" />
@@ -76,7 +78,7 @@ The SDK Manager can be accessed from the "Welcome to Android Studio" screen. Cli
 
 > The SDK Manager can also be found within the Android Studio "Preferences" dialog, under Appearance & Behavior → System Settings → Android SDK.
 
-Select the "SDK Platforms" tab from within the SDK Manager, then check the box next to "Show Package Details" in the bottom right corner. Look for and expand the `Android 8.0 (Oreo)` entry, then make sure the following items are all checked:
+Select the **SDK Platforms** tab from within the **SDK Manager**, then check the box next to **Show Package Details** in the bottom right corner. Look for and expand the **Android 8.0 (Oreo)** entry, then make sure the following items are all checked:
 
 * `Android SDK Platform 26`
 * `Google APIs Intel x86 Atom_64 System Image`
@@ -84,14 +86,24 @@ Select the "SDK Platforms" tab from within the SDK Manager, then check the box n
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_2.png" title="Install Android SDK" />
 </div>
+<br />
 
-Next, select the "SDK Tools" tab and check the box next to "Show Package Details" here as well. Look for and expand the "Android SDK Build-Tools" entry, then make sure that 26.0.3 is selected.
+Next, select the **SDK Tools** tab and check the box next to **Show Package Details** here as well. Look for and expand the **Android SDK Build-Tools** entry, then make sure the following items are all checked:
+
+* `Android SDK Build-Tools → 26.0.3`
+* `Android Emulator`
+* `Android SDK Platform-Tools`
+* `Android SDK Tools`
+* `Intel x86 Emulator Accelerator (HAXM installer)`
+* `Support Repository → Android Support Repository`
+* `Support Repository → Google Repository`
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_3.png" title="Install Android SDK" />
 </div>
+<br />
 
-Finally, click "Apply" to download and install the Android SDK and related build tools.
+Finally, click **Apply** to download and install the Android SDK and related build tools.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/install_android_sdk_4.png" title="Install Android SDK" />
@@ -118,6 +130,8 @@ To execute React Native command and run the react native app in emulator you nee
 * Now add below lines to your config file:
     ```cmd
     export ANDROID_HOME=$HOME/Library/Android/sdk
+    export PATH=$PATH:$JAVA_HOME/bin
+    export PATH=$PATH:$ANDROID_HOME
     export PATH=$PATH:$ANDROID_HOME/tools
     export PATH=$PATH:$ANDROID_HOME/tools/bin
     export PATH=$PATH:$ANDROID_HOME/platform-tools
