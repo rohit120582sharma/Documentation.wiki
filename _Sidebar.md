@@ -143,11 +143,12 @@
 * Architecture
     * [React-Native](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
     * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
-* Dev env setup and Build project
+* Build Project
+    * [Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites)
     * [Expo](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Expo-Setup)
     * React-Native-CLI
-        * [iOS Setup](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
-        * [Android Setup](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
+        * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
+        * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
 * [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-Libraries)
     * [Custom Fonts](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Custom-fonts)
     * [Vector Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Vector-Icons)
