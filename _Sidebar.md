@@ -149,6 +149,7 @@
     * React-Native-CLI
         * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
         * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
+* [Fine-Tune](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune)
 * [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-Libraries)
     * [Custom Fonts](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Custom-fonts)
     * [Vector Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Vector-Icons)
