@@ -20,7 +20,8 @@ At the beginning, let's take a quick look at a few basic requirements that have 
     * You can create one here: [https://accounts.google.com/SignUp](https://accounts.google.com/SignUp)
 * Access to **Google Play Developer Console**
     * Sign up for a Google Play Developer account: [https://play.google.com/apps/publish/signup](https://play.google.com/apps/publish/signup)
-        > You can find more info here: [https://support.google.com/googleplay/android-developer/answer/6112435](https://support.google.com/googleplay/android-developer/answer/6112435)
+
+        You can find more info here: [https://support.google.com/googleplay/android-developer/answer/6112435](https://support.google.com/googleplay/android-developer/answer/6112435)
     * Login to Google Play Console: [https://play.google.com/apps/publish](https://play.google.com/apps/publish)
 
 
