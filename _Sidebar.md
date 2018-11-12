@@ -163,7 +163,7 @@
 * [Testing]()
 * [Performance]()
 * Publishing
-    * [Adding Launcher Icons]()
+    * [Adding Launcher Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen)
     * [Adding a Splash Screen](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen)
     * [Publishing to Play Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment)
     * [Publishing to App Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
