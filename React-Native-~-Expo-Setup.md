@@ -1,4 +1,8 @@
-[Expo](https://expo.io/) is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code - no Xcode or Android Studio installation required
+React Native is a platform that enables you to build native mobile apps using JavaScript.
+
+Expo means you can create React Native apps and deploy them to the app stores using only JS. Additionally, it offers an SDK with access to native functionality such as notifications, camera, contacts, location and so on. It also provides access to some UI components that aren’t included in the React Native core, but are often used, such as icons, blurred views and so on without needing to write a line of native code.
+
+[Expo](https://expo.io/) is the easiest way to start building a new React Native application. It also allows you to start a project without installing or configuring any tools to build native code - no Xcode or Android Studio installation required.
 
 ### References
 * [https://alligator.io/react/roadmap-react-native-developer/](https://alligator.io/react/roadmap-react-native-developer/)
