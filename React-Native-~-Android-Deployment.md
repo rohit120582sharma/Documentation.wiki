@@ -1,5 +1,8 @@
 # Create Production Build
-### Notes
+
+[![Watch the video](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ss_android_signed_apk_and_deployment_1.png)](https://github.com/rohit120582sharma/Documentation/blob/master/videos/android_signed_apk_and_deployment.mp4?raw=true)
+
+## Notes
 * Remember to keep your keystore file private and never commit it to version control. So add `my-release-key.keystore` file to `.gitignore` file.
 
 * Make sure `gradle.properties` does not include `org.gradle.configureondemand=true` as that will make the release build skip bundling JS and assets into the APK.
@@ -10,7 +13,7 @@
 
 
 
-### Generating a signing key
+## Generating a signing key
 Android requires that all apps be digitally signed with a certificate before they can be installed, so to distribute your Android application via Google Play store, you'll need to generate a signed release APK.
 
 You can generate a private signing key using `keytool`. On Mac `keytool` must be run from project root directory.
@@ -25,13 +28,13 @@ This command prompts you for passwords for the keystore and key and for the Dist
 
 
 
-### Setting up gradle variables
-Place the `my-release-key.keystore` file under the `android/app` directory in your project folder.
+## Setting up gradle variables
+Place the `my-release-key.keystore` file under the `android/secure` directory in your project folder.
 
 Edit the file `android/gradle.properties`, and add the following (replace ***** with the correct keystore password, alias and key password)
 
 ```
-MYAPP_RELEASE_STORE_FILE=my-release-key.keystore
+MYAPP_RELEASE_STORE_FILE=../secure/my-release-key.keystore
 MYAPP_RELEASE_KEY_ALIAS=my-key-alias
 MYAPP_RELEASE_STORE_PASSWORD=*****
 MYAPP_RELEASE_KEY_PASSWORD=*****
@@ -41,7 +44,7 @@ MYAPP_RELEASE_KEY_PASSWORD=*****
 
 
 
-### Adding signing config to your app's gradle config
+## Adding signing config to your app's gradle config
 Edit the file android/app/build.gradle in your project folder, and add the signing config,
 
 ```
@@ -73,7 +76,7 @@ android {
 
 
 
-### Generating the release APK
+## Generating the release APK
 Simply run the following in a terminal:
 
 ```
@@ -90,7 +93,7 @@ The generated APK can be found under `android/app/build/outputs/apk/app-release.
 
 
 
-### Testing the release build of your app
+## Testing the release build of your app
 Before uploading the release build to the Play Store, make sure you test it thoroughly. First uninstall any previous version of the app you already have installed. Install it on the device using:
 
 ```
@@ -103,7 +106,7 @@ Note that `--variant=release` is only available if you've set up signing as desc
 
 
 
-### Troubleshooting
+## Troubleshooting
 #### You may run into issues with `Couldn’t follow symbolic link`
 Remove `node_modules` and reinstall will eliminate some node packages that causes the problem.
 
