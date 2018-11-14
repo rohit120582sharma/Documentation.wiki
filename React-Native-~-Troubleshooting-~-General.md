@@ -17,7 +17,7 @@ npm ERR! Error: EACCES: permission denied, access '/usr/local/lib/node_modules'
 ```
 
 #### Solution
-It is permission denied error (in iOS/Mac). Use sudo (superhero) prefix for permission.
+It is permission denied error (in iOS/Mac). Use **sudo** (superhero) prefix for permission.
 
 <br />
 
@@ -42,6 +42,15 @@ error code ENOTFOUND
 > proxy=http://proxy.corp.globant.com:3128/
 > https-proxy=http://proxy.corp.globant.com:3128
 > ```
+
+<br />
+
+
+
+## Cannot find module 'schedule/tracking' from 'ReactNativeRenderer-dev.js'
+```cmd
+npm i schedule@0.4.0 --save-dev
+```
 
 <br />
 
