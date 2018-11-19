@@ -1,8 +1,3 @@
-# Web Development
-* [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
-* [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
-
-
 # Git
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
 * [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git~Setting-up-a-repository)
@@ -47,6 +42,11 @@
 * [Stacks](https://github.com/rohit120582sharma/Documentation/wiki/Stacks)
 * [Queues](https://github.com/rohit120582sharma/Documentation/wiki/Queues)
 * [Trees](https://github.com/rohit120582sharma/Documentation/wiki/Trees)
+
+
+# Web Development
+* [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
+* [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
 
 
 # JavaScript
