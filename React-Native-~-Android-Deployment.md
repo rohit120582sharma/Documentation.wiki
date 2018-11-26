@@ -122,13 +122,20 @@ Note that `--variant=release` is only available if you've set up signing as desc
 
 
 # Troubleshooting
-#### You may run into issues with `Couldn’t follow symbolic link`
+**You may run into issues with `Couldn’t follow symbolic link`**
+
 Remove `node_modules` and reinstall will eliminate some node packages that causes the problem.
 
-#### You may also run into `uncompiled PNG file passed as argument. Must be compiled first into a .flat file.. error: failed parsing overlays`.
+<br />
+
+**You may also run into `uncompiled PNG file passed as argument. Must be compiled first into a .flat file.. error: failed parsing overlays`.**
+
 Add `android.enableAapt2=false` to `android/gradle.properties`
 
-#### Release APK fails immediately on launch
+<br />
+
+**Release APK fails immediately on launch**
+
 Refer below for sort description and this [link](https://github.com/facebook/react-native/issues/18357) for complete details.
 
 * Within your projects `build.gradle` change the buildScripts dependencies classpath to `com.android.tools.build:gradle:3.1.4`
