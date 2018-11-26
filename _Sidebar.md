@@ -144,7 +144,7 @@
     * [React-Native](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
     * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
 * [Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites)
-* Env setup and Bootstrap
+* Bootstrap
     * [Expo](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Expo-Setup)
     * React-Native-CLI
         * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
@@ -162,11 +162,12 @@
 * [Debugging]()
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/React~Testing)
 * [Performance]()
-* Publishing
-    * [Adding Launcher Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen)
-    * [Adding a Splash Screen](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen)
-    * [Publishing to Play Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment)
-    * [Publishing to App Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
+* Production Build
+    * [Add Launcher icons & Splash screen](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen)
+    * [Android (APK)](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build)
+* Deployment
+    * [Publish to Play Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment)
+    * [Publish to App Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
     * [TestFlight: iOS Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
 * [Tools]()
 * Troubleshooting
