@@ -49,7 +49,9 @@ MYAPP_RELEASE_KEY_PASSWORD=*****
 
 
 ### Adding signing config to your app's gradle config
-Update the **package name of your application** and add the signing config in **android/app/build.gradle** file in your project folder.
+Update the `versionCode` & `versionName` and add the signing config in **android/app/build.gradle** file in your project folder.
+
+`versionCode` is an integer used as an internal version number. You should make sure that each successive release of your app uses a greater value. You cannot upload an APK to the Play Store with a `versionCode` you have already used for a previous version.
 
 ```Java
 ...
