@@ -43,7 +43,7 @@ Place the `my-release-key.keystore` file under the `android/secure` directory in
 
 Edit the file `android/gradle.properties`, and add the following (replace ***** with the correct keystore password, alias and key password)
 
-```
+```Java
 MYAPP_RELEASE_STORE_FILE=../secure/my-release-key.keystore
 MYAPP_RELEASE_KEY_ALIAS=my-key-alias
 MYAPP_RELEASE_STORE_PASSWORD=*****
@@ -57,7 +57,7 @@ MYAPP_RELEASE_KEY_PASSWORD=*****
 ### Adding signing config to your app's gradle config
 Edit the file android/app/build.gradle in your project folder, and add the signing config,
 
-```
+```Java
 ...
 android {
 	...
