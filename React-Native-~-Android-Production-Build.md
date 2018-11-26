@@ -1,47 +1,41 @@
-<br />
-
-[![Watch the video](https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ss_android_signed_apk_and_deployment_1.png)](https://github.com/rohit120582sharma/Documentation/blob/master/videos/android_signed_apk_and_deployment.mp4?raw=true)
-
-***
-<br />
-
-
-
-
-
-
-
-# Manage Signing
-### Notes
-* Remember to keep your keystore file private and never commit it to version control. So add `my-release-key.keystore` file to `.gitignore` file.
-
-* Make sure `gradle.properties` does not include `org.gradle.configureondemand=true` as that will make the release build skip bundling JS and assets into the APK.
-
-* Refer [https://facebook.github.io/react-native/docs/signed-apk-android.html](https://facebook.github.io/react-native/docs/signed-apk-android.html) for more details
+# Generating Signed APK
+### References
+* [Generating Signed APK](https://facebook.github.io/react-native/docs/signed-apk-android.html)
+* [Preparing a React Native Android App for Production](https://android.jlelse.eu/preparing-a-reach-native-android-app-for-production-f063413d5633)
 
 <br />
 
 
 
 ### Generating a signing key
-Android requires that all apps be digitally signed with a certificate before they can be installed, so to distribute your Android application via Google Play store, you'll need to generate a signed release APK.
+First we need to generate a **keystore** file. Android requires that all apps be digitally signed with a certificate before they can be installed, so to distribute your Android application via Google Play store, you'll need to generate a signed release APK.
 
-You can generate a private signing key using `keytool`. On Mac `keytool` must be run from project root directory.
+You can generate a private signing key using `keytool` with setting the name of the file, setting an alias, and making this key valid for 10,000 days.
+
+You’ll want to change `my-release-key.keystore` and `my-key-alias` to something that makes sense for you.
+
+On Mac, keytool must be run from project root directory.
 
 ```
 $ keytool -genkey -v -keystore my-release-key.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000
 ```
 
-This command prompts you for passwords for the keystore and key and for the Distinguished Name fields for your key. It then generates the keystore as a file called `my-release-key.keystore`.
+This command prompts you to set a password for the keystore itself, then your organizational information which is stored within the keystore file. Finally you’re asked for another password. This one is associated with your alias.
+
+It then generates the keystore as a file called **my-release-key.keystore**.
+
+I’m not sure if this is necessary but keep your keystore file private and never commit it to version control. So add **my-release-key.keystore** file to **.gitignore** file.
 
 <br />
 
 
 
 ### Setting up gradle variables
-Place the `my-release-key.keystore` file under the `android/secure` directory in your project folder.
+Place the **my-release-key.keystore** file under the **android/secure** directory in your project folder.
 
-Edit the file `android/gradle.properties`, and add the following (replace ***** with the correct keystore password, alias and key password)
+Edit the file **android/gradle.properties**, and add the following (replace `*****` with the correct keystore password, alias and key password)
+
+Make sure **gradle.properties** does not include `org.gradle.configureondemand=true` as that will make the release build skip bundling JS and assets into the APK.
 
 ```Java
 MYAPP_RELEASE_STORE_FILE=../secure/my-release-key.keystore
@@ -55,13 +49,19 @@ MYAPP_RELEASE_KEY_PASSWORD=*****
 
 
 ### Adding signing config to your app's gradle config
-Edit the file android/app/build.gradle in your project folder, and add the signing config,
+Update the **package name of your application** and add the signing config in **android/app/build.gradle** file in your project folder.
 
 ```Java
 ...
 android {
 	...
-	defaultConfig { ... }
+	defaultConfig {
+		applicationId "com.awesomeproject"
+		minSdkVersion 16
+		targetSdkVersion 22
+		versionCode 1
+		versionName "1.0"
+	}
 	signingConfigs {
 		release {
 			if (project.hasProperty('MYAPP_RELEASE_STORE_FILE')) {
