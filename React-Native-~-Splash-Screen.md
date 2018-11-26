@@ -5,7 +5,7 @@
 
 1. Create a new layout file `android/app/src/main/res/drawable/launch_screen_bitmap.xml` with the below content.
 
-	Replace `@drawable/launch_screen` with your assets name.
+	Replace `@mipmap/launch_screen` with your assets name.
 
 	```
 	<layer-list xmlns:android="http://schemas.android.com/apk/res/android" android:opacity="opaque">
