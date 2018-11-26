@@ -141,7 +141,7 @@ Add `android.enableAapt2=false` to `android/gradle.properties`
 Refer below for sort description and this [link](https://github.com/facebook/react-native/issues/18357) for complete details.
 
 * Within your projects `build.gradle` change the buildScripts dependencies classpath to `com.android.tools.build:gradle:3.1.4`
-    > I wasn't able to get v3.2.0 to work, so I had to downgrade to 3.1.4. This might work with lower versions too, but I haven't tested it.
+    I wasn't able to get v3.2.0 to work, so I had to downgrade to 3.1.4. This might work with lower versions too, but I haven't tested it.
 
 * Placing `android.enableAapt2=false` within the `gradle.properties`
 
