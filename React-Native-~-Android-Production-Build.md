@@ -111,6 +111,7 @@ The generated APK can be found under `android/app/build/outputs/apk/app-release.
 Before uploading the release build to the Play Store, make sure you test it thoroughly. First uninstall any previous version of the app you already have installed. Install it on the device using:
 
 ```
+$ cd ..
 $ react-native run-android --variant=release
 ```
 
