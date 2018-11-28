@@ -60,7 +60,7 @@
 
 <br />
 
-### Create & Add Android Splash Screen in RNN
+### Create & Add Splash Screen in RNN
 1. Use [Ape Tools - Image Gorilla](https://apetools.webprofusion.com/app/#/tools/imagegorilla) link to generate  splash screen
 
 1. Copy and overwrite your own assets to `/android/app/src/main/res/`
