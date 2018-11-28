@@ -3,12 +3,15 @@ All the libraries we ship with React Native live on the Libraries folder in the 
 
 
 #### Libraries
-* [React-Native-Cookies](https://www.npmjs.com/package/react-native-cookies) library for managing Cookie
 * [React-Native-Device-Info](https://www.npmjs.com/package/react-native-device-info) library for device information
+* [React-Native-Cookies](https://www.npmjs.com/package/react-native-cookies) library for managing Cookie
 * [React-Native-Navigation](https://www.npmjs.com/package/react-native-navigation) library for mobile navigation
 * [React-Native-Vector-Icons](https://www.npmjs.com/package/react-native-vector-icons) library for vector icons
 * [React-Native-Linear-Gradient](https://www.npmjs.com/package/react-native-linear-gradient) library for gradient background
 * [React-Native-Splash-Screen](https://www.npmjs.com/package/react-native-splash-screen) library to hide and show the splash screen programatically
+* [React-Native-Languages](https://www.npmjs.com/package/react-native-languages) library to translate your app
+* [React-Native-Code-Push](https://www.npmjs.com/package/react-native-code-push) library to add dynamic update experience
+* [React-Native-Firebase](https://www.npmjs.com/package/react-native-firebase) library to connect to Firebase cloud
 
 ***
 <br />
