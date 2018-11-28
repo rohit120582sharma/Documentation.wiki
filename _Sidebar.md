@@ -143,15 +143,13 @@
 * Architecture
     * [React-Native](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
     * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
-* [Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites)
 * Bootstrap
     * [Expo](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Expo-Setup)
-    * React-Native-CLI
-        * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
-        * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
+    * [React-Native-CLI - iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
+    * [React-Native-CLI - Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
 * Fine Tune
     * [.gitignore](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune#gitignore)
-    * [Package-Name](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune#application)
+    * [Application - packageName](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune#application)
 * [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-Libraries)
     * [Custom Fonts](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Custom-fonts)
     * [Vector Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Vector-Icons)
@@ -162,14 +160,21 @@
 * [Debugging]()
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/React~Testing)
 * [Performance]()
-* Production Build
-    * [Add Launcher icons & Splash screen](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen)
-    * [Android (APK)](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build)
-* Deployment
-    * [Publish to Play Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment)
-    * [Publish to App Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
-    * [TestFlight: iOS Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
-* [Tools]()
+* Asset Creation & Usage
+    * [Create & Add iOS App Icon](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen#create--add-ios-app-icons)
+    * [Create & Add iOS Splash Screen](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen#create--add-ios-splash-screen-in-rnn)
+    * [Create & Add Android App Icon](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen#create--add-android-app-icons)
+    * [Create & Add Android Splash Screen](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen#create--add-android-splash-screen-in-rnn)
+* Releasing to Production
+    * [iOS - Create an Apple Developer Account](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites#ios)
+    * [iOS - Prepare the App](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
+    * [iOS - Build Production and Submit App to Apple](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment#submit-an-app-with-xcode)
+    * [iOS - TestFlight Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
+    * [Android - Create Google Play Developer Account](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites#android)
+    * [Android - Build Production Android Bundle](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build)
+    * [Android - Upload App to Play-Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment)
+* Release Management
+    * [Over the Air Updates - Setting Up CodePush]()
 * Troubleshooting
     * [General](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-General)
     * [Common](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-Common-Build-Issues)
