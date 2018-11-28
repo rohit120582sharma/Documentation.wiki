@@ -38,7 +38,7 @@ To let the CodePush runtime know which deployment it should query for updates ag
 	<dict>
 		<!-- ...other configs... -->
 
-		<key>CodePushPublicKey</key>
+		<key>CodePushDeploymentKey</key>
 		<string>-----BEGIN PUBLIC KEY-----
 		MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANkWYydPuyOumR
 		-----END PUBLIC KEY-----</string>
