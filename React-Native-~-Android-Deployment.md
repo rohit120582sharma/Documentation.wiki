@@ -10,7 +10,7 @@
 * [Create Google Play Developer account](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment#create-google-play-developer-account) (_onetime activity_)
 * [Create an app](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment#create-an-app) (_onetime activity_)
 * [Prepare & rollout releases](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment#prepare--rollout-releases)
-* [Set up an open, closed, or internal test]()
+* [Set up an open, closed, or internal test](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment#set-up-an-open-closed-or-internal-test)
 
 <br />
 
