@@ -1,7 +1,20 @@
-# Generating Signed APK
+# Generating Production (Signed) APK
 ### References
 * [Generating Signed APK](https://facebook.github.io/react-native/docs/signed-apk-android.html)
 * [Preparing a React Native Android App for Production](https://android.jlelse.eu/preparing-a-reach-native-android-app-for-production-f063413d5633)
+
+<br />
+
+
+
+### Steps
+* [Generate a keystore file](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#generating-a-signing-key) (_onetime activity_)
+* [Set up gradle properties](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#setting-up-gradle-variables) (_onetime activity_)
+* [Add signing config](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#adding-signing-config) (_onetime activity_)
+* [Update version code and name](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#updating-version-code-and-name)
+* [Update 'deployment key' for CodePush](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#updating-deploymentkey-for-codepush) (_if using_)
+* [Generate the release APK](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#generating-the-release-apk)
+* [Test the release build](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#testing-the-release-build-of-your-app)
 
 <br />
 
@@ -20,7 +33,7 @@ On Mac, keytool must be run from project root directory.
 $ keytool -genkey -v -keystore my-release-key.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000
 ```
 
-This command prompts you to set a password for the keystore itself, then your organizational information which is stored within the keystore file. Finally you’re asked for another password. This one is associated with your alias.
+This command prompts you to set a password for the keystore itself, then your organisational information which is stored within the **keystore** file. Finally you’re asked for another password. This one is associated with your alias.
 
 It then generates the keystore as a file called **my-release-key.keystore**.
 
@@ -48,23 +61,15 @@ MYAPP_RELEASE_KEY_PASSWORD=*****
 
 
 
-### Adding signing config to your app's gradle config
-Increment `versionCode` and `versionName` only in _defaultConfig_ object in **android/app/build.gradle** file in your project folder.
-
-`versionCode` is an integer used as an internal version number. You should make sure that each successive release of your app uses a greater value. You cannot upload an APK to the Play Store with a _versionCode_ you have already used for a previous version.
-
-Add the signing config in **android/app/build.gradle** file.
+### Adding signing config
+Add the signing config to **android/app/build.gradle** config file.
 
 ```Java
 ...
 android {
 	...
 	defaultConfig {
-		applicationId "com.awesomeproject"
-		minSdkVersion 16
-		targetSdkVersion 22
-		versionCode 1
-		versionName "1.0"
+		...
 	}
 	signingConfigs {
 		release {
@@ -90,8 +95,43 @@ android {
 
 
 
+### Updating version code and name
+Increment `versionCode` and `versionName` in **android/app/build.gradle** file.
+
+`versionCode` is an integer used as an internal version number. You should make sure that each successive release of your app uses a greater value. You cannot upload an APK to the Play Store with a _versionCode_ you have already used for a previous version.
+
+```Java
+...
+android {
+	...
+	defaultConfig {
+		applicationId "com.awesomeproject"
+		minSdkVersion 16
+		targetSdkVersion 22
+		versionCode 1
+		versionName "1.0"
+	}
+}
+...
+```
+
+<br />
+
+
+
+### Updating _"deployment key"_ for CodePush
+If using CodePush, then change `deploymentKey` according to **deploymentName (ex. Production / Staging etc.)** in **src/main/java/com/{project}/MainApplication.java** file in your project:
+```Java
+// new CodePush("deployment-key", getApplicationContext(), BuildConfig.DEBUG)
+new CodePush("mjZUbi-Cle5HHzvfRPa1wpbjKPDq4622b879-1c61-4392-ad48", getApplicationContext(), BuildConfig.DEBUG)
+```
+
+<br />
+
+
+
 ### Generating the release APK
-Simply run the following in a terminal:
+Finally generate your production apk (app-release.apk) with the following commands in a terminal:
 
 ```
 $ cd android
@@ -99,16 +139,18 @@ $ ./gradlew clean
 $ ./gradlew assembleRelease
 ```
 
-Gradle's assembleRelease will bundle all the JavaScript needed to run your app into the APK. If you need to change the way the JavaScript bundle and/or drawable resources are bundled, have a look at `android/app/build.gradle` to see how you can update it to reflect these changes.
+Gradle's `assembleRelease` will bundle all the JavaScript needed to run your app into the APK. If you need to change the way the JavaScript bundle and/or drawable resources are bundled, have a look at **android/app/build.gradle** to see how you can update it to reflect these changes.
 
-The generated APK can be found under `android/app/build/outputs/apk/app-release.apk`, and is ready to be distributed.
+The final APK that you would upload to the Play Store can be found under **android/app/build/outputs/apk/app-release.apk**.
 
 <br />
 
 
 
 ### Testing the release build of your app
-Before uploading the release build to the Play Store, make sure you test it thoroughly. First uninstall any previous version of the app you already have installed. Install it on the device using:
+Before uploading the release build to the Play Store, make sure you test it thoroughly.
+
+First uninstall any previous version of the app you already have installed. Install it on the device using:
 
 ```
 $ cd ..
