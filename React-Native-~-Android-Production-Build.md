@@ -10,11 +10,11 @@
 ### Steps
 * [Generate a keystore file](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#generating-a-signing-key) (_onetime activity_)
 * [Set up gradle properties](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#setting-up-gradle-variables) (_onetime activity_)
-* [Add signing config](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#adding-signing-config) (_onetime activity_)
-* [Update version code and name](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#updating-version-code-and-name)
-* [Update 'deployment key' for CodePush](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#updating-deploymentkey-for-codepush) (_if using_)
-* [Generate the release APK](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#generating-the-release-apk)
-* [Test the release build](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build/_edit#testing-the-release-build-of-your-app)
+* [Add signing config](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#adding-signing-config) (_onetime activity_)
+* [Update version code and name](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#updating-version-code-and-name)
+* [Update 'deployment key' for CodePush](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#updating-deployment-key-for-codepush) (_if using_)
+* [Generate the release APK](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#generating-the-release-apk)
+* [Test the release build](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build#testing-the-release-build-of-your-app)
 
 <br />
 
