@@ -62,15 +62,13 @@ MYAPP_RELEASE_KEY_PASSWORD=*****
 
 
 ### Adding signing config
-Add the signing config to **android/app/build.gradle** config file.
+Edit the file **android/app/build.gradle** in your project folder, and add the signing config:
 
 ```Java
 ...
 android {
 	...
-	defaultConfig {
-		...
-	}
+	defaultConfig { ... }
 	signingConfigs {
 		release {
 			if (project.hasProperty('MYAPP_RELEASE_STORE_FILE')) {
