@@ -157,8 +157,8 @@ react-native link react-native-code-push
 
 > **Note:** If you use `react-native link` to automatically link the plugin, these steps have already been done for you so you may skip manual section for both iOS and Android.
 
-* [Android setup]()
-* [iOS setup]()
+* [iOS setup](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-React-Native-Code-Push#ios-setup---manual)
+* [Android setup](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-React-Native-Code-Push#android-setup---manual)
 
 <br />
 
