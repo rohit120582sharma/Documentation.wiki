@@ -50,7 +50,7 @@ To let the CodePush runtime know which deployment it should query for updates ag
 
 <br />
 
-#### Optional: HTTP exception domains configuration (iOS)
+### Optional: HTTP exception domains configuration (iOS)
 CodePush plugin makes HTTPS requests to the following domains:
 * codepush.azurewebsites.net
 * codepush.blob.core.windows.net
