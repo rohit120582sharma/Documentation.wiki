@@ -7,10 +7,10 @@
 
 ### Steps
 
-* [Create Google Play Developer account]() (_onetime activity_)
-* [Create an app]() (_onetime activity_)
-* [Prepare & rollout releases]()
-* [Set up an open, closed, or internal test](https://support.google.com/googleplay/android-developer/answer/3131213)
+* [Create Google Play Developer account](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment#create-google-play-developer-account) (_onetime activity_)
+* [Create an app](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment#create-an-app) (_onetime activity_)
+* [Prepare & rollout releases](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment#prepare--rollout-releases)
+* [Set up an open, closed, or internal test]()
 
 <br />
 
@@ -56,6 +56,15 @@ To get your app ready for testing or production, you need to [prepare and rollou
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-google-play-ss-2.png" width="58%" />
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-google-play-ss-3.png" width="38%" />
 </div>
+
+<br />
+
+
+
+### Set up an open, closed, or internal test
+Using the Play Console, you can test your app with specific groups or open your test to Google Play users.
+
+Check the [link for more details](https://support.google.com/googleplay/android-developer/answer/3131213).
 
 <br />
 
