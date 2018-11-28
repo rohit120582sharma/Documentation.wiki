@@ -166,11 +166,11 @@
     * [Android App Icon](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen#create--add-app-icons-1)
     * [Android Splash Screen](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Splash-Screen#create--add-splash-screen-in-rnn-1)
 * Releasing to Production
-    * [iOS - Create an Apple Developer Account](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites#ios)
+    * [iOS - Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites#ios)
     * [iOS - Prepare the App](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
-    * [iOS - Build Production and Submit App to Apple](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment#submit-an-app-with-xcode)
-    * [iOS - TestFlight Beta Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
-    * [Android - Create Google Play Developer Account](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites#android)
+    * [iOS - Build Production and Submit App to Apple-Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment#submit-an-app-with-xcode)
+    * [iOS - TestFlight](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
+    * [Android - Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites#android)
     * [Android - Build Production](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build)
     * [Android - Upload App](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Deployment)
 * Release Management
