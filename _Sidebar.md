@@ -168,7 +168,7 @@
 * Releasing to Production
     * [iOS - Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites#ios)
     * [iOS - Prepare the App](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment)
-    * [iOS - Build Production and Submit App to Apple-Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment#submit-an-app-with-xcode)
+    * [iOS - Build Production and Submit to Store](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Deployment#submit-an-app-with-xcode)
     * [iOS - TestFlight](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-TestFlight:-iOS-Beta-Testing)
     * [Android - Prerequisites](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Prerequisites#android)
     * [Android - Build Production](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Production-Build)
