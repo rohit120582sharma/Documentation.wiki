@@ -11,7 +11,7 @@ All the libraries we ship with React Native live on the Libraries folder in the 
 * [React-Native-Splash-Screen](https://www.npmjs.com/package/react-native-splash-screen) library to hide and show the splash screen programatically
 * [React-Native-Languages](https://www.npmjs.com/package/react-native-languages) library to translate your app
 * [React-Native-Code-Push](https://www.npmjs.com/package/react-native-code-push) library to add dynamic update experience
-* [React-Native-Firebase](https://www.npmjs.com/package/react-native-firebase) library to connect to Firebase cloud
+* [React-Native-Firebase](https://www.npmjs.com/package/react-native-firebase) library to connect to Firebase cloud for Analytics, Crashlytics etc.
 
 ***
 <br />
