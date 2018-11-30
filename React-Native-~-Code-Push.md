@@ -1,11 +1,25 @@
 # Introduction
-A React Native app is composed of JavaScript files and any accompanying images, which are bundled together by the packager and distributed as part of a platform-specific binary (i.e. an .ipa or .apk file).
+A React Native app is composed of JavaScript files and any accompanying images, which are bundled together by the packager and distributed as part of a platform-specific binary (i.e. an **.ipa** or **.apk** file).
 
 Once the app is released, updating either the JavaScript code (e.g. making bug fixes, adding new features) or image assets, requires you to recompile and redistribute the entire binary, which of course, includes any review time associated with the store(s) you are publishing to.
 
-**CodePush** is an App Center cloud service that enables React Native developers to deploy mobile app updates directly to their users’ devices.
+<div align="center">
+<br />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-code-push-1.png" />
+</div>
 
-It works by acting as a central repository that developers can publish certain updates to (e.g. JS, HTML, CSS and image changes), and that apps can query for updates from (using the provided client SDKs). This allows you to have a more direct engagement model with your end-users, while addressing bugs and/or adding small features that don’t require you to re-build a binary and/or re-distribute it through any public app stores.
+<br />
+
+**CodePush** is a [service from Microsoft](https://appcenter.ms/) that helps improve the deployment experience of your React Native apps.
+
+Instead of embedding JavaScript bundle into the app, CodePush workflow stores the bundle in Microsoft servers or Appcenter. The user downloads the app in the device. When the app starts, the app downloads the JavaScript bundle from Appcenter. When we want to update the app, we push the update to Appcenter. And the app automatically downloads the update when it restarts the next time. In this way, developers bypass the App Store rollout for minor updates.
+
+<div align="center">
+<br />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-code-push-2.png" />
+</div>
+
+<br />
 
 > **Note:** Any product changes which touch native code (e.g. modifying your AppDelegate.m / MainActivity.java file, adding a new plugin) cannot be distributed via CodePush, and therefore, must be updated via the appropriate store(s).
 
