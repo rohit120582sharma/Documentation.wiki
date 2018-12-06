@@ -1,7 +1,7 @@
 # DefaultProps
 Default values can be assigned to the props using `defaultProps`. When a component does not receive it’s props, then it resorts to the defaultProps that has been assigned.
 
-```
+```JavaScript
 MyComponent.defaultProps = {
 	text: 'Sample Deafult Text',
 	content: [],
@@ -36,12 +36,35 @@ By default the props for a component are optional. By adding the `isRequired` ke
 
 ```JavaScript
 MyComponent.propTypes = {
-	text: PropTypes.string.isRequired,
-	content: PropTypes.array.isRequired,
-	onPress: PropTypes.func.isRequired,
-	size: PropTypes.number.isRequired,
-	styles: PropTypes.object.isRequired,
-	isReady: PropTypes.bool.isRequired,
+	// By default, all are optional.
+	optionalArray: PropTypes.array,
+	optionalBool: PropTypes.bool,
+	optionalFunc: PropTypes.func,
+	optionalNumber: PropTypes.number,
+	optionalObject: PropTypes.object,
+	optionalString: PropTypes.string,
+	optionalSymbol: PropTypes.symbol,
+
+	// A React element
+	optionalElement: PropTypes.element,
+
+	// A value of any data type
+	optionalAny: PropTypes.any,
+
+	// You can chain any of the above with `isRequired` to make sure a warning is shown if the prop isn't provided.
+	requiredAny: PropTypes.any.isRequired,
+
+	// An object taking on a particular shape
+	optionalObjectWithShape: PropTypes.shape({
+		optionalProperty: PropTypes.string,
+		requiredProperty: PropTypes.number.isRequired
+	}),
+
+	// An object with warnings on extra properties
+	optionalObjectWithStrictShape: PropTypes.exact({
+		optionalProperty: PropTypes.string,
+		requiredProperty: PropTypes.number.isRequired
+	}),
 }
 ```
 
