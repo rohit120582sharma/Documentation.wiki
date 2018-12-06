@@ -137,9 +137,11 @@ function getMoviesFromApiAsync() {
 
 
 # iOS configuration
-By default, iOS will block any request that's not encrypted using SSL. If you need to fetch from a cleartext URL (one that begins with http) you will first need to add an [App Transport Security exception](https://facebook.github.io/react-native/docs/integration-with-existing-apps#test-your-integration).
+In order to submit an iOS app to Apple's App Store, and to keep it as secure as possible, we have to define the `NSAppTransportSecurity` inside **Info.plist** file, in which we can define a list of all the domains the app can make HTTP request to.
 
-So we need to add the following our project's `Info.plist` (or equivalent) file.
+By default, iOS is just going to block the requests to unspecified domains. If you need to fetch from a cleartext URL (one that begins with http) you will first need to add an [App Transport Security exception](https://facebook.github.io/react-native/docs/integration-with-existing-apps#1-add-app-transport-security-exception).
+
+I know that just setting `NSAllowsArbitraryLoads` key to `true` enables your app to make requests for any domain, but since it decreases security, it's not a good option (and you'll have to justify it to Apple during the app review process).
 
 ```iOS
 <key>NSAppTransportSecurity</key>
