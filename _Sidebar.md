@@ -113,7 +113,8 @@
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
 * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React~Bootstrap)
 * [Components](https://github.com/rohit120582sharma/Documentation/wiki/React~Component)
-    * [Advance API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Advance)
+    * [API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~API)
+    * [Advance API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Advance-API)
     * [Patterns](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Patterns)
 * Networking
     * [Axios](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
