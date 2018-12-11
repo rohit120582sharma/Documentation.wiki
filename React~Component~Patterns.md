@@ -40,42 +40,48 @@ const ConnectedComment = enhance(CommentList);
 
 
 
-# Context
-Context provides a way to pass data through the component tree without having to pass props down manually at every level.
+# Context API
+Context API is a way we can achieve state management within React. It allows us to pass data down the component tree without having to involve each intermediate i.e. no **prop-drilling**.
 
-In a typical React application, data is passed top-down (parent to child) via `props`, but this can be cumbersome for certain types of props (e.g. locale preference, UI theme) that are required by many components within an application. `Context` provides a way to share values like this between components without having to explicitly pass a prop through every level of the tree.
+> Prop-drilling is the condition where you find yourself having to pass down props through components that don't use those props just to get them to the appropriate child components.
 
-Context is designed to share data that can be considered “global” for a tree of React components, such as the current authenticated user, theme, or preferred language.
+Context API is designed to share data that can be considered **“global”** for a tree of React components, such as the current _authenticated user_, _theme_, or preferred _language_.
 
-
-### Provider
-A React component that allows Consumers to subscribe to context changes.
-
-Accepts a `value` prop to be passed to Consumers that are descendants of this Provider. One Provider can be connected to many Consumers.
-
-
-### Consumer
-A React component that subscribes to context changes.
-
-Requires a function as a child. The function receives the current context value and returns a React node.
-
-All Consumers are re-rendered whenever the Provider value changes. Changes are determined by comparing the new and old values using the same algorithm as `Object.is`.
-
+We access this API using `React.createContext()`.
 
 ```JavaScript
-// Create a context for the theme (with "light" as the default).
-const ThemeContext = React.createContext('light');
+// Create a context for the theme with the default value
+const ThemeContext = React.createContext({
+	background: "blue"
+});
+```
 
+Calling this factory function returns an object that has two components:
+
+### Provider
+This component provides data to all components in the subtree.
+
+```JavaScript
 class App extends Component {
 	render(){
 		return (
-			<ThemeContext.Provider value="dark">
+			<ThemeContext.Provider value={{background:'black'}}>
 				<Toolbar />
 			</ThemeContext.Provider>
 		);
 	}
 }
+```
 
+### Consumer
+This component consumes/utilizes data passed in by the provider.
+
+The consumer uses render props API which means it requires a function as a child. The function receives the current context value and returns a React node.
+
+All Consumers are re-rendered whenever the Provider value changes. Changes are determined by comparing the new and old values using the same algorithm as `Object.is`.
+
+
+```JavaScript
 // A component in the middle doesn't have to pass the theme down explicitly anymore.
 function Toolbar(props) {
 	return (
@@ -90,9 +96,11 @@ function Toolbar(props) {
 function ThemedButton(props) {
 	return (
 		<ThemeContext.Consumer>
-			{(theme)=>{
+			{(context)=>{
 				return (
-					<Button {...props} theme={theme} />
+					<div style={{background: context.background}}>
+						<Button {...props} />
+					</div>
 				);
 			}}
 		</ThemeContext.Consumer>
