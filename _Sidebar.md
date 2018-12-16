@@ -147,8 +147,8 @@
     * [Application](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
 * Bootstrap
     * [Expo](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Expo-Setup)
-    * [React-Native-CLI - iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
-    * [React-Native-CLI - Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
+    * [RN-CLI - iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
+    * [RN-CLI - Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
     * Fine Tune
         * [.gitignore](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune#gitignore)
         * [packageName](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune#application)
