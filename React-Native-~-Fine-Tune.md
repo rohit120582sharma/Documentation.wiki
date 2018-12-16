@@ -1,5 +1,6 @@
 # Gitignore
-```
+```console
+# general
 node_modules/
 coverage/
 third-party/
@@ -11,6 +12,7 @@ package-lock.json
 .vscode/
 .nvm
 .Trashes
+*.DS_Store
 *.log
 *.iml
 *.jsbundle
@@ -18,11 +20,6 @@ package-lock.json
 
 
 # Mobile
-*.xcodeproj
-
-
-# Gradle
-!gradle-wrapper.jar
 
 
 # Xcode
@@ -49,20 +46,30 @@ DerivedData
 project.xcworkspace
 
 
+# OS X
+ios/build
+ios/Pods/**
+
+
+# Gradle
+!gradle-wrapper.jar
+
+
 # Android
-**/*.DS_Store
 android/.idea
 android/.gradle
+android/.signing
 android/build
 android/local.properties
-android/app/*.iml
+# mobile/android/secure
 android/app/my-release-key.keystore
+android/app/*.iml
 android/app/build
 
 
-# OS X
-ios/build
-ios/.DS_Store
+# RNFirebase & Crashlytics configuations
+mobile/ios/RnFirebase.xcodeproj/xcuserdata
+mobile/android/com_crashlytics_export_strings.xml
 ```
 
 ***
@@ -82,4 +89,4 @@ I change Android `package` name to reflect our bundle identifier. In my case, I 
 * Change `applicationId com.udemyfastlane` to `applicationId io.beplus.udemy.fastlane` in `app/build.gradle`
 * For consistency reasons only, change `package = "com.mysimpleapp"` to `package = "io.beplus.udemy.fastlane"` in `app/BUCK`
 
-Do the same for iOS project in Xcode.
+**Do the same for iOS project in Xcode.**
