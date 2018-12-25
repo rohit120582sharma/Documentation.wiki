@@ -40,6 +40,63 @@ const ConnectedComment = enhance(CommentList);
 
 
 
+# Render Prop
+The concept of children as a function or child as a function, also called render prop in general, is one of the advanced patterns in React (next to higher-order components). The components which implement this pattern could be called render prop components.
+
+The render prop pattern enhances React’s patterns for compositions. Rather than using the children directly to render them, you call it as function, because the children are passed as function to the wrapper component in the first place.
+
+```JavaScript
+const App = () => (
+    <Amount>
+        {amount => (
+            <div>
+                <Pound amount={amount} />
+                <Euro amount={amount} />
+            </div>
+        )}
+    </Amount>
+);
+
+class Amount extends Component {
+    constructor(props) {
+        super(props);
+        this.state = {
+            amount: 0,
+        };
+    }
+
+    onIncrement = () => {
+        this.setState(state => ({ amount: state.amount + 1 }));
+    };
+
+    onDecrement = () => {
+        this.setState(state => ({ amount: state.amount - 1 }));
+    };
+
+    render() {
+        return (
+            <div>
+                <span>US Dollar: {this.state.amount} </span>
+
+                <button type="button" onClick={this.onIncrement}>+</button>
+                <button type="button" onClick={this.onDecrement}>-</button>
+
+                {this.props.children(this.state.amount)}
+            </div>
+        );
+    }
+}
+```
+
+***
+<br />
+
+
+
+
+
+
+
 # Context API
 Context API is a way we can achieve state management within React. It allows us to pass data down the component tree without having to involve each intermediate i.e. no **prop-drilling**.
 
