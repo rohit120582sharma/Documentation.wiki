@@ -41,6 +41,8 @@ const ConnectedComment = enhance(CommentList);
 
 
 # Render Prop
+Components are the primary unit of code reuse in React, but it’s not always obvious how to share the state or behaviour that one component encapsulates to other components that need that same state.
+
 The render prop pattern is a way to share functionality between components without repeating code. It is simply a prop whose value is a function which returns elements that will be used in `render()`.
 
 It is one of the advanced patterns in React (next to higher-order components). The components which implement this pattern could be called render prop components.
