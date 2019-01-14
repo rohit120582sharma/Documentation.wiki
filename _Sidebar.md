@@ -69,46 +69,6 @@
 * [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
 
 
-# AngularJS 1.x
-* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Bootstrapping-an-app)
-* [Project Structure & Style Guides](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
-* [MVC](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#mvc)
-* [Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
-* [Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
-* [Service](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#service)
-* [Controller](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#controller)
-* [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
-* [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
-* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
-### External Resources
-* [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
-
-
-# Angular
-* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Bootstrapping-an-app)
-* [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Packages)
-* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Module)
-* [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Component)
-* [Directives](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Directive)
-* [Pipes]
-* [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Dependency-Injection-&-Providers)
-* [@ngrx/store](https://github.com/rohit120582sharma/Documentation/wiki/@ngrx-store)
-* [Forms](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Forms)
-* [Http](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Http)
-* [Authentication]
-* [RxJS & Observables](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
-* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Routing)
-* [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
-* [Optimization & Performance](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Optimization-&-Performance)
-* [Deployment](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Deployment)
-* [Tools](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Tools)
-
-### Tools
-* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
-* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
-* [karma.conf.js](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
-
-
 # React
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
 * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React~Bootstrap)
@@ -131,14 +91,12 @@
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/React~Testing)
 * [Performance & Optimization](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization)
     * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading)
-* [Workflow Tools](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools)
-    * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#webpack)
-    * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
-    * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
-
-### Tools
-* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react)
-* [Webpack ~ React](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
+* Tools
+    * [Workflow Tools](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools)
+        * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
+        * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
+    * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react)
+    * [Webpack ~ React](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
 
 
 # React-Native
@@ -183,6 +141,46 @@
     * [Common](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-Common-Build-Issues)
     * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-iOS)
     * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-Android)
+
+
+# AngularJS 1.x
+* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Bootstrapping-an-app)
+* [Project Structure & Style Guides](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
+* [MVC](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#mvc)
+* [Dependency Injection](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#dependency-injection)
+* [Module](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#module)
+* [Service](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#service)
+* [Controller](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#controller)
+* [Data Binding](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#data-binding)
+* [Server Communication](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#server-communication)
+* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#routing)
+### External Resources
+* [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
+
+
+# Angular
+* [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Bootstrapping-an-app)
+* [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Packages)
+* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Module)
+* [Components & Databinding](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Component)
+* [Directives](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Directive)
+* [Pipes]
+* [Dependency Injection & Providers](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Dependency-Injection-&-Providers)
+* [@ngrx/store](https://github.com/rohit120582sharma/Documentation/wiki/@ngrx-store)
+* [Forms](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Forms)
+* [Http](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Http)
+* [Authentication]
+* [RxJS & Observables](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
+* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Routing)
+* [Testing](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
+* [Optimization & Performance](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Optimization-&-Performance)
+* [Deployment](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Deployment)
+* [Tools](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Tools)
+
+### Tools
+* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+* [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
+* [karma.conf.js](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
 
 
 # Node Server
