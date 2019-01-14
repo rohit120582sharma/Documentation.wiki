@@ -1,17 +1,24 @@
 # Introduction
-Jest is a JavaScript testing framework which is a super version of Jasmine.
+A JavaScript test is simply some code which sets up some state, performs some action, and makes an assertion on the new state.
 
-Jest is a framework for testing component based applications specially like React application.
+A test is code that throws an error when the actual result of something does not match the expected output.
 
-It comes ready with expectation syntax, mocks, and a powerful runner.
+The part that says **actual !== expected** is called an **"assertion"**. The key is that if our assertion fails, then we throw an error.
 
-Istanbul (built-in to Jest) for coverage to enhance tests. It measures that how much of application's code the tests are covering/watching.
-
-Place your tests in a `__tests__` folder, or name your test files with a `.spec.js` or `.test.js` extension. Whatever you prefer, Jest will find and run your tests.
 
 ### References
-* [https://facebook.github.io/jest/docs/en/api.html](https://facebook.github.io/jest/docs/en/api.html)
-* [https://facebook.github.io/jest/docs/en/expect.html](https://facebook.github.io/jest/docs/en/expect.html)
+* [https://medium.com/react-native-training/learning-to-test-react-native-with-jest-part-1-f782c4e30101](https://medium.com/react-native-training/learning-to-test-react-native-with-jest-part-1-f782c4e30101)
+* [https://github.com/airbnb/enzyme/blob/HEAD/docs/guides/react-native.md](https://github.com/airbnb/enzyme/blob/HEAD/docs/guides/react-native.md)
+* [https://testdriven.io/tdd-with-react-jest-and-enzyme-part-two#click-event-tests](https://testdriven.io/tdd-with-react-jest-and-enzyme-part-two#click-event-tests)
+
+
+### Dependencies
+* [https://www.npmjs.com/package/ajv](https://www.npmjs.com/package/ajv)
+* [https://www.npmjs.com/package/react-test-renderer](https://www.npmjs.com/package/react-test-renderer)
+* [https://www.npmjs.com/package/check-prop-types](https://www.npmjs.com/package/check-prop-types)
+* [https://www.npmjs.com/package/jest-fetch-mock](https://www.npmjs.com/package/jest-fetch-mock)
+* [https://www.npmjs.com/package/redux-mock-store](https://www.npmjs.com/package/redux-mock-store)
+
 ***
 <br />
 
@@ -21,29 +28,48 @@ Place your tests in a `__tests__` folder, or name your test files with a `.spec.
 
 
 
-# Getting started
-We're going to be using a few different libraries, we'll need to install them before we can use them.
+# Test Types
+Here are three of the most common types of automated tests:
+
+## Unit Testing
+A unit test focuses on a single **“unit of code”** – usually a function in an object or module.
+
+A unit test should be isolated from dependencies – for example, no network access and no database access.
+
+There are tools that can replace these dependencies with fakes you can control. This makes it trivial to test all kinds of scenarios that would otherwise require a lot of setup.
+
+A good set of unit tests do not only prevent regressions – bugs that occur repeatedly, but also improve your code design, and make sure you can later refactor your code without everything completely breaking apart.
+
+The basic pieces of a unit test are there: Individual tests, which test one thing, and they are isolated from each other.
+
+Unit Testing comprehensive set of best practices:
+* Actions & Async Action Creators
+* Reducers
+* Components & Connected Components
+    * Snapshot testing
+    * What does the component render?
+    * What props does it receive?
+    * What state does it hold?
+    * How do these things change during user interaction?
+    * What is propTypes defined?
+* Forms
+
+<br />
 
 
-### jest/jest-cli
-Jest is the official testing framework released by Facebook and is a fantastic testing framework for testing React applications. It is incredibly fast, provides sandboxed testing environments, support for snapshot testing, and more. It comes by default with `create-react-app`.
+## Integration Testing
+In integration testing the idea is to test how parts of the system work together – the integration of the parts. Integration tests are similar to unit tests, but there’s one big difference: while unit tests are isolated from other components, integration tests are not.
+
+They might need some set up or configuration, such as the setting up of a test database. This makes writing and maintaining them harder than unit tests.
+
+<br />
 
 
-### enzyme
-Enzyme, a JavaScript testing library is a bit easier to work with and provides really nice methods for traversing/manipulating `React's virtual DOM output`.
+## Functional Testing
+Functional testing is also sometimes called E2E testing, or browser testing.
 
-Rather than testing the complete component tree with Enzyme, we can test just the output of the component. Any of the `component's` children will not be rendered. This is called `shallow rendering`.
+Functional testing is defined as the testing of complete functionality of some application. In practice with web apps, this means using some tool to automate a browser, which is then used to click around on the pages to test the application.
 
-
-### redux-mock-store
-The redux-mock-store library allows us to easily make a redux store for testing. We will use it to test our action creators, middleware, and our reducers.
-
-```Console
-npm install --save enzyme
-npm install --save enzyme-adapter-react-16
-npm install --save sinon
-npm install --save redux-mock-store
-```
 ***
 <br />
 
@@ -53,19 +79,23 @@ npm install --save redux-mock-store
 
 
 
-# Jest
-## Suits
-Jest provides a few methods we'll use quite a bit. Both of the following methods accept two arguments, the first being a description string and the second a function to execute:
-* **describe()** : It provides a way for us to group our tests together in logical bundles.
-* **it()** : It is where we will set our expectations.
+# Test Tools
+
+### Test runner
+A tool that picks up files that contain unit tests, executes them, and writes the test results to the console or log files. *Mocha* and *Jasmine* are two popular test runners used within the JavaScript community.
 
 
-## Expectations
-Jest provides a few global commands in our tests by default. One of those is the expect() command. The expect() command has a few expectations which we can call on it:
-* toBeTruthy()
-* toBeFalsy()
-* toBeCalled()
-* etc.
+### Assertion library
+Verifies the results of a test. *Chai*, *Should*, and *Expect* are examples of JavaScript assertion libraries.
+
+
+### Mocks
+Used in unit testing a component. A component under test has many dependencies. These dependencies are usually replaced by stubs or mocks. *Stubs* simulate a dependent object. *Mocks* offer an additional feature over stubs. With mocks, tests can be written to verify if the component under test has called the mocks as expected.
+
+
+### Mocking library
+Facilitates the usage of mocks in unit testing. *Sinon* and *TestDouble* are commonly used JavaScript mocking libraries.
+
 ***
 <br />
 
@@ -74,28 +104,3 @@ Jest provides a few global commands in our tests by default. One of those is the
 
 
 
-
-# Enzyme
-## shallow() / mount()
-The `shallow()` rendering function only renders the component we're testing specifically and it won't render child elements. Instead we'll have to `mount()` the component as the child Header won't be available in the jsdom otherwise.
-
-
-## find()
-Pass it a selector and it will return a `ShallowWrapper` instance that wraps the found nodes. This function can take a string, function, or an object.
-
-
-## simulate()
-Use this method to simulate a click on the element
-***
-<br />
-
-
-
-
-
-
-
-# Coverage Reporting
-Run `npm test -- --coverage` (note extra `--` in the middle) to include a coverage report
-
-`open coverage/lcov-report/index.html`
