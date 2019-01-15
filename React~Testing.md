@@ -7,9 +7,9 @@ The part that says **actual !== expected** is called an **"assertion"**. The key
 
 
 ### References
-* [https://medium.com/react-native-training/learning-to-test-react-native-with-jest-part-1-f782c4e30101](https://medium.com/react-native-training/learning-to-test-react-native-with-jest-part-1-f782c4e30101)
-* [https://github.com/airbnb/enzyme/blob/HEAD/docs/guides/react-native.md](https://github.com/airbnb/enzyme/blob/HEAD/docs/guides/react-native.md)
-* [https://testdriven.io/tdd-with-react-jest-and-enzyme-part-two#click-event-tests](https://testdriven.io/tdd-with-react-jest-and-enzyme-part-two#click-event-tests)
+* [Learning to test React Native with Jest](https://medium.com/react-native-training/learning-to-test-react-native-with-jest-part-1-f782c4e30101)
+* [Using enzyme to Test Components in React Native](https://github.com/airbnb/enzyme/blob/HEAD/docs/guides/react-native.md)
+* [Test-Driven Development with React, Jest, and Enzyme](https://testdriven.io/tdd-with-react-jest-and-enzyme-part-two#click-event-tests)
 
 
 ### Dependencies
@@ -79,7 +79,7 @@ Functional testing is defined as the testing of complete functionality of some a
 
 
 
-# Test Tools
+# Test Terms
 
 ### Test runner
 A tool that picks up files that contain unit tests, executes them, and writes the test results to the console or log files. *Mocha* and *Jasmine* are two popular test runners used within the JavaScript community.
