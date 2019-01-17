@@ -100,20 +100,20 @@ npm run jest --coverage
 
 # Jest API
 The Jest API focusses more on the ability to define tests, make assertions, and create mocks.
-* **describe**: defines a test suite.
-* **it**: defines a test.
-* **beforeEach**: defines an entry hook before running each test.
-* **expect**: makes an assertion.
-* **jest.fn()**: creates a mock function.
+* `describe`: defines a test suite.
+* `it`: defines a test.
+* `beforeEach`: defines an entry hook before running each test.
+* `expect`: makes an assertion.
+* `jest.fn()`: creates a mock function.
 
 Several methods are available for assertions.
-* **toEqual**: checks if two objects have the same value.
-* **toBe**: checks if two objects have the same value and type.
-* **toBeDefined**: checks if the object is defined.
-* **toContain**: checks if an item is present in a list.
-* **toBeCalled**: checks if a mock function is called.
+* `toEqual`: checks if two objects have the same value.
+* `toBe`: checks if two objects have the same value and type.
+* `toBeDefined`: checks if the object is defined.
+* `toContain`: checks if an item is present in a list.
+* `toBeCalled`: checks if a mock function is called.
 
 There are useful methods on the mock.
-* **mockImplementation**: provides an implementation for the mock function.
-* **mockReturnValue**: returns a value when the mock function is called.
+* `mockImplementation`: provides an implementation for the mock function.
+* `mockReturnValue`: returns a value when the mock function is called.
 
