@@ -186,4 +186,35 @@ module.exports = {
 }
 ```
 
+***
+<br />
+
+
+
+
+
+
+
+# Enzyme API
+Enzyme API focusses on rendering the react component and retrieving specific nodes from the rendered tree. There are three ways to render a component.
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
 
