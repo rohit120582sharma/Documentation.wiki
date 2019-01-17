@@ -91,6 +91,8 @@
 * [Testing](https://github.com/rohit120582sharma/Documentation/wiki/React~Testing)
     * [Jest](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Jest)
     * [Enzyme](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Enzyme)
+    * [Mocking Functions](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-Functions)
+    * [Mocking API Calls](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-API)
 * [Performance & Optimization](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization)
     * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading)
 * Tools
