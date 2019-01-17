@@ -8,6 +8,8 @@ Place your tests in a **__tests__** folder, or name your test files with a **.sp
 
 ### References
 * [Getting Started](https://jestjs.io/docs/en/getting-started)
+* [Talks & Videos](https://jestjs.io/en/videos.html)
+* [Jest Crash Course - Unit Testing in JavaScript](https://www.youtube.com/watch?v=7r4xVDI2vho)
 
 ***
 <br />
