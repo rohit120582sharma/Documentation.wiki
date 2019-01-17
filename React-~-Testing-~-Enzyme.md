@@ -197,24 +197,27 @@ module.exports = {
 
 # Enzyme API
 Enzyme API focusses on rendering the react component and retrieving specific nodes from the rendered tree. There are three ways to render a component.
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* **Shallow**: Renders only the current component. It is useful in isolating testing to the current component and not testing/asserting the children component nested within.
+* **Mount**: Renders the full component in JSDom (a headless browser) and useful when full lifecycle is required to fully test the component.
+* **Render**: Renders the component as static HTML.
+
+There are several methods to search through the DOM or retrieve nodes from the rendered component.
+* **find**: accepts a selector and retrieves nodes that match the selector.
+* **findWhere**: retrieve nodes selected by the predicate.
+* **some**: returns true if there is at-least one node matching the selector.
+* **someWhere**: returns true if there is at-least one node selected by the predicate.
+* **first**: returns the first node of a set.
+* **at**: returns the nth node of a set.
+* **html**: gets the HTML of the node.
+* **text**: gets the text representation of the node.
+
+There are more methods to interact with the component and retrieve the component state.
+* **simulate**: simulates an event.
+* **setProps**: sets the props.
+* **setState**: sets the state.
+* **setContext**: sets the context.
+* **prop(key)**: retrieves prop value corresponding to the provided key.
+* **state(key)**: retrieves state corresponding to the provided key.
+* **context(key)**: retrieves context value corresponding to the provided key.
 
 
