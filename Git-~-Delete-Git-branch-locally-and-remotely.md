@@ -1,7 +1,7 @@
 As you realize, there are 3 different branches that need to be deleted in Git:
-* The local **<branch>**
-* The remote **origin/<branch>**
-* The local remote-tracking branch **origin/<branch>** that tracks the remote **<branch>**
+* The local **```<branch>```**
+* The remote **```origin/<branch>```**
+* The local remote-tracking branch **```origin/<branch>```** that tracks the remote **```<branch>```**
 
 ```Console
 ## Delete a remote branch
