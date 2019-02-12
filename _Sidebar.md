@@ -4,6 +4,7 @@
 * [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Saving-changes)
 * [Undoing commits & changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Undoing-commits-&-changes)
 * [Rewriting history](https://github.com/rohit120582sharma/Documentation/wiki/Git~rewriting-history)
+* [Delete local & remote branch](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Delete-Git-branch-locally-and-remotely)
 * [Advanced](https://github.com/rohit120582sharma/Documentation/wiki/Git~Advanced)
 
 
