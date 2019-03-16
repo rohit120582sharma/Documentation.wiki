@@ -1,7 +1,8 @@
 # Introduction
 Express JS is a Light-weight Web Framework to develop Web Applications very easily and quickly in Node JS Platform.
 
-Express JS is philosophically similar to jQuery. Making web applications with the vanilla Node.js APIs can be verbose, confusing, and limited in features. Developers often have to write a lot of boilerplate code. Express exists to cut down on this boilerplate code by simplifying the APIs of Node.js and adding helpful new features.
+It makes it easier to organise your application’s functionality with middleware and routing; it adds helpful
+utilities to Node.js’s HTTP objects; it facilitates the rendering of dynamic HTML views.
 
 HTTP Module is a basic module to develop HTTP based Networking applications. Node JS: Connect Module is developed on top of HTTP module to provide some extract features like Cookies, Middleware, CSRF etc. Node JS: Express module is developed on top of Connect module to provide some more additional features on top of HTTP and Connect Modules.
 
@@ -30,28 +31,28 @@ Express app roughly consists of these parts:
 
 
 
-# Configurations
-The most common and versatile way is to use `app.set` to define a value and use `app.get` to retrieve the value based on the key/name of the setting.
+# Environment Variables & Configuration
+An environment variable is basically a variable that is part of the environment in which a process runs and it's value is set outside the application. So typically in hosting environment for node applications, we have environment variable called `PORT`.
 
-System settings are env, views, view engine, view cache, trust proxy, x-powered-by, etag etc.
+Use environment variables for anything you need to change or configure in your code that will change based on the environment.
 
-**Environments**: Most applications don’t run in a single environment. Those environments usually include at least development, testing and production. Each of the environments puts a different requirement on the app and the code needs to accommodate different environments without developers, having to modify it every time we deploy to a different environment.
+common scenarios:
+* Which HTTP port to listen on
+* What path and folder your files are located in, that you want to serve
+* Pointing to a development, staging, test, or production database
+
+Set an environment variable:
+```console
+// OS X / Linux:
+export PORT=5000
+
+// Windows:
+set PORT=5000
+```
 
 ```JavaScript
-var express = require('express');
-path = require('path');
-
-var app = express();
-
-app.set('port', process.env.PORT || 3000);
-app.set('view cache', true);
-app.set('views', path.resolve(__dirname, 'views'));
-app.set('view engine', 'ejs');
-app.set('trust proxy', false);
-app.set('case sensitive routing', false);
-app.set('strict routing', false);
-app.set('x-powered-by', false);
-app.set('subdomain offset', 3);
+const express = require('express');
+const app = express();
 
 if(process.env.NODE_ENV === 'development'){
 	// Connect to development database
@@ -59,8 +60,9 @@ if(process.env.NODE_ENV === 'development'){
 	// Connect to production database
 }
 
-var server = app.listen(app.get('port'), ()=>{
-	console.log('Express server listening on port ' + server.address().port);
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+	console.log(`Listening on port ${PORT}...`);
 });
 ```
 ***
@@ -99,36 +101,35 @@ var express = require('express');
 var morgan = require('morgan');
 var favicon = require('serve-favicon');
 
-var expressApp = express();
+var app = express();
 
 /* Logger middleware : logs all incoming requests */
-expressApp.use(morgan('short'));
+app.use(morgan('short'));
 
 /* favicon middleware : serve favicon */
 app.use(favicon(path.join(__dirname, 'public/favicon.ico')));
 
 /* Static files server middleware : serve static files */
-expressApp.use('/assets', express.static(path.join(__dirname, 'public/assets')));
+app.use('/assets', express.static(path.join(__dirname, 'public/assets')));
 
 /* root middleware : serve static files */
-expressApp.use('/', (request, response, next)=>{
-	response.writeHead(200, {'Content-Type':'text/plain'});
-	response.end(`Hello, world!`);
+app.use('/', (req, res, next)=>{
+	res.status(200);
+	res.setHeader('Content-Type', 'text/plain');
+	res.end(`Hello, world!`);
 });
 
 /* 404 handler middleware */
-expressApp.use(function(request, response) {
-	response.status(404);
-	response.send('File not found!');
+app.use(function(req, res) {
+	res.status(404).send('File not found!');
 });
 
 /* error handler middleware */
-expressApp.use((err, request, response, next)=>{
-	response.status(500);
-	response.send('Internal server error.');
+app.use((err, req, res, next)=>{
+	res.status(500).send('Internal server error.');
 });
 
-expressApp.listen(3000);
+app.listen(3000);
 ```
 ***
 
@@ -154,7 +155,7 @@ Grabbing query arguments: use query strings to dynamically pass information in U
 
 
 ### Routers
-A router is an isolated instance of middleware and routes. Routers can be thought of as `mini` applications only capable of performing middleware and routing. Every express application has a built-in app router.
+A router is an isolated instance of middleware and routes. Routers can be thought of as **mini applications** only capable of performing middleware and routing. Every express application has a built-in app router.
 
 Routers can be used to split your application into many smaller applications that you can later put together.
 
@@ -172,16 +173,16 @@ var express = require("express");
 var zipdb = require("zippity-do-dah");
 var ForecastIo = require("forecastio");
 
-var expressApp = express();
+var app = express();
 var weather = new ForecastIo("YOUR FORECAST.IO API KEY HERE");
 
-expressApp.set('views', path.resolve(__dirname, 'views'));
+app.set('views', path.resolve(__dirname, 'views'));
 app.set('view engine', 'ejs');
 
-expressApp.get('/', (request, response)=>{
-	response.render('index');
+app.get('/', (req, res) => {
+	res.render('index');
 });
-expressApp.get((/^\/(\d{5})$/, (request, response, next)=>{
+app.get((/^\/(\d{5})$/, (req, res, next) => {
 	var zipcode = req.params[0];
 	var location = zipdb.zipcode(zipcode);
 	if (!location.zipcode) {
@@ -201,9 +202,8 @@ expressApp.get((/^\/(\d{5})$/, (request, response, next)=>{
 		});
 	});
 });
-expressApp.use((request, response)=>{
-	response.status(404);
-	response.render('404');
+app.use((req, res) => {
+	res.status(404).render('404');
 });
 ```
 ```HTML
@@ -271,8 +271,8 @@ Express has a view system that can dynamically render HTML pages. You call `resp
 Many templating engines have been ported to work with Express. A popular one is called EJS, which is the simplest for folks who know already HTML.
 
 ```JavaScript
-expressApp.get('/', (request, response)=>{
-	response.render('index', {
+app.get('/', (req, res)=>{
+	res.render('index', {
 		message: 'Hey everyone! This is my webpage.'
 	});
 });
