@@ -19,6 +19,23 @@ Express app roughly consists of these parts:
 * **Routes**: A set of statements that defines server routes, endpoints, and pages
 * **Bootup**: A set of statements that starts the server and makes it listen on a specific port for incoming requests
 
+```JavaScript
+// Build a web server
+const express = require(‘express’);
+const app = express();
+
+// Getting all the courses
+app.get(‘/api/courses’, (req, res) => {
+	// To read query string parameters (?sortBy=name)
+	const sortBy = req.query.sortBy;
+	// Return the courses
+	res.send(courses);
+});
+
+// Listen on port 3000
+app.listen(3000, () => console.log(‘Listening...’));
+```
+
 ### References
 * [Pro-Express JS - Book]()
 * [Express in Action - Book]()
@@ -51,7 +68,7 @@ set PORT=5000
 ```
 
 ```JavaScript
-const express = require('express');
+const express = require(‘express’);
 const app = express();
 
 if(process.env.NODE_ENV === 'development'){
