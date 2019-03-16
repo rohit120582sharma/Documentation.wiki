@@ -59,7 +59,7 @@ common scenarios:
 * Pointing to a development, staging, test, or production database
 
 Set an environment variable:
-```console
+```
 // OS X / Linux:
 export PORT=5000
 
@@ -71,6 +71,7 @@ set PORT=5000
 const express = require(‘express’);
 const app = express();
 
+// Check the environment
 if(process.env.NODE_ENV === 'development'){
 	// Connect to development database
 }else if(process.env.NODE_ENV === 'production'){
