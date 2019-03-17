@@ -1,4 +1,6 @@
 # Introduction
+A framework is set of helper functions, tools, and rules that help you build your application.
+
 Express JS is a Light-weight Web Framework to develop Web Applications very easily and quickly in Node JS Platform.
 
 It makes it easier to organise your application’s functionality with middleware and routing; it adds helpful
@@ -97,7 +99,7 @@ In Request-Response model, web servers listen for requests, parse those requests
 
 These two objects will be sent to a JavaScript function that you’ll write. You’ll parse `req` to see what the user wants and manipulate `res` to prepare your response.
 
-In Node, these two objects are passed through just one function. But in Express, these objects are passed through an array of functions, called the `middleware stack`. So rather than one monolithic request handler function, you call several request handler functions in a sequence that each deal with a small chunk of the work. These smaller request handler functions are called `middleware` functions, or `middleware`.
+In Node, these two objects are passed through just one function. But in Express, these objects are passed through an array of functions, called the **middleware stack**. So rather than one monolithic request handler function, you call several request handler functions in a sequence that each deal with a small chunk of the work. These smaller request handler functions are called **middleware functions**, or **middleware**.
 
 Middleware can handle tasks from logging requests to sending static files to setting HTTP headers.
 
