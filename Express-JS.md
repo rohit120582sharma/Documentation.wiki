@@ -169,6 +169,10 @@ Routing can map to a simple string for URL. It can also match against patterns o
 
 
 ### The features of routing
+You can filter request by path and method easily with `app.use()` by adding a path or `app.get()`, `app.post()`. If you filter by method, than the paths would be matched exactly. With `app.use()`, the path you passed would only be matched with the beginning of the url, the part after localhost.
+
+You also can use the express router package instead of `app.use()`, `app.get()` because this allows you to elegantly split your routes across multiple files since the router you export there can be added as a middleware function into app use in your root file.
+
 Grabbing parameters to routes: grab a parameter is by putting it in your route with a colon in front of it. To grab the value, you’ll look inside the `params` property of the request.
 
 Grabbing query arguments: use query strings to dynamically pass information in URLs.
