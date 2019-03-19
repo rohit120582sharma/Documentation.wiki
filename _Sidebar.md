@@ -3,9 +3,9 @@
 * [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
 * [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Setting-up-a-repository)
 * [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
+* [Git Branch](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Branch)
 * [Undoing commits & changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Undoing-commits-&-changes)
 * [Rewriting history](https://github.com/rohit120582sharma/Documentation/wiki/Git~rewriting-history)
-* [Delete local & remote branch](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Delete-Git-branch-locally-and-remotely)
 * [Advanced](https://github.com/rohit120582sharma/Documentation/wiki/Git~Advanced)
 
 
