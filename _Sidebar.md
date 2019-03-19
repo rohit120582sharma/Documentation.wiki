@@ -1,6 +1,7 @@
 # Git
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
-* [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git~Setting-up-a-repository)
+* [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
+* [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Setting-up-a-repository)
 * [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Saving-changes)
 * [Undoing commits & changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Undoing-commits-&-changes)
 * [Rewriting history](https://github.com/rohit120582sharma/Documentation/wiki/Git~rewriting-history)
