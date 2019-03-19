@@ -1,4 +1,3 @@
-# Configuration
 You may need to set global/local Git configuration options such as username, or email. The `git config` is a helper tool that provides a shortcut to editing raw git config files on disk.
 
 #### Options
