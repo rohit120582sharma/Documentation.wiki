@@ -100,7 +100,7 @@ When a user visits the site, it creates a new session for the user and assigns t
 ```JavaScript
 const express = require('express');
 const session = require('express-session');
-var MongoDBStore = require('connect-mongodb-session')(session);
+const MongoDBStore = require('connect-mongodb-session')(session);
 
 const app = express();
 const store = new MongoDBStore(
