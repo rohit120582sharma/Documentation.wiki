@@ -36,11 +36,11 @@ Provisioning profile consist of several items, but the most common ones you need
 * [Any special Entitlements the app is allowed to use such as Push Notifications, Passbook, HealthKit, CloudKit, etc.](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#entitlements)
 
 There are several steps we need to do in order to create a provisioning profile. They include:
-* [Registering for the Apple iOS Developer Program ($99 USD / year)](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#registering-for-the-apple-ios-developer-program) (_onetime activity_)
-* [Requesting a security certificate from Apple.](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#requesting-a-security-certificate-from-apple) (_onetime activity_)
-* [Creating an App ID for your app](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#creating-an-app-id-for-your-app) (_onetime activity_)
-* [Adding UDID of your test and development iOS devices](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#adding-udid-of-your-test-and-development-ios-devices) (_onetime activity_)
-* [Creating Your Provisioning Profile](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#creating-your-provisioning-profile-selecting-your-udid-entitlements-app-id-certificate-etc) (_onetime activity_)
+* [Registering for the Apple iOS Developer Program ($99 USD / year)](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-creating-iOS-Provisioning-Steps#registering-as-an-apple-developer) (_onetime activity_)
+* [Requesting a security certificate from Apple.](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-creating-iOS-Provisioning-Steps#requesting-a-security-certificate-from-apple) (_onetime activity_)
+* [Creating an App ID for your app](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-creating-iOS-Provisioning-Steps#creating-an-app-id-for-your-app) (_onetime activity_)
+* [Adding UDID of your test and development iOS devices](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-creating-iOS-Provisioning-Steps#registering-devices-only-for-debug-build) (_onetime activity_)
+* [Creating Your Provisioning Profile](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-creating-iOS-Provisioning-Steps#creating-your-provisioning-profile) (_onetime activity_)
 
 <br />
 
