@@ -29,18 +29,18 @@ There are quite a few options:
 * **Ad Hoc**: for distributing the app to non-TestFlight testers (e.g. via HockeyApp).
 * **App Store**: for distributing the app via TestFlight or the App Store. (Note that this one doesn’t work on its own: your app will still need signing by Apple.)
 
+Provisioning profile consist of several items, but the most common ones you need to know are:
+* [Your App ID](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#app-id)
+* [Your signing certificate (Distribution Certificate) issued by Apple](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#distribution-certificate)
+* [A list of UDID for devices that the app is allowed to run on](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#udids)
+* [Any special Entitlements the app is allowed to use such as Push Notifications, Passbook, HealthKit, CloudKit, etc.](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#entitlements)
+
 There are several steps we need to do in order to create a provisioning profile. They include:
 * [Registering for the Apple iOS Developer Program ($99 USD / year).](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#registering-for-the-apple-ios-developer-program)
 * [Requesting a security certificate from Apple.](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#requesting-a-security-certificate-from-apple)
 * [Creating an App ID for your app.](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#creating-an-app-id-for-your-app)
 * [Adding UDID of your test and development iOS devices](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#adding-udid-of-your-test-and-development-ios-devices)
 * [Creating Your Provisioning Profile (selecting your UDID, Entitlements, App ID, Certificate, etc)](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Steps#creating-your-provisioning-profile-selecting-your-udid-entitlements-app-id-certificate-etc)
-
-Provisioning profile consist of several items, but the most common ones you need to know are:
-* [Your App ID](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#app-id)
-* [Your signing certificate (Distribution Certificate) issued by Apple](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#distribution-certificate)
-* [A list of UDID for devices that the app is allowed to run on](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#udids)
-* [Any special Entitlements the app is allowed to use such as Push Notifications, Passbook, HealthKit, CloudKit, etc.](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Provisioning-Items#entitlements)
 
 <br />
 
