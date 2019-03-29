@@ -129,6 +129,41 @@ Follow the steps below to register a device:
 
 
 # Creating Your Provisioning Profile (selecting your UDID, Entitlements, App ID, Certificate, etc)
-The first step on the path to the App Store is to register as an Apple developer. Becoming an Apple developer is free, but this won’t enable you to submit an app to the App Store — to do that you must pay the aforementioned US$99 fee.
+A provisioning profile brings together a _`Certificate`_, an _`App ID`_ and _`device identifiers`_. When you get back to **Xcode** (you’re almost there), you’ll use the provisioning profile you created to bring everything together.
+
+Once you have the required components needed for creating a Distribution Profile, follow the steps below to create it:
+
+* Return to the Apple Provisioning Portal and select _`Provisioning > Distribution`_:
+* Click the **"+"**" button and select the type of Distribution Profile that you want to create as **App Store**:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ios_distribute_profile_01.png" width="45%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ios_distribute_profile_02.png" width="45%" />
+</div>
+<br />
+
+* Click the **Continue** button and select _`App ID`_ from the dropdown list that you want to create a Distribution Profile for:
+* Click the **Continue** button and select the certificate required to sign the application:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ios_distribute_profile_03.png" width="45%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ios_distribute_profile_04.png" width="45%" />
+</div>
+<br />
+
+* Click the **Continue** button and select the iOS devices that the _`.iOS`_ application will be allowed to run on:
+* Click the **Continue** button and enter a **Name** for the new Distribution Profile:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ios_distribute_profile_05.png" width="45%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ios_distribute_profile_06.png" width="45%" />
+</div>
+<br />
+
+* Click the **Generate** button to create the new profile and finalize the process.
+
+Now that you have your Distribution Profile, you need to generate the Development Profile. The steps are the same as for the Distribution Profile.
 
 <br />
+
+
