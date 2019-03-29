@@ -128,7 +128,7 @@ Follow the steps below to register a device:
 
 
 
-# Creating Your Provisioning Profile (selecting your UDID, Entitlements, App ID, Certificate, etc)
+# Creating Your Provisioning Profile
 A provisioning profile brings together a _`Certificate`_, an _`App ID`_ and _`device identifiers`_. When you get back to **Xcode** (you’re almost there), you’ll use the provisioning profile you created to bring everything together.
 
 Once you have the required components needed for creating a Distribution Profile, follow the steps below to create it:
