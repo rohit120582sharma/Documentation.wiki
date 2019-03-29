@@ -71,30 +71,64 @@ Now that you have your certificate for your development profiles, you need to cr
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_9.png" width="480" />
 </div>
-<br />
+
+***
 
 <br />
 
 
 
 
-## Creating an App ID for your app
-The first step on the path to the App Store is to register as an Apple developer. Becoming an Apple developer is free, but this won’t enable you to submit an app to the App Store — to do that you must pay the aforementioned US$99 fee.
+
+
+
+# Creating an App ID for your app
+As with any other Provisioning Profile you create, an App ID is required to identify the App that you are distributing to the user's device. Follow the steps below to create one:
+* In the [Apple Developer Center](https://developer.apple.com/account/overview.action) browse to the _Certificate, Identifiers and Profiles_ section. Under _`Identifiers > App IDs`_, click the **"+"** button to create a new certificate.
+* Provide a **Name** which will identify it in the Portal.
+* The App prefix should be already set as your Team ID, and cannot be changed. Select **Explicit App ID** and enter a _`Bundle ID`_ in a reverse DNS format like `com.bluebolt.corebrands.com`.
+* Select any [App Services](https://docs.microsoft.com/en-gb/xamarin/ios/get-started/installation/device-provisioning/manual-provisioning#appservices) that the app requires.
+* Click the **Continue** button and following the on screen instructions to create the new App ID.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_12.png" width="24%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_13.png" width="45%" />
+</div>
+<br />
+
+***
 
 <br />
 
 
 
 
-## Adding UDID of your test and development iOS devices
-The first step on the path to the App Store is to register as an Apple developer. Becoming an Apple developer is free, but this won’t enable you to submit an app to the App Store — to do that you must pay the aforementioned US$99 fee.
+
+
+
+# Registering Devices (only for debug build)
+You must register a device (development device) using it's _`Unique Device Identifier (UDID)`_ to allow iOS to install and run the app. A provisioning profile needs a list of UDIDs so that it knows which devices the app is allowed to run on.
+
+Follow the steps below to register a device:
+* Under _`Devices > All`_, click the **"+"** button to create a new one.
+* Enter a device name (which can be anything you want) and paste the _`UDID`_ of the device(s)
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_10.png" width="53%" />
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/generating_certificate_step_11.png" width="44%" />
+</div>
+
+***
 
 <br />
 
 
 
 
-## Creating Your Provisioning Profile (selecting your UDID, Entitlements, App ID, Certificate, etc)
+
+
+
+# Creating Your Provisioning Profile (selecting your UDID, Entitlements, App ID, Certificate, etc)
 The first step on the path to the App Store is to register as an Apple developer. Becoming an Apple developer is free, but this won’t enable you to submit an app to the App Store — to do that you must pay the aforementioned US$99 fee.
 
 <br />
