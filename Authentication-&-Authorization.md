@@ -31,7 +31,7 @@ It is the process to determine whether the authenticated user has access to the 
 
 
 
-
+# Building Blocks
 ## Install the following dependencies:
 * express - web framework
 * mongoose - create models and schema
@@ -44,7 +44,6 @@ It is the process to determine whether the authenticated user has access to the 
 npm i config joi express mongoose jsonwebtoken bcrypt
 ```
 
-***
 <br />
 
 
@@ -66,7 +65,6 @@ npm i config joi express mongoose jsonwebtoken bcrypt
     }
     ```
 
-***
 <br />
 
 
@@ -135,7 +133,6 @@ exports.User = User;
 exports.validateUser = validateUser;
 ```
 
-***
 <br />
 
 
@@ -168,7 +165,6 @@ module.exports = function(req, res, next) {
 };
 ```
 
-***
 <br />
 
 
@@ -251,7 +247,6 @@ const validateLoginUser = (user) => {
 module.exports = router;
 ```
 
-***
 <br />
 
 
@@ -290,6 +285,7 @@ const port = process.env.PORT || 3000;
 app.listen(port, () => console.log(`Listening on port ${port}...`));
 ```
 
+<br />
 
 
 
