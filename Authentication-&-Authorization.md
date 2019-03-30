@@ -24,22 +24,22 @@ Once your identity is verified by the system after successful authentication, yo
 
 It is the process to determine whether the authenticated user has access to the particular resources. It verifies your rights to grant you access to resources such as information, databases, files, etc. Authorization usually comes after authentication which confirms your privileges to perform. In simple terms, it’s like giving someone official permission to do something or anything.
 
+<br />
+
+
+### APIs
+* √ User registration
+* √ User login
+* Password reset
+* Email verification
+
 ***
 <br />
 
 
 
 
-
-# Building
 ## Setup
-#### APIs
-* √ User registration
-* √ User login
-* Password reset
-* Email verification
-
-
 #### Install the following dependencies:
 * express - web framework
 * mongoose - create models and schema
