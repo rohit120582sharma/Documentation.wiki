@@ -31,8 +31,16 @@ It is the process to determine whether the authenticated user has access to the 
 
 
 
-# Building Blocks
-## Install the following dependencies:
+# Building
+## Setup
+#### APIs
+* √ User registration
+* √ User login
+* Password reset
+* Email verification
+
+
+#### Install the following dependencies:
 * express - web framework
 * mongoose - create models and schema
 * config - Uued to retrieve jwtPrivateKey
@@ -40,23 +48,18 @@ It is the process to determine whether the authenticated user has access to the 
 * bcrypt - hashing the password to store in the database
 * jsonwebtoken - generate and verify JWT
 
-```Console
-npm i config joi express mongoose jsonwebtoken bcrypt
-```
-
-<br />
+    ```Console
+    npm i config joi express mongoose jsonwebtoken bcrypt
+    ```
 
 
-
-
-
-
-## Config environment variable
+#### Config environment variable
 * Set environment variable in Mac:
 
     ```Console
     export project_jwtPrivateKey=12345
     ```
+
 * In the `config/custom-environment-variables.json`, add the following:
 
     ```JSON
