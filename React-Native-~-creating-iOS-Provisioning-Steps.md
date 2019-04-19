@@ -86,7 +86,7 @@ Now that you have your certificate for your development profiles, you need to cr
 As with any other Provisioning Profile you create, an App ID is required to identify the App that you are distributing to the user's device. Follow the steps below to create one:
 * In the [Apple Developer Center](https://developer.apple.com/account/overview.action) browse to the _Certificate, Identifiers and Profiles_ section. Under _`Identifiers > App IDs`_, click the **"+"** button to create a new certificate.
 * Provide a **Name** which will identify it in the Portal.
-* The App prefix should be already set as your Team ID, and cannot be changed. Select **Explicit App ID** and enter a _`Bundle ID`_ in a reverse DNS format like `com.bluebolt.corebrands.com`.
+* The App prefix should be already set as your Team ID, and cannot be changed. Select **Explicit App ID** and enter a _`Bundle ID`_ in a reverse DNS format like `com.bluebolt.corebrands.app`.
 * Select any [App Services](https://docs.microsoft.com/en-gb/xamarin/ios/get-started/installation/device-provisioning/manual-provisioning#appservices) that the app requires.
 * Click the **Continue** button and following the on screen instructions to create the new App ID.
 
