@@ -134,7 +134,7 @@ A provisioning profile brings together a _`Certificate`_, an _`App ID`_ and _`de
 Once you have the required components needed for creating a Distribution Profile, follow the steps below to create it:
 
 * Return to the Apple Provisioning Portal and select _`Provisioning > Distribution`_:
-* Click the **"+"**" button and select the type of Distribution Profile that you want to create as **App Store**:
+* Click the **"+"**" button and select the type of Distribution Profile that you want to create as _`App Store`_:
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/ios_distribute_profile_01.png" width="45%" />
