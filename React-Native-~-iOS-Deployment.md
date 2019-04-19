@@ -56,7 +56,11 @@ Press **Command-B** to build the project. You may see a prompt saying “codesig
 
 
 # iTunes Connect : Submitting your App to App Store
-You can connect directly to iTunes Connect via the url: [https://itunesconnect.apple.com](https://itunesconnect.apple.com)
+_iTunes Connect_ is a suite of web-based tools for, among other things, managing iOS applications on the App Store.
+
+Before an _`.iOS`_ application can be uploaded to iTunes Connect for distribution through the App Store, you will need to create a record for the application in _iTunes Connect_. This record includes all the information about the application as it will appear in the App Store (in as many languages as required) and all of the information needed to manage the app through the distribution process.
+
+To add an iOS application to iTunes Connect, you will need to be the **Team Agent** or a user with an **Admin** or **Technical** role.
 
 To submit an app, there are certain items you’ll need to get in order before you can go any further. Make sure you have the following ready:
 * Your app’s name.
@@ -64,9 +68,17 @@ To submit an app, there are certain items you’ll need to get in order before y
 * Your app’s icon, sized 1024 by 1024 pixels.
 * Screenshots for all supported devices (more details about sizes can be found [here](http://help.apple.com/itunes-connect/developer/#/devd274dd925)).
 
-Once you’ve got all this assembled, click **My Apps** in **iTunes Connect**. Click **+**, then select **New App**.
 
-It will lead to details screen. Now fill out the fields based on your app information and click **Save**.
+Once you’ve got all this assembled, do the following:
+* Login to the [iTunes Connect Portal](https://itunesconnect.apple.com/) using your Apple developer credentials.
+* Select **My Apps**:
+* Click the **"+"** in the upper left hand corner and select **New iOS App**:
+* iTunes Connect will display the **New iOS App** dialog:
+    * Enter a **Name** and **Version Number** for the application as they should be displayed in the App Store.
+    * Enter a **SKU** number, this is a unique, constant, identifier that will be used to track the application. It will not be displayed to the end user and it cannot be changed once the app has been created.
+    * Select the **Bundle ID** for the application that you created in the developer center when you provisioned the application. This same Bundle ID will need to be used when signing the distribution bundle in Xcode.
+    * Click the **Create** button to build the new _iTunes Connect Record_ for the application.
+    * The new application will be created in iTunes Connect and will be ready for you to fill in the required information such as _Description_, _Icons & Screenshots_, _Pricing_, _Categories_, _Ratings_, etc.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/RN-ios-deployment-26.png" width="45%" />
