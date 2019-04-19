@@ -95,7 +95,7 @@ Press **Command-B** to build the project. You may see a prompt saying “codesig
 
 
 
-# Submit an App to Apple with Xcode
+# Build and Submit an App to Apple with Xcode
 Go to Xcode and choose **Generic iOS Device** in the scheme chooser:
 
 <div align="center">
