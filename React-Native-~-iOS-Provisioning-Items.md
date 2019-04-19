@@ -1,5 +1,5 @@
 ## App ID
-An app ID is a unique identifier for your application.  This is how iOS identifies your application. In addition, Provisioning Profiles need to know your App Bundle ID in order to allow it to run.  So it is important to keep your App ID in your apple developer portal, and your App Bundle ID in your iOS project settings the same.  The App Bundle ID must be in reverse DNS format, such as com.CompanyName.AppName.
+An app ID is a unique identifier for your application.  This is how iOS identifies your application. In addition, Provisioning Profiles need to know your App Bundle ID in order to allow it to run.  So it is important to keep your App ID in your apple developer portal, and your App Bundle ID in your iOS project settings the same.  The App Bundle ID must be in reverse DNS format, such as `com.CompanyName.AppName`.
 
 <br />
 
@@ -7,7 +7,7 @@ An app ID is a unique identifier for your application.  This is how iOS identifi
 ## Distribution Certificate
 This is a security certificate that is unique to you, and is issued by Apple. This is what apple uses to uniquely identify you as a developer or publisher of an app.
 
-The certificate contains a public/private key pair.
+The certificate contains a *public/private* key pair.
 
 `CSR (Certificate Signing Request)` - A CSR or Certificate Signing request is a block of encoded text that is given to a Certificate Authority when applying for a certificate. It also contains the public key that will be included in the certificate. A private key is usually created at the same time that you create the CSR, making a key pair.
 
