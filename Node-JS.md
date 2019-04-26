@@ -1,4 +1,4 @@
-# Node
+# Introduction
 Node JS is an open source runtime environment to develop tools, server-side and networking applications. It is basically a way to run JavaScript outside the context of browser, so most of the browser API doesn't exist on Node.
 
 Node JS uses Google JavaScript V8 engine to execute code. V8 Engine is completely written in C++ Language.
@@ -25,28 +25,31 @@ Some other characteristics about Node:
 
 
 
-# NPM
-NPM (Node Package Manager) is the package manager for the JavaScript platform. When you install *Node.js*, *npm* is automatically installed.
-
-It is a command line interface program to manage `node.js` libraries. It revolutionised the way JavaScript developers work.
-
-It is all about code-sharing and re-usablity. It enables JavaScript developers to do three main things:
-* Share their code with other developers
-* Re-use own code in other projects
-* Use code written by others in their projects
-
-NPM uses *Semantic Versioning (SemVer)* format for packages versioning.
-***
+# Node JS Platform Components
+### Node CLI
+Node JS Platform has a CLI (Command Line Interface) to run basic commands and also script files. When we install Node JS Platform, by default we will get this component.
 
 <br />
 
 
 
+### NPM
+NPM (Node Package Manager) is the package manager for the JavaScript platform. When you install *Node.js*, *npm* is automatically installed.
+
+It is a command line interface program to manage `node.js` libraries. It revolutionised the way JavaScript developers work.
+
+It is all about code-sharing and re-usability. It enables JavaScript developers to do three main things:
+* Share their code with other developers
+* Re-use own code in other projects
+* Use code written by others in their projects
+
+NPM uses *Semantic Versioning (SemVer)* format for packages versioning.
+
+<br />
 
 
 
-
-# package.json
+### package.json
 It is a plain JSON(Java Script Object Notation) text file which contains all metadata information about Node JS Project or application.
 
 Every Node JS Package or Module should have this file at root directory to describe its metadata in plain JSON Object format.
