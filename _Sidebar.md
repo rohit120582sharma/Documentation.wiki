@@ -198,7 +198,8 @@
 # Node Server
 * Node & NPM
     * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Node-JS)
-    * [Features](https://github.com/rohit120582sharma/Documentation/wiki/Node-Features)
+    * [Features & Advantages](https://github.com/rohit120582sharma/Documentation/wiki/Node-Features-&-Advantages)
+    * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/Node-JS)
 * [Express JS](https://github.com/rohit120582sharma/Documentation/wiki/Express-JS)
 * [Sessions & Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Sessions-&-Cookies)
 * [Authentication & Authorization](https://github.com/rohit120582sharma/Documentation/wiki/Authentication-&-Authorization)
