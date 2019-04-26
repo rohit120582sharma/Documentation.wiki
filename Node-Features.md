@@ -1,28 +1,3 @@
-# Introduction
-Node JS is an open source runtime environment to develop server-side and networking applications. It is not a Framework or Web Framework. It is not a Language.
-
-Node JS uses Google JavaScript V8 engine to execute code. V8 Engine is completely written in C++ Language.
-
-Node JS provides an `event-driven` architecture and `non blocking I/O` that is optimized and scalable.
-
-Node JS is not for `Multi-Threaded` applications. It follows `Single Thread with Event Loop` architecture.
-
-Node JS is the cross-platform environment and can run on OS X, Windows, Linux, and IBM etc.
-
-Similar to Java Servlet or PHP page, a Node JS application can contain logic to interpret and respond to an HTTP request.
-
-### References
-* [Node JS - Journal Dev](https://www.journaldev.com/node-js/)
-***
-
-
-
-
-
-
-
-
-# Features of Node JS
 ## Node Modules
 Node JS is a more modular platform.
 
