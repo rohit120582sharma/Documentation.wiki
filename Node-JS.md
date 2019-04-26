@@ -1,0 +1,60 @@
+# Node
+Node JS is an open source runtime environment to develop tools, server-side and networking applications. It is basically a way to run JavaScript outside the context of browser, so most of the browser API doesn't exist on Node.
+
+Node JS uses Google JavaScript V8 engine to execute code. V8 Engine is completely written in C++ Language.
+
+Similar to Java Servlet or PHP page, a Node JS application can contain logic to interpret and respond to an HTTP request.
+
+Some other characteristics about Node:
+* It is a platform. It is not a framework or web-framework or language.
+* It provides an `event-driven` architecture and `non blocking I/O` that is optimised and scalable.
+* It is not for `Multi-Threaded` applications. It follows `Single Thread with Event Loop` architecture.
+* It uses `npm` as a package manager to handle dependencies.
+* It uses `CommonJs` for its module loader. Using `require` we can get access to built in and 3rd party npm modules.
+* It is the cross-platform environment and can run on OS X, Windows, Linux, and IBM etc.
+
+### References
+* [Node JS - Journal Dev](https://www.journaldev.com/node-js/)
+***
+
+<br />
+
+
+
+
+
+
+
+# NPM
+NPM (Node Package Manager) is the package manager for the JavaScript platform. When you install *Node.js*, *npm* is automatically installed.
+
+It is a command line interface program to manage `node.js` libraries. It revolutionised the way JavaScript developers work.
+
+It is all about code-sharing and re-usablity. It enables JavaScript developers to do three main things:
+* Share their code with other developers
+* Re-use own code in other projects
+* Use code written by others in their projects
+
+NPM uses *Semantic Versioning (SemVer)* format for packages versioning.
+***
+
+<br />
+
+
+
+
+
+
+
+# package.json
+It is a plain JSON(Java Script Object Notation) text file which contains all metadata information about Node JS Project or application.
+
+Every Node JS Package or Module should have this file at root directory to describe its metadata in plain JSON Object format.
+
+NPM (Node Package Manager) uses this *package.json* file information about Node JS Application information or Node JS Package details.
+
+This file contains two mandatory directives
+* **name**: it is a unique Node JS Package (Module) name or our Node JS Project name. Without this directive, we cannot install our Node JS Package by using NPM.
+* **version**: it is the Node JS Package version number. NPM uses this version number to install or uninstall or update the right package in our NODE JS Environment.
+
+
