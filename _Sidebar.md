@@ -201,7 +201,7 @@
     * [Features & Advantages](https://github.com/rohit120582sharma/Documentation/wiki/Node-Features-&-Advantages)
     * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/Node-Architecture)
     * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/Node-JS-Modules)
-    * [Rest](https://github.com/rohit120582sharma/Documentation/wiki/Node-Features)
+    * [Rest](https://github.com/rohit120582sharma/Documentation/wiki/Node-Events)
 * [Express JS](https://github.com/rohit120582sharma/Documentation/wiki/Express-JS)
 * [Sessions & Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Sessions-&-Cookies)
 * [Authentication & Authorization](https://github.com/rohit120582sharma/Documentation/wiki/Authentication-&-Authorization)
