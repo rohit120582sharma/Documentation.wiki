@@ -1,7 +1,7 @@
 # Introduction
 Node JS is an open source runtime environment to develop tools, server-side and networking applications. It is basically a way to run JavaScript outside the context of browser, so most of the browser API doesn't exist on Node.
 
-Node JS uses Google JavaScript V8 engine to execute code. V8 Engine is completely written in C++ Language.
+It uses Google JavaScript V8 engine to execute code. V8 Engine is completely written in C++ Language.
 
 Similar to Java Servlet or PHP page, a Node JS application can contain logic to interpret and respond to an HTTP request.
 
@@ -12,6 +12,17 @@ Some other characteristics about Node:
 * It uses `npm` as a package manager to handle dependencies.
 * It uses `CommonJs` for its module loader. Using `require` we can get access to built in and 3rd party npm modules.
 * It is the cross-platform environment and can run on OS X, Windows, Linux, and IBM etc.
+
+It is a wrapper around V8 with built-in modules providing rich features through easy-to-use asynchronous APIs. We can use Node JS Platform to develop the following kind of applications:
+* Network applications
+* Multiplayer Game Applications
+* Data Intensive Real-time applications
+* Web Applications
+* File Uploading Tools
+* Process Monitoring Tools
+* Chatting Applications
+* HTTP Web Server
+* Streaming Server
 
 ### References
 * [Node JS - Journal Dev](https://www.journaldev.com/node-js/)
