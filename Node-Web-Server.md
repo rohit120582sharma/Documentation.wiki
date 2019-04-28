@@ -1,4 +1,3 @@
-# HTTP Server
 An HTTP server caters to client requests and sends the appropriate response.
 
 Like some Node modules for example `npm`, `fs` etc., Node JS `http` module is also part of basic Node JS Platform. We don’t need to do anything to setup Node JS HTTP module.
