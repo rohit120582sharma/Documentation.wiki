@@ -1,6 +1,6 @@
 Merging is Git's way of putting a forked history back together again. The `git merge` command lets you take the independent lines of development created by `git branch` and integrate them into a single branch.
 
-There are two main ways Git will merge: [Fast Forward](https://github.com/rohit120582sharma/Documentation/wiki/_new#fast-forward-merge) and [3-way](https://github.com/rohit120582sharma/Documentation/wiki/_new#three-way-merge).
+There are two main ways Git will merge: [Fast Forward](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Merge#fast-forward-merge) and [3-way](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Merge#3-way-merge).
 
 <br />
 <br />
