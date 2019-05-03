@@ -4,7 +4,7 @@ You can think of them as a way to request a brand new _**working directory**_, _
 
 If you change something on a branch, it doesn’t affect the master branch until you want it to. This means that you can do whatever you want to do on that branch until you decide it’s time to merge it.
 
-The `git branch` command lets you create, list, rename, and delete branches. It doesn’t let you switch between branches or put a forked history back together again. For this reason, `git branch` is tightly integrated with the `git checkout` and `git merge` commands.
+The _**git branch**_ command lets you create, list, rename, and delete branches. It doesn’t let you switch between branches or put a forked history back together again. For this reason, _**git branch**_ is tightly integrated with the _**git checkout**_ and _**git merge**_ commands.
 
 <br />
 <br />
@@ -16,7 +16,7 @@ The `git branch` command lets you create, list, rename, and delete branches. It 
 ## Creating Branches
 It's important to understand that branches are just pointers to commits. When you create a branch, all Git needs to do is create a new pointer, it doesn’t change the repository in any other way. 
 
-List all of the branches in your repository. This is synonymous with `git branch --list`.
+List all of the branches in your repository. This is synonymous with _**git branch --list**_.
 ```Console
 # List all local branches
 git branch
@@ -29,7 +29,7 @@ Create a new branch called _`<branch>`_. This does not check out the new branch.
 git branch <branch>
 ```
 
-To start adding commits to it, you need to select it with `git checkout`, and then use the standard `git add` and `git commit` commands.
+To start adding commits to it, you need to select it with _**git checkout**_, and then use the standard _**git add**_ and _**git commit**_ commands.
 
 <br />
 <br />
@@ -39,7 +39,7 @@ To start adding commits to it, you need to select it with `git checkout`, and th
 
 
 ## Creating remote branches
-The `git branch` command also works on remote branches. In order to operate on remote branches, a remote repo must first be configured and added to the local repo config.
+The _**git branch**_ command also works on remote branches. In order to operate on remote branches, a remote repo must first be configured and added to the local repo config.
 
 ```Console
 # pushes the <branch> branch to remote-repo
