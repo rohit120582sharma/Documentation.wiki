@@ -1,5 +1,5 @@
 # Workflow tools
-### Git & Github
+### Git
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
 * [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
 * [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Setting-up-a-repository)
