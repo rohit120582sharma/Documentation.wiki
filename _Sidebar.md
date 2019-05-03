@@ -1,14 +1,20 @@
-# Git
+# Workflow tools
+### Git & Github
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
 * [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
 * [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Setting-up-a-repository)
-* [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
-* [Branch](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Branch)
-* [Undoing commits & changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Undoing-commits-&-changes)
-* [Rewriting history](https://github.com/rohit120582sharma/Documentation/wiki/Git~rewriting-history)
-* [Advanced](https://github.com/rohit120582sharma/Documentation/wiki/Git~Advanced)
-* [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Hooks)
-
+* Save & Update
+    * [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
+    * [Undoing commits & changes](https://github.com/rohit120582sharma/Documentation/wiki/Git~Undoing-commits-&-changes)
+    * [Rewriting history](https://github.com/rohit120582sharma/Documentation/wiki/Git~rewriting-history)
+* Using Branches
+    * [Branch](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Branch)
+    * [Merge](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Merge)
+* Advanced
+    * [Advanced](https://github.com/rohit120582sharma/Documentation/wiki/Git~Advanced)
+    * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Hooks)
+### ESLint
+* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
 
 # Algorithms & Data Structure
 ### Algorithms
