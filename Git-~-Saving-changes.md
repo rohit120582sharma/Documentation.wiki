@@ -1,5 +1,9 @@
 Developing a project revolves around the basic _**edit/stage/commit**_ pattern.
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/git.png" />
+</div>
+
 First, you edit your files in the working directory. When you’re ready to save a copy of the current state of the project, you stage changes with _**git add**_. After you’re happy with the staged snapshot, you commit it to the project history with _**git commit**_.
 
 The commands: _**git add**_, _**git status**_, and _**git commit**_ are all used in combination to save a snapshot of a Git project's current state.
