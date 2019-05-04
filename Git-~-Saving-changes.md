@@ -57,10 +57,40 @@ git stash -u -a
 
 You can reapply previously stashed changes to your working copy with _**git stash pop**_ or _**git stash apply**_. Popping your stash removes the changes from your stash and reapplies them to your working copy where Applying doesn't remove from stash.
 
+Basic uses:
+
 ```Console
-git stash pop
-# Or
+# Saving the stash
+# stash changes
+git stash
+# with a reference name
+git stash save "WIP: making progress on foo"
+# keep untracked files
+git stash --include-untracked
+
+# List the stashes
+git stash list
+
+# Show the content
+git stash show stash@{0}
+
+# Applying the stash
+# apply the last stash
 git stash apply
+# apply a specific stash
+git stash apply stash@{0}
+# grab a single file from a stash
+git checkout <stash name> -- <filename>
+
+# Cleaning the stash
+# remove the last stash and applying changes
+git stash pop
+# remove the last stash
+git stash drop
+# remove the nth stash
+git stash drop stash@{n}
+# remove all stashes
+git stash clear
 ```
 
 <br />
