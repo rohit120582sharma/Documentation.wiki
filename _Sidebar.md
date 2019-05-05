@@ -10,6 +10,8 @@
 * Using Branches
     * [Branch](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Branch)
     * [Merge](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Merge)
+* Undoing Changes
+    * [Undo Private Changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Reset)
 * Advanced
     * [Advanced](https://github.com/rohit120582sharma/Documentation/wiki/Git~Advanced)
     * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Hooks)
