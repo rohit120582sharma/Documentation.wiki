@@ -3,8 +3,7 @@
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
 * [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
 * [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Setting-up-a-repository)
-* Save & Update
-    * [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
+* [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
 * Undoing Changes
     * [Undo local changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Checkout)
     * [Clean](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Clean)
