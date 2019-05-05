@@ -1,8 +1,12 @@
 Use _**git reset**_ to return the entire working tree to the last committed state. This will discard commits in a private branch or throw away uncommitted changes!
 
-This operates on "The Three Trees of Git". These trees are the Commit History (_**HEAD**_), the _**Staging Index**_, and the _**Working Directory**_. The options _**--soft**_, _**--mixed**_ , and _**--hard**_ can be passed to _**git reset .**_
-
 At a surface level, _**git reset**_ is similar in behaviour to _**git checkout**_. Where _**git checkout**_ solely operates on the _**HEAD ref**_ pointer, _**git reset**_ will move the _**HEAD ref**_ pointer and the current _**branch ref**_ pointer.
+
+This operates on _"The Three Trees of Git"_. These trees are the Commit History (_**HEAD**_), the _**Staging Index**_, and the _**Working Directory**_. The options _**--soft**_, _**--mixed**_ , and _**--hard**_ can be passed to _**git reset .**_
+
+_**Git reset**_ will never delete a commit, however, commits can become _**'orphaned'**_ which means there is no direct path from a ref to access them.
+
+You should never use _**git reset <commit>**_ when any snapshots after have been pushed to a public repository. After publishing a commit, you have to assume that other developers are reliant upon it.
 
 <br />
 
