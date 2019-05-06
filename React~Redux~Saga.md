@@ -1,18 +1,22 @@
 # Introduction
-`redux-saga` is a library that aims to make application side effects (i.e. asynchronous things like data fetching and impure things like accessing the browser cache) easier to manage, more efficient to execute, simple to test, and better at handling failures.
+_**redux-saga**_ is a library that aims to make application _**side effects**_ (i.e. asynchronous things like data fetching and impure things like accessing the browser cache) easier to manage, more efficient to execute, simple to test, and better at handling failures.
 
 A saga is like a separate thread in your application that is solely responsible for side effects.
 
-`redux-saga` is a redux middleware, it can handle all the normal Redux actions and it can dispatch Redux actions as well.
+_**redux-saga**_ is a redux _**middleware**_, it can handle all the normal Redux actions and it can dispatch Redux actions as well.
 
-It uses an ES6 feature called `Generators` to make those async code look more synchronous making it easier to read, write, and test.
+It uses an ES6 feature called _**Generators**_ to make those async code look more synchronous making it easier to read, write, and test.
 
+An additional important note is that it works without Redux. Even though Redux is right in the name and it's by default a Redux middleware, it can be configured to consume any action string. It is so useful and its uses go well beyond simple Redux applications.
+
+<br />
 
 ### Watchers & Workers
-The main saga file is usually split into two different classes of sagas: workers & watchers.
+The main saga file is usually split into two different classes of sagas: _**workers**_ & _**watchers**_.
 
 Watcher saga's see every action that is dispatched to the redux store, if it matches the action they are told to handle, they assign it to their worker saga.
 
+<br />
 
 ### References
 * [https://redux-saga.js.org/](https://redux-saga.js.org/)
