@@ -1,0 +1,194 @@
+In statically compiled languages, we usually lean on the compiler to catch out common errors (or plain stupidities). In dynamic languages we don’t have this luxury.
+
+JavaScript, being a dynamic and loosely-typed language, is especially prone to developer error. Without the benefit of a compilation process, JavaScript code is typically executed in order to find syntax or other errors. Linting tools like _**ESLint**_ allow developers to discover problems with their JavaScript code without executing it.
+
+It is code quality tool that analyzes your code without executing it and checks for common mistake that often leads to bugs. It will warn you about these mistakes and thus save you lot of time and trouble. It is similar to tools like _**JSLint**_, _**JSHint**_ etc.
+
+_**JSLint**_ and _**JSHint**_ comes with predefined set of rules whereas _**ESLint**_ allows you to heavily customize your rules and even write your own.
+
+_**ESLint**_ is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code. In many ways, it is similar to JSLint and JSHint with a few exceptions:
+* It uses [Espree](https://github.com/eslint/espree) for JavaScript parsing.
+* It uses an [AST (Abstract Syntax Tree)](https://astexplorer.net/) to evaluate patterns in code. It is a JavaScript object that describes your code.
+* It is completely pluggable, every single rule is a plugin and you can add more at runtime.
+
+<br />
+<br />
+
+
+
+
+
+## Installation and Usage
+If you want to include ESLint as part of your project’s build system, we recommend installing it locally and some plugins. You can do so using npm:
+```console
+npm install --save-dev eslint
+npm install --save-dev babel-eslint
+npm install --save-dev eslint-config-airbnb
+npm install --save-dev eslint-config-babel
+npm install --save-dev eslint-config-prettier
+npm install --save-dev eslint-plugin-import
+npm install --save-dev eslint-plugin-react
+```
+
+You should then setup a configuration file:
+```console
+./node_modules/.bin/eslint --init
+```
+
+Instead of navigating to _**./node_modules/.bin/**_ you may also use _**npx**_ to run eslint:
+```console
+npx eslint --init
+```
+
+<br />
+<br />
+
+
+
+
+
+## Configuration
+It is intended for setting up and configuring ESLint on a per-project basis and will perform a local installation of ESLint and its plugins in the directory in which it is run.
+
+After running _**eslint --init**_, you’ll have a _**.eslintrc**_ file in your directory. In it, you’ll see some rules configured like this:
+
+```JSON
+{
+	"root": true,
+	"env": {
+		"browser": true,
+		"es6": true,
+		"node": true,
+		"jest": true
+	},
+	"extends": [
+		"airbnb",
+		"plugin:react/recommended",
+		"plugin:jsx-a11y/recommended"
+	],
+	"parser": "babel-eslint",
+	"parserOptions": {
+		"ecmaVersion": 7,
+		"sourceType": "module",
+		"ecmaFeatures": {
+			"modules": true,
+			"experimentalObjectRestSpread": true
+		}
+	},
+	"plugins": [
+		"redux-saga",
+		"react-native",
+		"jsx-a11y"
+	],
+	"rules": {
+		"no-alert": "error",
+		"no-console": ["error", { "allow": ["error", "warn"] }],
+		"no-confusing-arrow": 0,
+		"no-use-before-define": 0,
+		"no-bitwise":["error", {"allow":[">>>", "&", ">>" , "<<"]}],
+		"no-unused-expressions": ["error", { "allowTernary": true }],
+		"no-trailing-spaces": ["error", { "skipBlankLines": true }],
+		"indent": ["error", 4, {"SwitchCase": 1}],
+		"linebreak-style": ["error", "unix"],
+		"quotes": ["error", "single", { "allowTemplateLiterals": true }],
+		"semi": ["error", "always", { "omitLastInOneLineBlock": true }],
+		"max-len": 0,
+		"newline-per-chained-call": 0,
+		"prefer-template": 2,
+		"class-methods-use-this": 0,
+		"arrow-parens": ["error", "always"],
+		"arrow-body-style": [2, "as-needed", { "requireReturnForObjectLiteral": true }],
+		"comma-dangle": [1, "always-multiline"],
+	}
+}
+```
+
+<br />
+<br />
+
+
+
+
+
+## Run
+To run eslint against our code we can use the following command:
+
+```Console
+npx eslint src/App.js
+```
+
+To make things a little easier to run, we can also add this command to the scripts section of the _**package.json**_ file, making it look like this:
+
+```JSON
+"script": {
+	"lint": "eslint src"
+}
+```
+
+<br />
+<br />
+
+
+
+
+
+## Common ESLint Use Cases
+#### Linting ES6/7 JavaScript
+ESLint allows you to specify the JavaScript language options you want to support. By default, ESLint expects ECMAScript 5 syntax. You can override that setting to enable support for other ECMAScript versions as well as _**JSX**_ by using parser options.
+
+```JSON
+{
+	"env": {
+		"es6": true
+	},
+	"parser": "babel-eslint",
+	"parserOptions": {
+		"sourceType": "module",
+		"ecmaFeatures": {
+			"modules": true,
+			"experimentalObjectRestSpread": true
+		}
+	}
+}
+```
+
+<br />
+
+#### Linting React Code
+```JSON
+{
+	"extends": [
+		"plugin:react/recommended"
+	]
+}
+```
+
+<br />
+
+#### ESLint Editor Integration
+The ESLint plugin can be installed from the Visual Studio Marketplace, and gives easy integration with Visual Studio Code.
+
+With the plugin set up, rather than having the ESLint as a task that needs to be invoked manually, it runs automatically, displays the results inline with your code, and updates as you type so you get the kind of user experience you’d expect from a spell-checker but with the complexity of your ESLint rules.
+
+<br />
+<br />
+
+
+
+
+
+## Ingoring files
+You can tell ESLint to ignore specific files and directories by creating an _**.eslintignore**_ file in your project’s root directory. The _**.eslintignore**_ file is a plain text file where each line is a glob pattern indicating which paths should be omitted from linting.
+
+```
+# /node_modules/* and /bower_components/* in the project root are ignored by default
+
+# Ignore built files except build/index.js
+build/*
+!build/index.js
+```
+
+
+
+
+
