@@ -7,9 +7,9 @@
 * Undoing changes
     * [Check history](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Log)
     * [Undo local changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Checkout)
-    * [Clean](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Clean)
-    * [Undo public changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Revert)
     * [Undo private changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Reset)
+    * [Undo public changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Revert)
+    * [Clean](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Clean)
 * Using branches
     * [Branch](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Branch)
     * [Merge](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Merge)
