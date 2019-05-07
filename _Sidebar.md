@@ -4,17 +4,19 @@
 * [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
 * [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Setting-up-a-repository)
 * [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
-* Undoing Changes
+* Undoing changes
+    * [Check history](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Log)
     * [Undo local changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Checkout)
     * [Clean](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Clean)
     * [Undo public changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Revert)
     * [Undo private changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Reset)
-* Using Branches
+* Using branches
     * [Branch](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Branch)
     * [Merge](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Merge)
+    * [Rebase](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Rebase)
 * Advanced
-    * [Advanced](https://github.com/rohit120582sharma/Documentation/wiki/Git~Advanced)
-    * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Hooks)
+    * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Advanced#git-hooks)
+    * [Git prune](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Advanced#garbage-collection)
 ### ESLint
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
 
