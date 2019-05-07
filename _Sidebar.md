@@ -1,6 +1,6 @@
 # Workflow tools
 ### Git
-* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
+* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Introduction)
 * [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
 * [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Setting-up-a-repository)
 * [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
@@ -18,7 +18,12 @@
     * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Advanced#git-hooks)
     * [Git prune](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Advanced#garbage-collection)
 ### ESLint
-* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git~Introduction)
+* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/ESLint)
+* [Installation](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#installation-and-usage)
+* [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#configuration)
+* [Run](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#run)
+* [Use cases](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#common-eslint-use-cases)
+* [Ignore file](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#ingoring-files)
 
 # Algorithms & Data Structure
 ### Algorithms
