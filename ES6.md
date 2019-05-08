@@ -126,13 +126,13 @@ console.log(it.next()); // { done: true, value: undefined }
 
 
 # Generators
-Functions that can return multiple values at different time interval, as per the user demands and can manage its internal state are generator functions. A function becomes a GeneratorFunction if it uses the `function*` syntax.
+Functions that can return multiple values at different time interval, as per the user demands and can manage its internal state are _**generator**_ functions. A function becomes a Generator Function if it uses the _**function***_ syntax.
 
 Generators functions can be exited and later re-entered. Their context (variable binding) will be saved across re-entrances.
 
-Calling generator function does not execute its body. Instead, you get a iterator object, with which you can control the execution of the body. The pause and resume are done using `yield` & `next`.
+Calling generator function does not execute its body. Instead, you get a _**iterator**_ object, with which you can control the execution of the body. The pause and resume are done using _**yield**_ & _**next**_.
 
-The method call `iterator.next()` continues execution until the next `yield`.
+The method call _**iterator.next()**_ continues execution until the next _**yield**_.
 
 ### References
 * [http://2ality.com/2015/03/es6-generators.html](http://2ality.com/2015/03/es6-generators.html)
