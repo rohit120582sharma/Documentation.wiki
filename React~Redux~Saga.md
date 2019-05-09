@@ -1,11 +1,6 @@
-# Introduction
-_**redux-saga**_ is a library that aims to make application _**side effects**_ (i.e. asynchronous things like data fetching and impure things like accessing the browser cache) easier to manage, more efficient to execute, simple to test, and better at handling failures.
+_**Redux-saga**_ is a redux _**middleware**_ library, that is designed to make handling _**side effects**_ (i.e. asynchronous things like data fetching and impure things like accessing the browser cache) in your redux app nice and simple. It achieves this by leveraging an _**ES6**_ feature called _**Generators**_, allowing us to write asynchronous code that looks synchronous, and is very easy to test.
 
-A saga is like a separate thread in your application that is solely responsible for side effects.
-
-_**redux-saga**_ is a redux _**middleware**_, it can handle all the normal Redux actions and it can dispatch Redux actions as well.
-
-It uses an ES6 feature called _**Generators**_ to make those async code look more synchronous making it easier to read, write, and test.
+A saga is like a separate thread in your application that is solely responsible for _**side effects**_ and it can handle all the normal Redux _**actions**_ and it can dispatch Redux _**actions**_ as well.
 
 An additional important note is that it works without Redux. Even though Redux is right in the name and it's by default a Redux middleware, it can be configured to consume any action string. It is so useful and its uses go well beyond simple Redux applications.
 
@@ -22,6 +17,7 @@ Watcher saga's see every action that is dispatched to the redux store, if it mat
 * [https://redux-saga.js.org/](https://redux-saga.js.org/)
 * [https://redux-saga.js.org/docs/api/](https://redux-saga.js.org/docs/api/)
 * [https://redux-saga.js.org/docs/ExternalResources.html](https://redux-saga.js.org/docs/ExternalResources.html)
+
 ***
 <br />
 
@@ -31,15 +27,46 @@ Watcher saga's see every action that is dispatched to the redux store, if it mat
 
 
 
-# Getting started
-## Install
+# Installing and Configuring
+If you want to include _**redux-saga**_ as part of your project’s, you can do so using npm:
+
 ```Console
 npm install --save redux-saga
 ```
 
+Then add the middleware to your Redux _**store**_:
+
+```JavaScript
+/*-----------------------------
+index.js
+-----------------------------*/
+import { createStore, applyMiddleware } from 'redux';
+import createSagaMiddleware from 'redux-saga';
+import watchFetchUser from './sagas';
+
+// create the saga middleware
+const sagaMiddleware = createSagaMiddleware();
+
+// mount it on the Store
+const store = createStore(rootReducer, applyMiddleware(sagaMiddleware));
+
+// then run the saga
+sagaMiddleware.run(watchFetchUser);
+
+// render the application
+```
+
+***
+<br />
 
 
-## Create a Saga that watches for actions and triggers an API call
+
+
+
+
+
+# Integration
+Create a Saga that watches for actions and triggers an API call
 ```JavaScript
 /*-----------------------------
 sagas.js
@@ -83,28 +110,6 @@ function* watchFetchUser() {
 export default watchFetchUser;
 ```
 
-
-
-## Connect it to the Redux Store using the `redux-saga` middleware
-```JavaScript
-/*-----------------------------
-index.js
------------------------------*/
-import { createStore, applyMiddleware } from 'redux';
-import createSagaMiddleware from 'redux-saga';
-import watchFetchUser from './sagas';
-
-// create the saga middleware
-const sagaMiddleware = createSagaMiddleware();
-
-// mount it on the Store
-const store = createStore(rootReducer, applyMiddleware(sagaMiddleware));
-
-// then run the saga
-sagaMiddleware.run(watchFetchUser);
-
-// render the application
-```
 ***
 <br />
 
