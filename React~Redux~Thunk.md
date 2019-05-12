@@ -1,4 +1,3 @@
-# Introduction
 Usually, for any asynchronous API request you'll want to dispatch at least three different kinds of actions:
 
 #### An action informing the reducers that the request began
@@ -16,6 +15,7 @@ The reducers may handle this action by resetting isFetching. Additionally, some 
 { type: 'FETCH_POSTS_FAILURE', error: 'Oops' }
 { type: 'FETCH_POSTS_SUCCESS', response: { ... } }
 ```
+
 ***
 <br />
 
@@ -25,10 +25,10 @@ The reducers may handle this action by resetting isFetching. Additionally, some 
 
 
 
-# Redux-Thunk
-By default, Redux doesn’t support asynchronous actions like fetching data, so here’s where we utilise `Redux Thunk`. Thunk allows you to write action creators that return a function instead of an action. This way, the action creator becomes a thunk.
+## Redux-Thunk
+By default, Redux doesn’t support asynchronous actions like fetching data, so here’s where we utilise _**Redux Thunk**_. Thunk allows you to write action creators that return a function instead of an action. This way, the action creator becomes a thunk.
 
-The inner function can receive the `store` methods `dispatch` and `getState` as parameters.
+The inner function can receive the _**store's**_ methods _**dispatch**_ and _**getState**_ as parameters.
 
 When an action creator returns a function, that function will get executed by the Redux Thunk middleware. This function doesn't need to be pure; it is thus allowed to have side effects, including executing asynchronous API calls. The function can also dispatch actions—like those synchronous actions we defined earlier.
 
