@@ -12,7 +12,7 @@ Our middleware receives a _**store**_, which is expected to return a function th
 * **The Next**: We call this function when our middleware is done with the task assigned to do. This sends our actions to our reducer or another middleware.
 * **The Action**: Thats our action currently being dispatched.
 
-In our middleware we have access to `store.getState()` to get the current state and `store.dispatch()` to dispatch a new action if we want to.
+In our middleware we have access to _**store.getState()**_ to get the current state and _**store.dispatch()**_ to dispatch a new action if we want to.
 
 
 ```JavaScript
@@ -32,7 +32,7 @@ const loggingMiddleware = (store)=>{
 
 
 ### applyMiddleware
-In order to apply middleware to our stack, we'll use this aptly named `applyMiddleware` function as the second argument to the createStore() method.
+In order to apply middleware to our stack, we'll use this aptly named _**applyMiddleware**_ function as the second argument to the _**createStore()**_ method.
 
 ```JavaScript
 import { createStore, applyMiddleware } from 'redux';
