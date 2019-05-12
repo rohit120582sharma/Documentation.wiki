@@ -1,12 +1,12 @@
-# Introduction
 It provides a third-party extension point between dispatching an action, and the moment it reaches the reducer. People use Redux middleware for logging, crash reporting, talking to an asynchronous API, routing, and more.
 
+<br />
 
 
-## Middleware functions
-The middleware is a curried function. A curried function is a function that returns another function.
+### Middleware functions
+The middleware is a _**curried**_ function. A curried function is a function that returns another function.
 
-Our middleware receives a `store`, which is expected to return a function that accepts the `next` function, which is expected to return a function which accepts an `action`.
+Our middleware receives a _**store**_, which is expected to return a function that accepts the _**next**_ function, which is expected to return a function which accepts an _**action**_.
 
 * **The Store**: That’s our redux store.
 * **The Next**: We call this function when our middleware is done with the task assigned to do. This sends our actions to our reducer or another middleware.
@@ -28,9 +28,10 @@ const loggingMiddleware = (store)=>{
 }
 ```
 
+<br />
 
 
-## applyMiddleware
+### applyMiddleware
 In order to apply middleware to our stack, we'll use this aptly named `applyMiddleware` function as the second argument to the createStore() method.
 
 ```JavaScript
@@ -38,6 +39,7 @@ import { createStore, applyMiddleware } from 'redux';
 ...
 const store = createStore(rootReducer, applyMiddleware(loggingMiddleware));
 ```
+
 ***
 <br />
 
@@ -47,5 +49,5 @@ const store = createStore(rootReducer, applyMiddleware(loggingMiddleware));
 
 
 
-# Usage with React Router
+## Usage with React Router
 * [https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#router-redux](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#router-redux)
