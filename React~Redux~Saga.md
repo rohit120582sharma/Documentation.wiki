@@ -1,4 +1,8 @@
-_**Redux-saga**_ is a redux _**middleware**_ library, that is designed to make handling _**side effects**_ (i.e. asynchronous things like data fetching and impure things like accessing the browser cache) in your redux app nice and simple. It achieves this by leveraging an _**ES6**_ feature called _**[Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Generators)**_, allowing us to write asynchronous code that looks synchronous, and is very easy to test.
+_**Redux-saga**_ is a redux _**middleware**_ library, that is designed to make handling _**side effects**_ (i.e. asynchronous things like data fetching and impure things like accessing the browser cache) in your redux app nice and simple.
+
+Redux-Saga is an immensely powerful tool that comes packed with a lot of useful helper functions. E.g. it already has built in ways to handle advanced tasks like _throttling_, _debouncing_, _race conditions_ and _cancellation_.
+
+It achieves this by leveraging an _**ES6**_ feature called _**[Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Generators)**_, allowing us to write asynchronous code that looks synchronous, and is very easy to test.
 
 _**Redux-Saga**_ forms a wrapper around _**generators**_ that simplify managing promises.
 
