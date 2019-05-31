@@ -121,6 +121,7 @@
         * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
     * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react)
     * [Webpack ~ React](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
+* [Extra Info](https://github.com/rohit120582sharma/Documentation/wiki/React~Info)
 
 
 # React-Native
