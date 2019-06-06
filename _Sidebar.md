@@ -86,6 +86,9 @@
 * [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Proxy-API)
 ### Libraries
 * [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
+### More Stuff
+* [JavaScript](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Stuff)
+* [React](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Stuff)
 
 
 # React
@@ -121,7 +124,6 @@
         * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
     * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react)
     * [Webpack ~ React](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
-* [Extra Info](https://github.com/rohit120582sharma/Documentation/wiki/React~Info)
 
 
 # React-Native
