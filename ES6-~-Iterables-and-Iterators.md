@@ -3,7 +3,7 @@ Iterables are data structures which provide a mechanism to access its elements i
 
 An object is considered _**iterable**_ if it implements the method named _**Symbol.iterator**_. The result of _**obj[Symbol.iterator]**_ is called an _**iterator**_. It handles the further iteration process.
 
-The _**Symbol.iterator**_ method is called automatically by **`for..of`**, but we also can do it directly.
+The _**Symbol.iterator**_ method is called automatically by **`for..of`**, but we also can do it directly. Loops like **`for...of`** have a built-in mechanism to consume iterables until the _**done**_ value evaluates to true.
 
 
 ### Iterator
