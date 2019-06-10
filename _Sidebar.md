@@ -80,7 +80,7 @@
 ### ES6 / ES7
 * [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6~Basic)
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
-* [Iterators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Iterators)
+* [Iterables & Iterators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Iterables-and-Iterators)
 * [Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Generators)
 * [Async and Await](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Async-and-Await)
 * [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Proxy-API)
