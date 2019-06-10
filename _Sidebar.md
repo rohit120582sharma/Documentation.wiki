@@ -78,6 +78,7 @@
 * [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
 * [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
 ### ES6 / ES7
+* [Data Types & Structure](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Data-Types-&-Structure)
 * [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6~Basic)
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
 * [Iterables & Iterators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Iterables-and-Iterators)
