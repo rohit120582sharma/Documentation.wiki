@@ -94,6 +94,7 @@
 
 # React
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
+* [React Internals](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Internals)
 * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React~Bootstrap)
 * [Components](https://github.com/rohit120582sharma/Documentation/wiki/React~Component)
     * [API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~API)
