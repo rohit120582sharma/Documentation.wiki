@@ -117,20 +117,18 @@
     * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
     * [React-Redux-Form](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux-Form)
 * [Routing](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing)
-* [Testing](https://github.com/rohit120582sharma/Documentation/wiki/React~Testing)
+* Testing
     * [Jest](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Jest)
     * [Enzyme](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Enzyme)
     * [Mocking Functions](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-Functions)
     * [Mocking API Calls](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-API)
     * [Component Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Component)
-* [Performance & Optimisation](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization)
+* Performance
     * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading)
 * Tools
-    * [Workflow Tools](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools)
-        * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
-        * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
-    * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack#react)
-    * [Webpack ~ React](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
+    * [Webpack Build Tool](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+    * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
+    * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
 
 
 # React-Native
