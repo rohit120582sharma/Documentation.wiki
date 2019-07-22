@@ -1,13 +1,10 @@
-# Webpack
-* [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
-* [Webpack ~ React](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
-
-
-# React Dev Tool
+## React Dev Tool
 React Developer Tools lets you inspect the React component hierarchy, including component props and state.
 
+<br />
 
-# Redux Dev Tool
+
+## Redux Dev Tool
 A live-editing time travel environment for `Redux`.
 
 ### Features
