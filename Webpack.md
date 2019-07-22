@@ -59,11 +59,10 @@ You determine what _**Webpack**_ does and how it does with a JavaScript configur
 
 The configuration imports dependencies with **`require`** statements and exports several objects as properties of a **`module.exports`** object.
 
-* **entry** — the entry-point files that define the bundles. _**Webpack**_ inspects that file and traverses its `import` dependencies recursively.
-* **output** — the output folder path and output bundled file-name.
-* **devtool** — this option controls if and how source maps are generated.
-* **resolve** — configure how modules are resolved. `resolve.extensions` automatically resolve certain extensions.
-* **module.rules** — module is an object with rules for deciding how files are loaded.
+* **entry** — the entry-point files that define the bundles. _**Webpack**_ inspects that file and traverses its **`import`** dependencies recursively.
+* **output** — the folder path and bundled file-name for output
+* **devtool** — controls if and how source maps are generated. Since webpack bundles the code, source maps are mandatory to get a reference to the original file that raised an error.
+* **module.rules** — is an object with rules for deciding how files are loaded.
 * **plugins** — creates instances of the plugins.
 
 ```JavaScript
@@ -79,6 +78,7 @@ module.exports = {
     devServer: {
         contentBase: path.resolve(__dirname, 'dist'),
     },
+    devtool: 'inline-source-map',
     module: {
         rules: [
             {
