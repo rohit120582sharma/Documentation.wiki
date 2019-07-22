@@ -1,20 +1,3 @@
-#### package.json
-```JavaScript
-"scripts": {
-	"start:dev": "webpack-dev-server",
-	"clean": "rimraf dist",
-	"build": "NODE_ENV=production && yarn clean && webpack --config webpack.prod.config.js -p"
-}
-```
-
-#### .babelrc
-```JavaScript
-{
-	"presets": ["env", "stage-2", "react"],
-	"plugins": ["transform-object-rest-spread", "transform-class-properties", "syntax-dynamic-import"]
-}
-```
-
 #### webpack.config.js
 ```JavaScript
 const webpack = require('webpack');
