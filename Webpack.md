@@ -12,6 +12,9 @@ _**Webpack**_ can bundle any kind of file: JavaScript, TypeScript, CSS, SASS, LE
 * Mainly used to transpile (compile) JS modules
 * Various _**loaders**_ and _**plug-ins**_ need to be involved for specific transpilations
 * Configured through _**webpack.config.js**_
+
+### References
+* [Setup React app from scratch using Webpack & Babel](https://medium.com/free-code-camp/how-to-set-up-deploy-your-react-app-from-scratch-using-webpack-and-babel-a669891033d4#bf0c)
 ***
 <br />
 
@@ -66,15 +69,17 @@ The configuration imports dependencies with **`require`** statements and exports
 
 ```JavaScript
 const path = require('path');
+const webpack = require('webpack');
+
 module.exports = {
-    entry: path.resolve(__dirname, 'src/index.js'),
+    entry: path.join(__dirname, 'src/index.js'),
     output: {
         filename: 'app.bundle.js'
         path: path.resolve(__dirname, 'dist'),
         publicPath: '/',
     },
     devServer: {
-        contentBase: './dist',
+        contentBase: path.resolve(__dirname, 'dist'),
     },
     module: {
         rules: [
@@ -85,6 +90,9 @@ module.exports = {
             }
         ]
     },
+    plugins: [
+        new webpack.HotModuleReplacementPlugin(),
+    ],
 };
 ```
 
