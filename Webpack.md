@@ -24,7 +24,7 @@ _**Webpack**_ can bundle any kind of file: JavaScript, TypeScript, CSS, SASS, LE
 
 
 
-# Setup
+# Configure Webpack 4
 First, let’s do some installation
 
 ```console
@@ -46,7 +46,6 @@ Let’s try to run _**webpack**_ by adding the following script to _**package.js
 },
 ```
 
-***
 <br />
 
 
@@ -55,7 +54,7 @@ Let’s try to run _**webpack**_ by adding the following script to _**package.js
 
 
 
-# Configuration
+### Configuration file
 You determine what _**Webpack**_ does and how it does with a JavaScript configuration file, _**webpack.config.js**_.
 
 The configuration imports dependencies with **`require`** statements and exports several objects as properties of a **`module.exports`** object.
