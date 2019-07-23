@@ -22,7 +22,6 @@ import "./style/app.scss";
 We have to update webpack configuration _**module**_ property slightly:
 
 ```javascript
-// update module property
 module: {
 	rules: [
 		{
@@ -36,3 +35,40 @@ module: {
 	]
 }
 ```
+***
+<br />
+
+
+
+
+## Adding images
+It resolves _**import/require()**_ on a file into a url and emits the file into the output directory. Usually used for images etc.
+
+```console
+npm install --save-dev file-loader
+```
+
+<br />
+
+Import image file from _**app.js**_:
+
+```javascript
+import img from './file.png';
+```
+
+<br />
+
+We have to update webpack configuration _**module**_ property slightly:
+
+```javascript
+module: {
+	rules: [
+		{
+			test: /\.(png|jpe?g|gif|svg)$/,
+			use: ['file-loader']
+		}
+	]
+}
+```
+***
+<br />
