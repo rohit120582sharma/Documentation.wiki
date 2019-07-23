@@ -1,4 +1,6 @@
-Linter is a program that checks our code for any error or warning that can cause bugs. JavaScript’s linter, ESLint, is a very flexible linting program that can be configured in many ways.
+Linter is a program that checks our code for any error or warning that can cause bugs.
+
+JavaScript’s linter, _**ESLint**_, is a very flexible linting program that can be configured in many ways.
 
 Let’s install ESLint into our project:
 
