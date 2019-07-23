@@ -69,14 +69,17 @@ The configuration imports dependencies with **`require`** statements and exports
 const path = require('path');
 const webpack = require('webpack');
 
+const APP_DIR = path.join(__dirname, 'src');
+const BUILD_DIR = path.join(__dirname, 'dist');
+
 module.exports = {
     entry: path.join(__dirname, 'src/index.js'),
     output: {
+        path: BUILD_DIR,
         filename: 'app.bundle.js'
-        path: path.resolve(__dirname, 'dist'),
     },
     devServer: {
-        contentBase: path.resolve(__dirname, 'dist'),
+        contentBase: BUILD_DIR,
     },
     devtool: 'inline-source-map',
     module: {
