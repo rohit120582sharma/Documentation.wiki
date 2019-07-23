@@ -6,12 +6,18 @@ _**Webpack**_ roams over your application source code, looking for **`import`** 
 
 _**Webpack**_ can bundle any kind of file: JavaScript, TypeScript, CSS, SASS, LESS, images, HTML, fonts, whatever. It itself only understands JavaScript files. Teach it to transform non-JavaScript file into their JavaScript equivalents with loaders. When a pattern matches the filename, it processes the file with the associated loader.
 
-### Features
+### Particulars
 * It is _**NodeJS**_ based tool and works with Node/NPM that reads configuration from a JavaScript commonjs module file
 * Open source and Platform independent
 * Mainly used to transpile (compile) JS modules
 * Various _**loaders**_ and _**plug-ins**_ need to be involved for specific transpilations
 * Configured through _**webpack.config.js**_
+
+### Features
+* _**Asset Bundling**_ where webpack bundles all your assets including JavaScript, CSS, and images using loader for each file type
+* _**Tree shaking**_ is a method of optimising our code bundles by eliminating any code from the final file that isn’t actually being used
+* _**Code Splitting**_ to get code from server only when required which enhance the UX of your app
+* _**webpack-dev-server**_ for developer productivity. Auto reload your app in the browser
 
 ### References
 * [Setup React app from scratch using Webpack & Babel](https://medium.com/free-code-camp/how-to-set-up-deploy-your-react-app-from-scratch-using-webpack-and-babel-a669891033d4#bf0c)
