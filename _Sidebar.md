@@ -18,8 +18,8 @@
     * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Advanced#git-hooks)
     * [Git prune](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Advanced#garbage-collection)
 ### Webpack
-* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
-* [Setup Babel](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Babel)
+* [Webpack 4](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
+* [Setup Babel 7](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Babel)
 * [Configure ESLint](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-ESLint)
 * [Loading Assets](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Loading-Assets)
 * [Features](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Features)
