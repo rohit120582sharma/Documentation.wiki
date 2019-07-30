@@ -35,38 +35,6 @@ Code splitting allows you to split your code into various bundles which can then
 
 There are three general approaches to code splitting available:
 
-### Entry Points
-Manually split code using entry configuration.
-
-`Cache busting` - we use [hash:x] to create a hash with x, the number of characters you need.
-
-As mentioned there are some pitfalls to this approach:
-* If there are any duplicated modules between entry chunks they will be included in both bundles.
-* It isn't as flexible and can't be used to dynamically split code with the core application logic.
-
-```JavaScript
-entry: {
-	index: './src/index.js',
-	another: './src/another-module.js'
-},
-output: {
-	filename: '[name].[hash:8].bundle.js',
-	path: path.resolve(__dirname, 'dist'),
-	publicPath: '/'
-}
-```
-
-### Prevent Duplication
-The `SplitChunksPlugin` allows us to extract common dependencies into an existing entry chunk or an entirely new chunk.
-
-```JavaScript
-plugins: [
-	new webpack.optimize.SplitChunksPlugin({
-		name: true
-	})
-]
-```
-
 ### Lazy Loading (Dynamic Imports)
 Two similar techniques are supported by webpack when it comes to dynamic code splitting. The first and more preferable approach is to use the `import()` syntax for dynamic imports. Note the use of `chunkFilename`, which determines the name of non-entry chunk files.
 
