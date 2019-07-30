@@ -22,7 +22,9 @@
 * [Setup Babel 7](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Babel)
 * [Configure ESLint](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-ESLint)
 * [Loading Assets](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Loading-Assets)
-* [Features](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Features)
+* Features
+    * [HMR](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Features#hot-module-replacement)
+    * [Tree Shaking](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Features#tree-shaking)
     * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Code-Splitting)
 * [Final](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Final)
 ### ESLint
