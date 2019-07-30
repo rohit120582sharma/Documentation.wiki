@@ -3,7 +3,7 @@ If using features of ES6, _**Webpack**_ needs _**Babel**_ to process ES6 into ES
 Let’s install Babel into our project:
 
 ```console
-npm install --save-dev @babel/core @babel/preset-env @babel/preset-react babel-preset-stage-2 babel-loader
+npm install --save-dev @babel/core @babel/preset-env @babel/preset-react babel-loader
 ```
 
 Why do we need these packages?
@@ -14,9 +14,6 @@ Why do we need these packages?
     * syntax-jsx
     * transform-react-jsx
     * transform-react-display-name
-* _**babel-preset-stage-2**_ includes the following plugins which allow parsing _**state**_ property and any other class level properties:
-    * syntax-dynamic-import
-    * transform-class-properties
 * _**babel-loader**_ is a webpack loader that hooks Babel into webpack. We will run Babel from webpack with this package.
 
 <br />
@@ -26,12 +23,12 @@ Why do we need these packages?
 ### Plugins
 In order to start compiling various features you need to install plugins:
 ```console
-npm install --save-dev babel-plugin-syntax-dynamic-import babel-plugin-transform-class-properties babel-plugin-transform-object-rest-spread
+npm install --save-dev @babel/plugin-syntax-dynamic-import @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread
 ```
 
-* _**babel-plugin-syntax-dynamic-import**_ plugin allows parsing of _**import()**_
-* _**babel-plugin-transform-class-properties**_ - In JavaScript, current class syntax only allows for you to define methods inside of a class, nothing else. This plugin will transform class properties in such a way that you can define class properties using property initializer syntax (ie. by using the **=** assignment operator).
-* _**babel-plugin-transform-object-rest-spread**_ plugin allows Babel to transform rest properties for object destructuring assignment and spread properties for object literals.
+* _**@babel/plugin-syntax-dynamic-import**_ plugin allows parsing of _**import()**_
+* _**@babel/plugin-proposal-class-properties**_ - In JavaScript, current class syntax only allows for you to define methods inside of a class, nothing else. This plugin will transform class properties in such a way that you can define class properties using property initializer syntax (ie. by using the **=** assignment operator).
+* _**@babel/plugin-proposal-object-rest-spread**_ plugin allows Babel to transform rest properties for object destructuring assignment and spread properties for object literals.
 
 <br />
 
@@ -46,9 +43,9 @@ In order to use Babel presets, create a new _**.babelrc**_ file:
         "@babel/preset-react"
     ],
     "plugins": [
-        "transform-object-rest-spread",
-        "transform-class-properties",
-        "syntax-dynamic-import",
+        "@babel/plugin-proposal-object-rest-spread",
+        "@babel/plugin-proposal-class-properties",
+        "@babel/plugin-syntax-dynamic-import",
         [
             "module-resolver",
             {
