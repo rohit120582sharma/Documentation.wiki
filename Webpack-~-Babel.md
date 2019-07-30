@@ -24,11 +24,13 @@ Why do we need these packages?
 In order to start compiling various features you need to install plugins:
 ```console
 npm install --save-dev @babel/plugin-syntax-dynamic-import @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread
+npm install --save-dev babel-plugin-module-resolver
 ```
 
 * _**@babel/plugin-syntax-dynamic-import**_ plugin allows parsing of _**import()**_
 * _**@babel/plugin-proposal-class-properties**_ - In JavaScript, current class syntax only allows for you to define methods inside of a class, nothing else. This plugin will transform class properties in such a way that you can define class properties using property initializer syntax (ie. by using the **=** assignment operator).
 * _**@babel/plugin-proposal-object-rest-spread**_ plugin allows Babel to transform rest properties for object destructuring assignment and spread properties for object literals.
+* _**babel-plugin-module-resolver**_ plugin to add a new resolver for your modules when compiling your code using Babel. This plugin allows you to add new "root" directories that contain your modules. It also allows you to setup a custom alias for directories, specific files, or even other npm modules.
 
 <br />
 
