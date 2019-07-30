@@ -23,6 +23,7 @@
 * [Configure ESLint](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-ESLint)
 * [Loading Assets](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Loading-Assets)
 * [Features](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Features)
+    * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Code-Splitting)
 * [Final](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Final)
 ### ESLint
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/ESLint)
