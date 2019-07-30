@@ -1,4 +1,4 @@
-_**Webpack**_ is a module bundling system which means a bundler compiles JavaScript written using some kind of module system like _**AMD**_, _**CommonJS**_, _**ES6**_ Module etc into plain JavaScript to run in browser. It takes modules with dependencies and generates static assets representing those modules.
+_**Webpack**_ is a module bundling system which means a bundler compiles JavaScript written using some kind of module system like _**AMD**_, _**CommonJS**_, _**ES6**_ Module etc into plain JavaScript to run in browser.
 
 The core function of _**Webpack**_ is that it takes a bunch of JavaScript files we write in our project and turns them into a single, minified file, so that it will be quick to serve.
 
@@ -7,11 +7,15 @@ _**Webpack**_ roams over your application source code, looking for **`import`** 
 _**Webpack**_ can bundle any kind of file: JavaScript, TypeScript, CSS, SASS, LESS, images, HTML, fonts, whatever. It itself only understands JavaScript files. Teach it to transform non-JavaScript file into their JavaScript equivalents with loaders. When a pattern matches the filename, it processes the file with the associated loader.
 
 ### Particulars
-* It is _**NodeJS**_ based tool and works with Node/NPM that reads configuration from a JavaScript commonjs module file
+* It is _**NodeJS**_ based tool and works with _Node/NPM_ that reads configuration from a JavaScript commonjs module file
 * Open source and Platform independent
+* Configured through _**webpack.config.js**_
 * Mainly used to transpile (compile) JS modules
 * Various _**loaders**_ and _**plug-ins**_ need to be involved for specific transpilations
-* Configured through _**webpack.config.js**_
+* **Loaders**
+    * Loaders are transformations that are applied to the source code of a module. They are written as functions that accept source code as a parameter and return a new version of that code with transformations applied.
+* **Plugins**
+    * The plugin interface allows users to tap directly into the compilation process. Plugins can register handlers on lifecycle hooks that run at different points throughout a compilation. When each hook is executed, the plugin will have full access to the current state of the compilation.
 
 ### Features
 * _**Asset Bundling**_ where webpack bundles all your assets including JavaScript, CSS, and images using loader for each file type
