@@ -1,3 +1,76 @@
+# Programming
+### Algorithms
+* [Big O Notation](https://github.com/rohit120582sharma/Documentation/wiki/Big-O-Notation)
+* Patterns
+    * [Frequency Counters](https://github.com/rohit120582sharma/Documentation/wiki/Frequency-Counters)
+    * [Multiple Pointers](https://github.com/rohit120582sharma/Documentation/wiki/Multiple-Pointers)
+    * [Sliding Window](https://github.com/rohit120582sharma/Documentation/wiki/Sliding-Window)
+    * [Divide and Conquer](https://github.com/rohit120582sharma/Documentation/wiki/Divide-and-Conquer)
+* [Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion)
+    * [Pure Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion#pure-recursion)
+    * Simple Problems
+        * [Power](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#power)
+        * [Factorial](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#factorial)
+        * [Fibonacci](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#fibonacci)
+    * Advance Problems
+        * [Reverse](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#reverse)
+        * [isPalindrome](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#ispalindrome)
+        * [Flattern](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#flattern)
+* [Search Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms)
+    * [Linear Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#linear-search)
+    * [Binary Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#binary-search)
+    * [Naive String Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#naive-string-search)
+* [Sorting Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms)
+    * [Bubble Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#bubble-sort)
+    * [Selection Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#selection-sort)
+    * [Insertion Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#insertion-sort)
+    * [Merge Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#merge-sort)
+    * [Quick Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#quick-sort)
+    * [Radix Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#radix-sort)
+### Data Structure
+* [Singly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Singly-Linked-Lists)
+* [Doubly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Doubly-Linked-Lists)
+* [Stacks](https://github.com/rohit120582sharma/Documentation/wiki/Stacks)
+* [Queues](https://github.com/rohit120582sharma/Documentation/wiki/Queues)
+* [Trees](https://github.com/rohit120582sharma/Documentation/wiki/Trees)
+
+***
+<br />
+
+
+# Web Development
+* [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
+* [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
+
+
+# JavaScript
+### Concepts
+* [A Brief overview of Browser](https://github.com/rohit120582sharma/Documentation/wiki/Browser)
+* [Runtime Environment & Engine](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
+* [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#concurrency--the-event-loop)
+* [Execution Context and Lexical Environment](https://github.com/rohit120582sharma/Documentation/wiki/Execution-Context-and-Lexical-Environment)
+* [Functions](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript:-Functions)
+* [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
+* [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
+* [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
+### ES6 / ES7
+* [Data Types & Structure](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Data-Types-&-Structure)
+* [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6~Basic)
+* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
+* [Iterables & Iterators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Iterables-and-Iterators)
+* [Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Generators)
+* [Async and Await](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Async-and-Await)
+* [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Proxy-API)
+### Libraries
+* [Immutable](https://github.com/immutable-js/immutable-js/wiki/Immutable-as-React-state)
+* [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
+
+
+# Internals
+* [JavaScript](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Stuff)
+* [React](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Stuff)
+
+
 # Workflow tools
 ### Git
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Introduction)
@@ -35,71 +108,8 @@
 * [Use cases](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#common-eslint-use-cases)
 * [Ignore file](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#ingoring-files)
 
-# Algorithms & Data Structure
-### Algorithms
-* [Big O Notation](https://github.com/rohit120582sharma/Documentation/wiki/Big-O-Notation)
-* Patterns
-    * [Frequency Counters](https://github.com/rohit120582sharma/Documentation/wiki/Frequency-Counters)
-    * [Multiple Pointers](https://github.com/rohit120582sharma/Documentation/wiki/Multiple-Pointers)
-    * [Sliding Window](https://github.com/rohit120582sharma/Documentation/wiki/Sliding-Window)
-    * [Divide and Conquer](https://github.com/rohit120582sharma/Documentation/wiki/Divide-and-Conquer)
-* [Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion)
-    * [Pure Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion#pure-recursion)
-    * Simple Problems
-        * [Power](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#power)
-        * [Factorial](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#factorial)
-        * [Fibonacci](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#fibonacci)
-    * Advance Problems
-        * [Reverse](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#reverse)
-        * [isPalindrome](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#ispalindrome)
-        * [Flattern](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#flattern)
-* [Search Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms)
-    * [Linear Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#linear-search)
-    * [Binary Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#binary-search)
-    * [Naive String Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#naive-string-search)
-* [Sorting Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms)
-    * [Bubble Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#bubble-sort)
-    * [Selection Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#selection-sort)
-    * [Insertion Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#insertion-sort)
-    * [Merge Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#merge-sort)
-    * [Quick Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#quick-sort)
-    * [Radix Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#radix-sort)
-### Data Structure
-* [Singly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Singly-Linked-Lists)
-* [Doubly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Doubly-Linked-Lists)
-* [Stacks](https://github.com/rohit120582sharma/Documentation/wiki/Stacks)
-* [Queues](https://github.com/rohit120582sharma/Documentation/wiki/Queues)
-* [Trees](https://github.com/rohit120582sharma/Documentation/wiki/Trees)
-
-
-# Web Development
-* [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
-* [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
-
-
-# JavaScript
-### Concepts
-* [A Brief overview of Browser](https://github.com/rohit120582sharma/Documentation/wiki/Browser)
-* [Runtime Environment & Engine](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
-* [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#concurrency--the-event-loop)
-* [Execution Context and Lexical Environment](https://github.com/rohit120582sharma/Documentation/wiki/Execution-Context-and-Lexical-Environment)
-* [Functions](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript:-Functions)
-* [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
-* [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
-* [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
-### ES6 / ES7
-* [Data Types & Structure](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Data-Types-&-Structure)
-* [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6~Basic)
-* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
-* [Iterables & Iterators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Iterables-and-Iterators)
-* [Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Generators)
-* [Async and Await](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Async-and-Await)
-* [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Proxy-API)
-### Libraries
-* [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
-### More Stuff
-* [JavaScript](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Stuff)
-* [React](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Stuff)
+***
+<br />
 
 
 # React
@@ -183,6 +193,9 @@
     * [iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-iOS)
     * [Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Troubleshooting-~-Android)
 
+***
+<br />
+
 
 # AngularJS 1.x
 * [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Bootstrapping-an-app)
@@ -222,6 +235,9 @@
 * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
 * [tsconfig.json](https://github.com/rohit120582sharma/Documentation/wiki/TypeScript)
 * [karma.conf.js](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Testing)
+
+***
+<br />
 
 
 # Node Server
