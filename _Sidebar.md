@@ -43,34 +43,6 @@
 * [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
 
 
-# JavaScript
-### Concepts
-* [A Brief overview of Browser](https://github.com/rohit120582sharma/Documentation/wiki/Browser)
-* [Runtime Environment & Engine](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
-* [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#concurrency--the-event-loop)
-* [Execution Context and Lexical Environment](https://github.com/rohit120582sharma/Documentation/wiki/Execution-Context-and-Lexical-Environment)
-* [Functions](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript:-Functions)
-* [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
-* [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
-* [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
-### ES6 / ES7
-* [Data Types & Structure](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Data-Types-&-Structure)
-* [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6~Basic)
-* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
-* [Iterables & Iterators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Iterables-and-Iterators)
-* [Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Generators)
-* [Async and Await](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Async-and-Await)
-* [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Proxy-API)
-### Libraries
-* [Immutable](https://github.com/immutable-js/immutable-js/wiki/Immutable-as-React-state)
-* [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
-
-
-# Internals
-* [JavaScript](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Stuff)
-* [React](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Stuff)
-
-
 # Workflow tools
 ### Git
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Introduction)
@@ -108,6 +80,37 @@
 * [Run](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#run)
 * [Use cases](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#common-eslint-use-cases)
 * [Ignore file](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#ingoring-files)
+
+***
+<br />
+
+
+# JavaScript
+### Concepts
+* [A Brief overview of Browser](https://github.com/rohit120582sharma/Documentation/wiki/Browser)
+* [Runtime Environment & Engine](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack)
+* [Event Loop](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#concurrency--the-event-loop)
+* [Execution Context and Lexical Environment](https://github.com/rohit120582sharma/Documentation/wiki/Execution-Context-and-Lexical-Environment)
+* [Functions](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript:-Functions)
+* [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
+* [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
+* [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
+### ES6 / ES7
+* [Data Types & Structure](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Data-Types-&-Structure)
+* [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6~Basic)
+* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Modules)
+* [Iterables & Iterators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Iterables-and-Iterators)
+* [Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Generators)
+* [Async and Await](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Async-and-Await)
+* [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Proxy-API)
+### Libraries
+* [Immutable](https://github.com/immutable-js/immutable-js/wiki/Immutable-as-React-state)
+* [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
+
+
+# Internals
+* [JavaScript](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Stuff)
+* [React](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Stuff)
 
 ***
 <br />
