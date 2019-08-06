@@ -135,15 +135,15 @@
     * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Thunk)
     * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
     * [React-Redux-Form](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux-Form)
-* [Routing](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing)
+* Routing
+    * [React Router](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router)
+    * [Lazy Loading](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Lazy-Loading)
 * Testing
     * [Jest](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Jest)
     * [Enzyme](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Enzyme)
     * [Mocking Functions](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-Functions)
     * [Mocking API Calls](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-API)
     * [Component Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Component)
-* Performance
-    * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization#code-splitting--lazy-loading)
 * Tools
     * [Webpack Build Tool](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
     * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
