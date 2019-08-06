@@ -224,17 +224,6 @@ export default withRouter(App);
 
 
 
-# Lazy Loading
-[https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization](https://github.com/rohit120582sharma/Documentation/wiki/React~Performance-&-Optimization)
-***
-<br />
-
-
-
-
-
-
-
 # Gaurds
 Protected routes (routes that only certain users can access based on their authentication status or some set of criteria) are an important part of any web application.
 
