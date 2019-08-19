@@ -5,6 +5,9 @@ At the first stage the input is parsed and an Abstract Syntax Tree (AST) is gene
 
 Then uses a queue-based implementation to create the dependency graph. An efficient queue is used instead of recursion. In this process every such value child is also pushed to the queue, leading to the processing of all child assets as well, and eventually mapping the dependencies of the entire input.
 
+### References
+* [Build your own Webpack - Ronen Amiel](https://www.youtube.com/watch?v=a1HS3-YkJnY)
+
 <br />
 
 
