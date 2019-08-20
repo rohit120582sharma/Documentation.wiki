@@ -25,6 +25,7 @@ _**Webpack**_ can bundle any kind of file: JavaScript, TypeScript, CSS, SASS, LE
 
 ### References
 * [Setup React app from scratch using Webpack & Babel](https://medium.com/free-code-camp/how-to-set-up-deploy-your-react-app-from-scratch-using-webpack-and-babel-a669891033d4#bf0c)
+* [Webpack-4 course](https://wanago.io/2018/07/16/webpack-4-course-part-one-entry-output-and-es6-modules/)
 ***
 <br />
 
