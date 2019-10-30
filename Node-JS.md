@@ -1,31 +1,41 @@
 # Introduction
-Node JS is an open source runtime environment to develop tools, server-side and networking applications. It is basically a way to run JavaScript outside the context of browser, so most of the browser API doesn't exist on Node.
+NodeJS is an open source runtime environment.
 
-It uses Google JavaScript V8 engine to execute code. V8 Engine is completely written in C++ Language. It is a wrapper around V8 with built-in modules (fs, http, crypto, zip, ...) providing rich features through easy-to-use asynchronous APIs.
+C++ has many features that let it interact with the OS directly; JavaScript does not! So it has to work with C++ to control these computer features and this combination is known as **NodeJS**.
 
-Similar to Java Servlet or PHP page, a Node JS application can contain logic to interpret and respond to an HTTP request.
+It is a wrapper around **Google JavaScript V8 engine** which is completely written in C++ Language with built-in modules *`(fs, http, crypto, zip, ...)`* providing rich features through easy-to-use asynchronous APIs.
 
-Some other characteristics about Node:
-* It is a platform. It is not a framework or web-framework or language.
-* It provides an `event-driven` architecture and `non blocking I/O` that is optimised and scalable.
-* It is not for `Multi-Threaded` applications. It follows `Single Thread with Event Loop` architecture.
-* It uses `npm` as a package manager to handle dependencies.
-* It uses `CommonJs` for its module loader. Using `require` we can get access to built in and 3rd party npm modules.
+<br />
+
+JavaScript role in NodeJS:
+* It saves data and functionality (code)
+* It uses that data by running functionality (code) on it
+* It has a ton of built-in labels that trigger Node features that are built in C++ to use our computer’s internals via **Libuv**.
+
+Libuv is a bunch of pre-written C++ code, technically built separately from Node. It links up effectively between C++ code written in Node with any computer internal feature.
+
+`JS » Node » Computer feature (e.g. network, file system)`
+
+<br />
+
+Some other characteristics:
+* It is not a framework or web-framework or language.
 * It is the cross-platform environment and can run on OS X, Windows, Linux, and IBM etc.
+* It provides an **event-driven** architecture and **non blocking I/O** that is optimised and scalable.
+* It is not for **Multi-Threaded** applications. It follows **Single Thread with Event Loop** architecture.
+* It uses *`npm`* as a package manager to handle dependencies.
+* It uses *`CommonJs`* for its module loader. Using *`require`* we can get access to built in and 3rd party npm modules.
 
-We can use Node JS Platform to develop the following kind of applications:
-* Network applications
-* Multiplayer Game Applications
-* Data Intensive Real-time applications
-* Web Applications
-* File Uploading Tools
-* Process Monitoring Tools
-* Chatting Applications
-* HTTP Web Server
-* Streaming Server
+<br />
+
+We can use NodeJS Platform to develop the following kind of applications:
+* Tooling (build, automation, etc)
+* APIs (REST, GraphQL, Realtime, etc)
+* Shareable libraries
+* Desktop applications
 
 ### References
-* [Node JS - Journal Dev](https://www.journaldev.com/node-js/)
+* [NodeJS - Journal Dev](https://www.journaldev.com/node-js/)
 ***
 
 <br />
