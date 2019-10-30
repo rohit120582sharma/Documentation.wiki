@@ -1,45 +1,46 @@
-An HTTP server caters to client requests and sends the appropriate response.
+Servers are the behind-the-scenes of all web application - where the client-side code/data comes from.
 
-Like some Node modules for example `npm`, `fs` etc., Node JS `http` module is also part of basic Node JS Platform. We don’t need to do anything to setup Node JS HTTP module.
+It is a computer connected to the internet - a permanent store of code/data, always on, ready to receive messages over the internet from users requesting code/data and send it back.
 
-We just need to import `http` module and start writing some code to develop HTTP server.
+Sending the right data back requires using multiple features of the computer:
+* **Network socket** - receive and send back messages over the internet
+* **Filesystem** - that’s where the html/css/javascript code is stored in files
+* **CPU** - for cryptography and optimizing hashing passwords
+* **Kernel** - I/O management
 
-To handle or provide services to client requests, we use some Routings.
+Techniques:
+* **Serialize**: translating an object into a format that can be stored or transferred. JSON, XML, CSV, and others are popular ways to serialize the data.
+* **Deserialize**: It is opposite; converting the format back into an object.
+* **Routing**: mapping http requests to content whether actual files that exist on the server or not.
 
-**Serialize**: translating an object into a format that can be stored or transferred. JSON, XML, CSV, and others are popular ways to serialize the data.
+```javascript
+const http = require('http');
+const port = 3000;
 
-**Deserialize**: It is opposite; converting the format back into an object.
+function onInBoundHandler(request, response) {
+    /**
+     * request » incomingData
+     * response » outgoingData
+     */
+    if (request.url === '/api') {
+        var obj = { firstName: 'Rohit', lastName: 'Sharma' };
+        response.writeHead(200, {'Content-Type':'application/json'});
+        response.write(JSON.stringify(obj));
+        response.end();
+    }
+    response.end('Hello world!');
+}
+function onOutBoundHandler(request, response) {
+    response.end('Sorry for the error!');
+}
 
-**Routing**: Mapping Http requests to content whether actual files that exist on the server or not.
-
-```JavaScript
-var http = require('http');
-var fs = require('fs');
-var port = 3000;
-
-var server = http.createServer(function(request, response){
-	/* ----------------------------
-	Routing
-	---------------------------- */
-	if(request.url === '/'){
-		fs.createFileStrem(`${__dirname}/index.html`).pipe(response);
-	}else if(request.url === '/api'){
-		var obj = {
-			firstName: 'Rohit',
-			lastName: 'Sharma'
-		};
-		response.writeHead(200, {'Content-Type':'application/json'});
-		response.write(JSON.stringify(obj));
-		response.end();
-	}else{
-		response.writeHead(400, {'Content-Type': 'text/plain'});
-		response.write('No page available');
-		response.end();
-	}
-});
+const server = http.createServer();
+server.on('request', onInBoundHandler);
+server.on('clientError', onOutBoundHandler);
 server.listen(port, function(){
-	console.log('Server running on port ' + port);
+	console.log(`Server running on port ${port}`);
 });
 ```
+
 
 
