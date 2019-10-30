@@ -1,4 +1,3 @@
-# Introduction
 NodeJS is an open source runtime environment.
 
 C++ has many features that let it interact with the OS directly; JavaScript does not! So it has to work with C++ to control these computer features and this combination is known as **NodeJS**.
@@ -46,7 +45,7 @@ We can use NodeJS Platform to develop the following kind of applications:
 
 
 
-# Node JS Platform Components
+# Node Platform Components
 ### Node CLI
 Node JS Platform has a CLI (Command Line Interface) to run basic commands and also script files. When we install Node JS Platform, by default we will get this component.
 
