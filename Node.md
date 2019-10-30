@@ -13,7 +13,7 @@ JavaScript role in Node:
 
 Libuv is a bunch of pre-written C++ code, technically built separately from Node. It links up effectively between C++ code written in Node with any computer internal feature.
 
-`JS » Node » Computer feature (e.g. network, file system)`
+`JS » Node » Libuv » Computer feature (e.g. network, file system)`
 
 <br />
 
