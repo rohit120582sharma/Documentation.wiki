@@ -39,8 +39,8 @@ function onOutBoundHandler(request, response) {
 const server = http.createServer();
 server.on('request', onInBoundHandler);
 server.on('clientError', onOutBoundHandler);
-server.listen(port, function(){
-	console.log(`Server running on port ${port}`);
+server.listen(port, function() {
+    console.log(`Server running on port ${port}`);
 });
 ```
 
