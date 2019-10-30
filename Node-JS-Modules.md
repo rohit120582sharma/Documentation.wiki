@@ -2,13 +2,11 @@ Module in *Node.js* is a simple or complex functionality organised in single or 
 
 Each module in Node.js has its own context, so it cannot interfere with other modules or pollute global scope. Also, each module can be placed in a separate *.js* file under a separate folder.
 
-We can access the `global` object in node using the *global* keyword. The global object exposes a variety of useful properties about the environment. Also this is the place where properties as `process`, `console`, `setImmediate()` and `clearTimeout()` are located.
-
-<br />
+We can access the `global` object in node using the **global** keyword. The global object exposes a variety of useful properties about the environment. Also this is the place where properties as `process`, `console`, `setImmediate()` and `clearTimeout()` are located.
 
 
 
-### Module Types
+**Module Types**
 * **Core Module:** Node.js is a light weight framework. These modules include bare minimum functionalities of Node.js. These core modules are compiled into its binary distribution and load automatically when Node.js process starts. However, you need to import the core module first in order to use it in your application.
 * **Local Module:** These are modules created locally in your Node.js application. These modules include different functionalities of your application in separate files and folders. You can also package it and distribute it via *NPM*, so that Node.js community can use it.
 
@@ -16,7 +14,11 @@ We can access the `global` object in node using the *global* keyword. The global
 
 
 
-### Import Module
+
+
+
+
+## Import Module
 To use any modules in your application, you need to load it using `require()` function. However, you need to specify the path of JavaScript file of the module.
 
 The `module.exports` object in every module is what the `require()` function returns when we require that module.
@@ -38,7 +40,11 @@ var greetModule = require('./greet');
 
 
 
-### Export Module
+
+
+
+
+## Export Module
 The *`module.exports`* or *`exports`* is a special object which is returned in every JS file in the Node.js application by default.
 
 The *`module`* is a variable that represents current module and the *`exports`* variable inside each module is just a reference to *`module.exports`* which manages the exported properties.
