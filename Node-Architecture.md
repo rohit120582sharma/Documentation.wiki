@@ -8,6 +8,10 @@ Before discussing *"Single Threaded Event Loop"* architecture, first we will go 
 
 
 
+
+
+
+
 ## Traditional Web Application Processing Model
 Any web application developed without Node JS, typically follows *“Multi-Threaded Request-Response”* model. Simply we can call this model as *Request/Response* model.
 
@@ -30,6 +34,10 @@ This model uses *HTTP* protocol. As HTTP is a stateless protocol, this *Request/
 This model creates one *Thread* per *Client* request. If more clients requests require *Blocking IO Operations*, then almost all threads are busy in preparing their responses. Then remaining clients requests should wait for longer time.
 
 <br />
+
+
+
+
 
 
 
