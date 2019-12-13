@@ -7,7 +7,7 @@ Functional programming favors:
 * Pure functions instead of shared state & side effects
 * Immutability over mutable data
 * Function composition over imperative flow control
-* Declarative rather than imper
+* Declarative rather than imperative
 
 <br />
 
