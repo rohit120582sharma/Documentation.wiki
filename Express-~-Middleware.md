@@ -69,9 +69,20 @@ app.use(function(req, res) {
 
 
 ## Router-level middleware
+Routing is mapping different requests to different request handlers. In other word, it is a way to map requests to specific handlers depending on their URL and HTTP verb.
+
+A router is an isolated instance of middleware and routes. Routers can be thought of as **mini applications** only capable of performing middleware and routing. Every express application has a built-in app router.
+
+Routers can be used to split your application into many smaller applications that you can later put together.
+
 Router-level middleware works in the same way as application-level middleware, except it is bound to an instance of `express.Router()`.
 
 In order to make the router work, the Router's instance needs to be registered with root router in this case `app`.
+
+<div align='center'>
+<br>
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/router_in_express.png">
+</div>
 
 > ### index.js
 ```javascript
