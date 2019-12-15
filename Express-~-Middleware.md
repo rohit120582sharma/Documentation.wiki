@@ -1,57 +1,205 @@
-In Request-Response model, web servers listen for requests, parse those requests, and send responses. The Node runtime will get these requests first and turn them from raw bytes into two JavaScript objects that you can handle: one object for the `request (req)` and one object for the `response (res)`.
+In request-response model, web servers listen for requests, parse those requests, and send responses. The Node runtime will get these requests first and turn them from raw bytes into two JavaScript objects that you can handle: one object for the **request (req)** and one object for the **response (res)**.
 
-These two objects will be sent to a JavaScript function that you’ll write. You’ll parse `req` to see what the user wants and manipulate `res` to prepare your response.
+Express middleware are functions that execute during the lifecycle of a request to the Express server. Each middleware has access to the **request** object, **response** object, and the **next** function which points to the next middleware. Since the request and response object available, middleware is able to change these objects, run any code, pass control to next middleware function, or even end the request/response cycle.
 
-In Node, these two objects are passed through just one function. But in Express, these objects are passed through an array of functions, called the **middleware stack**. So rather than one monolithic request handler function, you call several request handler functions in a sequence that each deal with a small chunk of the work. These smaller request handler functions are called **middleware functions**, or **middleware**.
+In Node, these two objects are passed through just one function. But in Express, these objects are passed through an array of functions, called the **middleware stack**.
 
 Middleware can handle tasks from logging requests to sending static files to setting HTTP headers.
 
-When finished with one middleware, calls `next()` to defer to the next middleware in the chain.
+Middleware functions can perform the following tasks:
+* Execute any code
+* Make changes to the request and the response objects
+* End the request-response cycle
+* Call the next middleware function in the stack
 
-Eventually, one of these functions in the stack must call `res.end`, which will end the request.
-
-When your app is in error mode, all regular middleware is ignored and Express will execute only error-handling middleware functions. To enter error mode, simply call next with an argument `next(new Error('Something bad happened!'))`.
-
-To set up middleware, we use the `app.use()` method. The method `app.use()` has one optional string parameter path and one mandatory function parameter callback.
+**Note:** if the current middleware function does not end the request-response cycle, it must call `next()` to pass control to the next middleware function. Otherwise, the request will be left hanging.
 
 <div align='center'>
 <br>
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/middleware_chain_in_express.png">
 </div>
 
-```JavaScript
-var express = require('express');
-var morgan = require('morgan');
-var favicon = require('serve-favicon');
+***
+<br />
 
+
+
+
+
+
+
+## Application-level middleware
+Bind application-level middleware to an instance of the `app` object by using the `app.use()` and `app.METHOD() » app.get()` functions, where METHOD is the HTTP method of the request that the middleware function handles (such as GET, PUT, or POST) in lowercase.
+
+To skip the rest of the middleware functions from a router middleware stack, call `next('route')` to pass control to the next route.
+
+**Note:** `next('route')` will work only in middleware functions that were loaded by using the `app.METHOD()` or `router.METHOD()` functions.
+
+```javascript
+const express = require('express');
+const app = express();
+
+// common middleare
+app.use(function(req, res, next) {
+    console.log('Time:', Date.now());
+    next();
+});
+
+// method based middleware
+app.get('/', function(req, res, next) {
+    res.send('ROOT');
+});
+app.get('/user/:id', function(req, res, next) {
+    res.send('USER');
+});
+
+// 404 handler middleware
+app.use(function(req, res) {
+    res.status(404).send('File not found!');
+});
+```
+
+***
+<br />
+
+
+
+
+
+
+
+## Router-level middleware
+Router-level middleware works in the same way as application-level middleware, except it is bound to an instance of `express.Router()`.
+
+In order to make the router work, the Router's instance needs to be registered with root router in this case `app`.
+
+> ### index.js
+```javascript
+const birdsRouter = require('./birds');
+app.use('/api/birds', birdsRouter);
+```
+
+> ### birds.js
+```javascript
+const express = require('express');
+const router = express.Router();
+
+/**
+ * A middleware function with no mount path.
+ * This code is executed for every request to the router
+ */
+router.use(function(req, res, next){
+    console.log('Time:', Date.now());
+    next();
+});
+
+/**
+ * A middleware sub-stack that handles GET requests to the "/api/birds" and "/api/birds/about" path
+ */
+router.get('/', function (req, res, next) {
+    res.send('BIRDS ROOT');
+});
+router.get('/about', function (req, res, next) {
+    res.send('BIRDS ABOUT');
+});
+
+/**
+ * A middleware sub-stack that handles GET/POST/DELETE requests to the "/api/birds:bird_id" path
+ */
+router.route('/birds/:bird_id')
+    .all(function(req, res, next) {
+        // runs for all HTTP verbs first
+        next();
+    })
+    .get(function(req, res) {
+        res.json(req.bird);
+    })
+    .post(function(req, res) {
+        // create a new resource
+    })
+    .delete(function(req, res) {
+        // delete the resource
+    });
+
+module.exports = router;
+```
+
+***
+<br />
+
+
+
+
+
+
+
+## Error-handling middleware
+When your app is in error mode, all regular middleware is ignored and Express will execute only error-handling middleware functions.
+
+Define error-handling middleware functions in the same way as other middleware functions, except error-handling functions have four arguments instead of three: `(err, req, res, next)`.
+
+To enter error mode, simply call next with an argument `next(new Error('Something bad happened!'))`.
+
+```javascript
+app.get('/', function(req, res, next) {
+    next(new Error('Something bad happened!'));
+});
+app.use(function(err, req, res, next) {
+    console.log(err);
+    res.status(500).send('Internal server error.');
+});
+```
+
+***
+<br />
+
+
+
+
+
+
+
+## Built-in middleware
+```javascript
+var path = require('path');
+var express = require('express');
 var app = express();
 
-/* Logger middleware : logs all incoming requests */
-app.use(morgan('short'));
-
-/* favicon middleware : serve favicon */
-app.use(favicon(path.join(__dirname, 'public/favicon.ico')));
-
-/* Static files server middleware : serve static files */
+// static files server middleware : serve static files
 app.use('/assets', express.static(path.join(__dirname, 'public/assets')));
 
-/* root middleware : serve static files */
-app.use('/', (req, res, next)=>{
-	res.status(200);
-	res.setHeader('Content-Type', 'text/plain');
-	res.end(`Hello, world!`);
-});
+// parses incoming requests with URL-encoded payloads
+app.use(express.urlencoded({ extended: true }));
 
-/* 404 handler middleware */
-app.use(function(req, res) {
-	res.status(404).send('File not found!');
-});
-
-/* error handler middleware */
-app.use((err, req, res, next)=>{
-	res.status(500).send('Internal server error.');
-});
-
-app.listen(3000);
+// parses incoming requests with JSON payloads
+app.use(express.json());
 ```
+
+***
+<br />
+
+
+
+
+
+
+
+## Third-party middleware
+Use third-party middleware to add functionality to Express apps.
+
+Install the Node.js module for the required functionality, then load it in your app at the application level or at the router level.
+
+```javascript
+var express = require('express');
+var app = express();
+var morgan = require('morgan');
+var cookieParser = require('cookie-parser');
+
+// logger middleware : logs all incoming requests
+app.use(morgan('short'));
+
+// load the cookie-parsing middleware
+app.use(cookieParser());
+```
+
 
