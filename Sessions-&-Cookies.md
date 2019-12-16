@@ -1,4 +1,4 @@
-HTTP is stateless; in order to associate a request to any other request, you need a way to store user data between HTTP requests. Cookies, URL parameters and Sessions solve this problem.
+HTTP is stateless. In order to associate a request to any other request, you need a way to store user data between HTTP requests. Cookies, URL parameters and Sessions solve this problem.
 <br />
 <br />
 
@@ -21,13 +21,13 @@ We can use [cookie-parser](https://www.npmjs.com/package/cookie-parser) middlewa
 
 
 ### Install
-```Console
+```bash
 $ npm install cookie-parser
 ```
 
 
 ### Setup
-```JavaScript
+```javascript
 const express = require('express');
 const cookieParser = require('cookie-parser');
 
@@ -36,32 +36,32 @@ app.use(cookieParser());
 ```
 
 
-### Setting, Configuring a Cookie
+### Setting & configuring a Cookie
 The `res.clearCookie` and `res.cookie` methods are from Express.js. They are not parsing behaviors, which is why they are not in **cookie-parser** module.
 
 When you set a cookie with the `HttpOnly` flag, it informs the browser that this special cookie should only be accessed by the server. Any try to access the cookie from client side script is strictly forbidden.
 
-```JavaScript
+```javascript
 app.get('/', (req,res) => {
-	// read cookies
-	console.log(req.cookies);
+    // read cookies
+    console.log(req.cookies);
 
-	let options = {
-		maxAge: 1000 * 60 * 15, // would expire after 15 minutes
-		httpOnly: true, // The cookie only accessible by the web server
-		signed: true // Indicates if the cookie should be signed
-	}
+    let options = {
+        maxAge: 1000 * 60 * 15, // would expire after 15 minutes
+        httpOnly: true, // The cookie only accessible by the web server
+        signed: true // Indicates if the cookie should be signed
+    }
 
-	// Set cookie
-	res.cookie('cookieName', 'cookieValue', options); // options is optional
-	res.send('');
+    // Set cookie
+    res.cookie('cookieName', 'cookieValue', options); // options is optional
+    res.send('');
 });
 ```
 
 
 ### Delete a Cookie
-```JavaScript
-res.clearCookie('cookieName'); // 
+```javascript
+res.clearCookie('cookieName');
 ```
 ***
 <br />
@@ -76,7 +76,7 @@ res.clearCookie('cookieName'); //
 # Sessions
 A session can be defined as a server-side storage of information that is desired to persist throughout the user's interaction with the web site or web application.
 
-It is great for storing senstive data that should survive across requests.
+It is great for storing sensitive data that should survive across requests.
 
 Instead of storing information via cookies in the user's browser, only a unique identifier is stored on the client side.
 
@@ -88,7 +88,7 @@ You can use different storages for saving your sessions on the server. The defau
 
 
 ### Install
-```Console
+```bash
 $ npm install express-session
 $ npm install connect-mongodb-session
 ```
@@ -97,57 +97,57 @@ $ npm install connect-mongodb-session
 ### Setup
 When a user visits the site, it creates a new session for the user and assigns them a cookie. Next time the user comes, the cookie is checked and the session is provided accordingly.
 
-```JavaScript
+```javascript
 const express = require('express');
 const session = require('express-session');
 const MongoDBStore = require('connect-mongodb-session')(session);
 
 const app = express();
 const store = new MongoDBStore(
-	{
-		uri: 'mongodb://localhost:27017/connect_mongodb_session_test',
-		collection: 'mySessions'
-	},
-	function(error) {
-		// Should have gotten an error when it can't connect to MongoDB
-	}
+    {
+        uri: 'mongodb://localhost:27017/connect_mongodb_session_test',
+        collection: 'mySessions'
+    },
+    function(error) {
+        // Should have gotten an error when it can't connect to MongoDB
+    }
 );
 
 app.use(session({
-	secret: 'keyboard cat',
-	resave: false,
-	saveUninitialized: false,
-	store: store,
-	cookie: { }
-}))
+    secret: 'keyboard cat',
+    resave: false,
+    saveUninitialized: false,
+    store: store,
+    cookie: { }
+}));
 ```
 
 
-### Setting, Configuring a Session
+### Setting & configuring a Session
 To store or access session data, simply use the request property `req.session`, which is (generally) serialized as JSON by the store, so nested objects are typically fine.
 
-```JavaScript
+```javascript
 app.get('/', function(req, res, next) {
-	if (req.session.views) {
-		req.session.views++;
-		res.setHeader('Content-Type', 'text/html');
-		res.write('<p>views: ' + req.session.views + '</p>');
-		res.end()
-	} else {
-		req.session.views = 1;
-		res.end('welcome to the session demo. refresh!');
-	}
-})
+    if (req.session.views) {
+        req.session.views++;
+        res.setHeader('Content-Type', 'text/html');
+        res.write('<p>views: ' + req.session.views + '</p>');
+        res.end()
+    } else {
+        req.session.views = 1;
+        res.end('welcome to the session demo. refresh!');
+    }
+});
 ```
 
 
 ### Delete a Session
-```JavaScript
+```javascript
 req.session.destroy((err) => {
-	// cannot access session here
-	console.log(err);
-	res.redirect('/');
-})
+    // cannot access session here
+    console.log(err);
+    res.redirect('/');
+});
 ```
 ***
 <br />
