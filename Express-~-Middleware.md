@@ -31,6 +31,8 @@ Middleware functions can perform the following tasks:
 ## Application-level middleware
 Bind application-level middleware to an instance of the `app` object by using the `app.use()` and `app.METHOD() » app.get()` functions, where METHOD is the HTTP method of the request that the middleware function handles (such as GET, PUT, or POST) in lowercase.
 
+The path should match exactly, when using HTTP methods, for example `app.get()` or `app.post()` to handle the request.
+
 To skip the rest of the middleware functions from a router middleware stack, call `next('route')` to pass control to the next route.
 
 **Note:** `next('route')` will work only in middleware functions that were loaded by using the `app.METHOD()` or `router.METHOD()` functions.
