@@ -179,10 +179,16 @@ var app = express();
 // static files server middleware : serve static files
 app.use('/assets', express.static(path.join(__dirname, 'public/assets')));
 
-// parses incoming requests with URL-encoded payloads
+/**
+ * parses incoming requests where Content-Type is application/x-www-form-urlencoded
+ * <req.body> is populated with the parsed data
+ */
 app.use(express.urlencoded({ extended: true }));
 
-// parses incoming requests with JSON payloads
+/**
+ * parses incoming requests where Content-Type is application/json
+ * <req.body> is populated with the parsed data
+ */
 app.use(express.json());
 ```
 
