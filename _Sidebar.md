@@ -257,8 +257,9 @@
         * [Env Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Environment-Configuration)
         * [Middleware](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Middleware)
         * [Templating](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Templating)
-        * [Sessions & Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Sessions-&-Cookies)
         * [Authentication & Authorization](https://github.com/rohit120582sharma/Documentation/wiki/Authentication-&-Authorization)
+            * [JWT](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-JWT)
+        * [Sessions & Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Sessions-&-Cookies)
 
 
 # DBMS
