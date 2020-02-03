@@ -50,11 +50,19 @@ We can use Node Platform to develop the following kind of applications:
 Node.js Platform has a CLI (Command Line Interface) to run basic commands and also script files. When we install Node, by default we will get this component.
 
 There are two modes to use the Node command:
-* **REPL**: Node comes with virtual environment called REPL (aka Node shell) which stands for *Read-Eval-Print-Loop*. REPL can be started by simply running following command on shell.
+* **REPL**:
+    * Node comes with virtual environment called REPL (aka Node shell) which stands for **Read-Eval-Print-Loop**. REPL can be started by simply running following command on shell.
+    * The common way of starting the Node.js REPL is invoking the `node` command with no arguments.
+    * The Node.js REPL also loads all the standard libraries in the global context
+    * There are some special commands that you can send to the REPL. These commands start with a dot:
+        * The `.exit` command finishes the REPL session
+        * The `.editor` command is quite useful to type multi-line content
+        * The `.help` command gives a list with the available commands
     ```shell
     $ node
     ```
-* **Execute Script**: To start a REPL with no arguments, and to execute a script by using a single file path argument.
+* **Execute Script**:
+    * Execute a script by using a single file path argument.
     ```shell
     $ node filename.js
     ```
