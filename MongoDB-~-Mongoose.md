@@ -11,7 +11,7 @@ The core concepts are that we work with **schemas** and **models** where we defi
 
 
 ## Getting Started
-1. First start the MongoDB server on a local machine
+1. First start the [MongoDB server](https://github.com/rohit120582sharma/Documentation/wiki/MongoDB#start-mongodb-server) on a local machine
 
 2. Next install Mongoose library
 
