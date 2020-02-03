@@ -22,8 +22,8 @@ Some other characteristics:
 * It is the cross-platform environment and can run on OS X, Windows, Linux, and IBM etc.
 * It provides an **event-driven** architecture and **non blocking I/O** that is optimised and scalable.
 * It is not for **Multi-Threaded** applications. It follows **Single Thread with Event Loop** architecture.
-* It uses *`npm`* as a package manager to handle dependencies.
-* It uses *`CommonJs`* for its module loader. Using *`require`* we can get access to built in and 3rd party npm modules.
+* It uses **npm** as a package manager to handle dependencies.
+* It uses **CommonJS** for its module loader. Using **require** we can get access to built in and 3rd party npm modules.
 
 <br />
 
