@@ -79,7 +79,7 @@ NPM uses *Semantic Versioning (SemVer)* format for packages versioning.
 
 
 
-### package.json
+### Package.json
 It is a plain JSON(Java Script Object Notation) text file which contains all metadata information about Node project / application.
 
 Every Node.js Package or Module should have this file at root directory to describe its metadata in plain JSON Object format.
