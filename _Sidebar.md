@@ -1,3 +1,43 @@
+## Programming
+#### Algorithms
+* [Big O Notation](https://github.com/rohit120582sharma/Documentation/wiki/Big-O-Notation)
+* Patterns
+    * [Frequency Counters](https://github.com/rohit120582sharma/Documentation/wiki/Frequency-Counters)
+    * [Multiple Pointers](https://github.com/rohit120582sharma/Documentation/wiki/Multiple-Pointers)
+    * [Sliding Window](https://github.com/rohit120582sharma/Documentation/wiki/Sliding-Window)
+    * [Divide and Conquer](https://github.com/rohit120582sharma/Documentation/wiki/Divide-and-Conquer)
+* [Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion)
+    * [Pure Recursion](https://github.com/rohit120582sharma/Documentation/wiki/Recursion#pure-recursion)
+    * Simple Problems
+        * [Power](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#power)
+        * [Factorial](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#factorial)
+        * [Fibonacci](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Simple-Problems#fibonacci)
+    * Advance Problems
+        * [Reverse](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#reverse)
+        * [isPalindrome](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#ispalindrome)
+        * [Flattern](https://github.com/rohit120582sharma/Documentation/wiki/Recursion-Advance-Problems#flattern)
+* [Search Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms)
+    * [Linear Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#linear-search)
+    * [Binary Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#binary-search)
+    * [Naive String Search](https://github.com/rohit120582sharma/Documentation/wiki/Search-Algorithms#naive-string-search)
+* [Sorting Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms)
+    * [Bubble Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#bubble-sort)
+    * [Selection Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#selection-sort)
+    * [Insertion Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#insertion-sort)
+    * [Merge Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#merge-sort)
+    * [Quick Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#quick-sort)
+    * [Radix Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#radix-sort)
+#### Data Structure
+* [Singly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Singly-Linked-Lists)
+* [Doubly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Doubly-Linked-Lists)
+* [Stacks](https://github.com/rohit120582sharma/Documentation/wiki/Stacks)
+* [Queues](https://github.com/rohit120582sharma/Documentation/wiki/Queues)
+* [Trees](https://github.com/rohit120582sharma/Documentation/wiki/Trees)
+
+***
+<br />
+
+
 ## Web Development
 * [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
 * [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
