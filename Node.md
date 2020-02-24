@@ -2,18 +2,15 @@
 
 C++ has many features that let it interact with the OS directly; JavaScript does not! So it has to work with C++ to control these computer features and this combination is known as **Node**.
 
-It is a wrapper around **Google JavaScript V8 engine** which is completely written in C++ Language with built-in modules *`(fs, http, crypto, zip, ...)`* providing rich features through easy-to-use asynchronous APIs.
+**Node.js** has a ton of built-in modules *`(fs, http, crypto, zip, ...)`* providing rich features through easy-to-use asynchronous APIs. These modules trigger Node features that are built-in C++ to use our computer’s internals via **Libuv**.
 
-<br />
+**Node.js** has two major dependencies **Google JavaScript V8 engine** and **Libuv**.
+* **V8** - It is a powerful open-source Javascript engine provided by Google. The actual purpose of this project is to execute the javascript code outside the browser.
+* **Libuv** - The Libuv project is the open-source project written totally in C++(100%). The purpose of this project is to give access to the Node, the operating system file system. It gives us access to networking and also handles some aspects of concurrency as well.
 
-JavaScript role in Node:
-* It saves data and functionality (code)
-* It uses that data by running functionality (code) on it
-* It has a ton of built-in labels that trigger Node features that are built in C++ to use our computer’s internals via **Libuv**.
+    ```JS » Node » Libuv » Computer feature (e.g. network, file system)```
 
-Libuv is a bunch of pre-written C++ code, technically built separately from Node. It links up effectively between C++ code written in Node with any computer internal feature.
-
-`JS » Node » Libuv » Computer feature (e.g. network, file system)`
+**Process.binding()/internalBinding()** is the bridge between the JS side of Node and C++ side of Node which is where the lot of internal work that the Node does for you is actually implemented. Lot of your code is ultimately relies on C++ code. The binding does all the heavy lifting.
 
 <br />
 
