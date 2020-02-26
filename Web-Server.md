@@ -1,6 +1,6 @@
-Servers are the behind-the-scenes of all web application - where the client-side code/data comes from.
+**Servers** are the behind-the-scenes of all web applications - where the client-side code/data comes from. It is a computer connected to the internet - a permanent store of code/data, always-on, ready to receive messages over the internet from users requesting code/data and send it back.
 
-It is a computer connected to the internet - a permanent store of code/data, always on, ready to receive messages over the internet from users requesting code/data and send it back.
+The Web server doesn't provide any functionality beyond simply providing an environment in which the server-side program can execute and pass back the generated responses.
 
 Sending the right data back requires using multiple features of the computer:
 * **Network socket** - receive and send back messages over the internet
@@ -10,8 +10,8 @@ Sending the right data back requires using multiple features of the computer:
 
 Techniques:
 * **Serialize**: translating an object into a format that can be stored or transferred. JSON, XML, CSV, and others are popular ways to serialize the data.
-* **Deserialize**: It is opposite; converting the format back into an object.
-* **Routing**: mapping http requests to content whether actual files that exist on the server or not.
+* **Deserialize**: It is the opposite; converting the format back into an object.
+* **Routing**: mapping HTTP requests to content whether actual files that exist on the server or not.
 
 <br />
 
@@ -52,18 +52,16 @@ server.listen(port, function() {
 
 
 
-# REST APIs
+# REST API
 At a high level, APIs are ways for one piece of code to talk to another piece of code.
 
-REST APIs stands for `Representational State Transfer` APIs and it is resource based where computers(client-server code) communicate over a network and usually over the internet using `HTTP` or over another protocol like `FTP`.
+REST API stands for **Representational State Transfer** APIs and it is resource-based where computers(client-server code) communicate over a network and usually over the internet using **HTTP** or over another protocol like `FTP`.
 
-An API in the context of Express is a web service that accepts requests and returns structured data (JSON in many cases). The fundamentals of an Express API are pretty straightforward: take a request, parse it, and respond with a JSON object and an HTTP status code. You’ll use middleware and route to take requests and parse them, and you’ll use Express’s conveniences to respond to requests.
+An API in the context of **Express** is a web service that accepts requests and returns structured data (JSON in many cases). The fundamentals of an Express API are pretty straightforward: take a request, parse it, and respond with a JSON object and an HTTP status code. You’ll use middleware and route to take requests and parse them, and you’ll use Express’s conveniences to respond to requests.
 
 There’s a common application pattern: create, read, update, and delete. It’s shortened to **CRUD**.
 
-HTTP methods or HTTP verbs tell a server to take appropriate action on the resources.
-
-HTTP methods and how they relate to common application actions.
+HTTP methods or HTTP verbs tell a server to take appropriate action on the resources. HTTP methods and how they relate to common application actions.
 * **`GET`** typically corresponds to reading resources.
 * **`POST`** typically corresponds to creating resources
 * **`PUT/PATCH`** typically corresponds to changing resources
