@@ -1,5 +1,5 @@
 ### Servers
-Servers are the behind-the-scenes of all web applications - where the client-side code/data comes from. It is a **computer** connected to the **internet** - a permanent store of code/data.
+The servers are the behind-the-scenes of all web applications - where the client-side code/data comes from. It is a **computer** connected to the **internet** - a permanent store of code/data.
 
 ### Web server
 The Web server is a **program** to serve the files uses HTTP in response to the requests that form web pages. It is always-on, ready to receive messages over the internet from users requesting code/data and send it back. It doesn't provide any functionality beyond simply providing an environment in which the server-side program can execute and pass back the generated responses.
