@@ -2,6 +2,8 @@
 
 The Web server doesn't provide any functionality beyond simply providing an environment in which the server-side program can execute and pass back the generated responses.
 
+**Examples: Apache, Apache Tomcat, Microsoft's IIS (Internet Information Server), Nginx, Google Web Server**
+
 Sending the right data back requires using multiple features of the computer:
 * **Network socket** - receive and send back messages over the internet
 * **Filesystem** - that’s where the html/css/javascript code is stored in files
