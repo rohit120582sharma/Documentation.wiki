@@ -17,6 +17,9 @@ Techniques:
 * **Deserialize**: It is the opposite; converting the format back into an object.
 * **Routing**: mapping HTTP requests to content whether actual files that exist on the server or not.
 
+### Application server
+The application server is a **server program** that provides the business logic for the application. Most application servers have web server as integral part thus capable of doing whatever a web server can. It provides services like security, DI (Dependency Injection), transaction, concurrency, etc.
+
 <br />
 
 ```javascript
