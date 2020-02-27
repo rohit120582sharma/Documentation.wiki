@@ -50,9 +50,10 @@ A software or hardware service acting as a middle person between clients and ser
 #### Reverse Proxy
 A reverse proxy is mainly used by server admins to achieve load balancing and high availability. In this case, the client doesn't know which server it is connecting to.
 * Benefits
+    * Single entry URL
+    * Backend Routing
     * Load Balancing
     * Caching
-    * Backend Routing
     * Logging
 
 #### Cache
