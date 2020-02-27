@@ -37,7 +37,7 @@ The application is transporting information from the user to a server and back -
 A computer on the internet running some form of data storage and sharing application, most commonly a web server application.
 
 #### Proxy
-A software or hardware service acting as a middle person between clients and servers. Proxies are often used when the IP address of a server needs to be hidden or when a server or client sits behind some sort of network barrier like a firewall.
+A software or hardware service acting as a middle person between clients and servers. Proxies are often used when the IP address of a client needs to be hidden or when a server or client sits behind some sort of network barrier like a firewall.
 
 #### Cache
 A method for storing data on the client or the server to speed up performance. Web servers can instruct clients to cache files, clear cached files, or update specific cached files. All this is done through instructions passed in a cache header.
