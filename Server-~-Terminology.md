@@ -15,6 +15,9 @@ Specific port numbers are commonly reserved to identify specific services, so th
 
 By default, HTTP uses port 80 and HTTPS uses port 443.
 
+#### Firewall
+A network security device that monitors incoming and outgoing network traffic and decides whether to allow or block specific traffic based on a defined set of security rules.
+
 <br />
 
 
@@ -37,17 +40,22 @@ The application is transporting information from the user to a server and back -
 A computer on the internet running some form of data storage and sharing application, most commonly a web server application.
 
 #### Proxy
-A software or hardware service acting as a middle person between clients and servers. Proxies are often used when the IP address of a client needs to be hidden or when a server or client sits behind some sort of network barrier like a firewall.
+A software or hardware service acting as a middle person between clients and servers. Proxies are often used by the client where the server doesn't know which client is connecting to it. So the IP address of a client needs to be hidden.
 * Benefits
     * Anonymity
     * Caching
     * Blocking unwanted sites
     * GeoFencing
 
+#### Reverse Proxy
+A reverse proxy is mainly used by server admins to achieve load balancing and high availability. In this case, the client doesn't know which server it is connecting to.
+* Benefits
+    * Load Balancing
+    * Caching
+    * Backend Routing
+    * Logging
+
 #### Cache
 A method for storing data on the client or the server to speed up performance. Web servers can instruct clients to cache files, clear cached files, or update specific cached files. All this is done through instructions passed in a cache header.
-
-#### Firewall
-A network security device that monitors incoming and outgoing network traffic and decides whether to allow or block specific traffic based on a defined set of security rules.
 
 
