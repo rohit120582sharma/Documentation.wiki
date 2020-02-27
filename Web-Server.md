@@ -2,9 +2,15 @@
 The servers are the behind-the-scenes of all web applications - where the client-side code/data comes from. It is a **computer** connected to the **internet** - a permanent store of code/data.
 
 ### Web server
-The Web server is a **program** to serve the files uses HTTP in response to the requests that form web pages. It is always-on, ready to receive messages over the internet from users requesting code/data and send it back. It doesn't provide any functionality beyond simply providing an environment in which the server-side program can execute and pass back the generated responses.
+Technically, a web server is a **program** or a **daemon** (a service running in the background) which accepts HTTP requests on some port (by default, 80), and replies with HTTP response. It is always-on, ready to receive messages over the internet from users requesting code/data and send it back.
 
-**Examples: Apache, Apache Tomcat, Microsoft's IIS (Internet Information Server), Nginx, Google Web Server**
+Serving just HTML (along with images, JS, CSS) is serving static content. That is, content that does not change from one user/condition to another. In an Internet dominated by dynamic web applications like social networking services, online shopping, banking portals and others, non-static (dynamic) content is generated on the fly and served.
+
+The web server does this by handing the requests to an application handler (like PHP, Ruby, Pythin, NodeJS, ASP.net) that will do the necessary processing and hands the web server the final content that will be served to the client.
+
+It doesn't provide any functionality beyond simply providing an environment in which the server-side program can execute and pass back the generated responses.
+
+A lot of web servers are available in the market today like **Apache, Apache Tomcat, Microsoft's IIS (Internet Information Server), Nginx, Google Web Server**, etc.
 
 Sending the right data back requires using multiple features of the computer:
 * **Network socket** - receive and send back messages over the internet
