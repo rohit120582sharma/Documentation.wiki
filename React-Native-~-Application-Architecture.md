@@ -7,8 +7,19 @@ React Native is like React, but it uses native components instead of web compone
 React Native provides a number of built-in components to create views. React Native application does not depend on HTML or CSS and is written in JavaScript, but this JavaScript is compiled to platform-specific Native code using the React Native bridge. It happens all the time, but it is optimised in a way that the application will run smoothly in 60 fps.
 
 We are also using following libraries:
-* [React-Native-Elements](https://react-native-training.github.io/react-native-elements/) library for cross-platform React Native UI Toolkit.
-* [React-Native-Vector-Icons](https://github.com/oblador/react-native-vector-icons) library for vector icons.
+* [React-Native-Cookies](https://www.npmjs.com/package/react-native-cookies) library for managing Cookie
+* [React-Native-Device-Info](https://www.npmjs.com/package/react-native-device-info) library for device information
+* [React-Native-Navigation](https://www.npmjs.com/package/react-native-navigation) library for mobile navigation
+* [React-Native-Global-Props](https://www.npmjs.com/package/react-native-global-props) library to add custom, default props to react-native components
+* [React-Native-ActionSheet](https://www.npmjs.com/package/react-native-actionsheet) library for list of buttons popup from bottom
+* [React-Native-Elements](https://www.npmjs.com/package/react-native-elements) library for cross-platform React Native UI Toolkit
+* [React-Native-Vector-Icons](https://www.npmjs.com/package/react-native-vector-icons) library for vector icons
+* [React-Native-Swipe-List-View](https://www.npmjs.com/package/react-native-swipe-list-view) library is ListView with rows that swipe open and closed
+* [React-Native-Linear-Gradient](https://www.npmjs.com/package/react-native-linear-gradient) library for gradient background
+* [React-Native-Picker-Select](https://www.npmjs.com/package/react-native-picker-select) library which emulates the native <select> interfaces for iOS and Android
+* [React-Native-Popup-Menu](https://www.npmjs.com/package/react-native-popup-menu) library for popup menu component
+* [React-Native-Splash-Screen](https://www.npmjs.com/package/react-native-splash-screen) library to hide and show the splash screen programatically
+* [React-Native-Languages](https://www.npmjs.com/package/react-native-languages) library to translate your app
 
 ***
 <br />
