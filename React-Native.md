@@ -1,35 +1,23 @@
-# Introduction
 Building a mobile app for iOS and Android can be challenging, because of different programming languages these platforms use. And after you build two different versions of your app you will have to keep them in sync when you add new features.
 
-If you want to build only one version of you app in one programming language which would work on both platforms. That’s when **`React Native`** comes into play.
+So in-sort, you have to manage two of everything: development teams, languages, codebases, feature sets, release schedules etc.
 
-It's a framework based on **`React`** library developed by Facebook for building Native mobile apps in **`JavaScript`**. React introduced some amazing concepts to build UI, and these concepts can be applied not only to web browser, but also to mobile. They include better state management techniques, a unidirectional data flow in applications, component-based UI construction, and much more.
+**React Native** is a platform developed by Facebook for solving this problem and enables you to have:
+* Fully native apps (not WebView / PWA)
+* One development team
+* One language
+* One codebase
+* Fully extensible (Should be anything that is possible without using React Native)
 
-React Native application does not depend on HTML or CSS and is written in JavaScript, but this JavaScript is compiled to platform-specific **`Native code`** using the **`React Native bridge`**. It happens all the time, but it's optimised in a way that the application will run smoothly in 60 fps, so its performance is much better than so-called hybrid apps. These apps are written in JavaScript, HTML, and CSS and are executed in **`WebView`** (a browser embedded inside an app).
+**React Native** is a framework based on **React** (a front-end library also developed by Facebook) for building native mobile apps in **JavaScript**. React introduced some amazing concepts to build UI, and these concepts can be applied not only to web browser, but also to mobile. They include better state management techniques, a unidirectional data flow in applications, component-based UI construction, and much more.
 
-In terms of lay-outing your application, **`layout engines`** for iOS and Android Native apps are different. React Native unites it under one way to layout your application using a modern web technique called **`flexbox`**.
+**React Native** is not like other mobile frameworks such as **Ionic** / **Cordova** which generate hybrid application. A **hybrid app** is a combination of native application and web application. **Ionic** / **Cordova**, they use HTML & CSS to build the UI and a **WebView** component to render it. That means, they create a mobile application which runs a web application inside and behaves like a native application.
 
-React Native currently supports iOS and Android and there are plans to expand to other platforms.
+Whereas **React Native** doesn’t create a hybrid app, and even doesn’t depend on HTML & CSS. It is written in JavaScript only. So it creates a mobile app which embeds javascript code and runtime environment. This javascript is executed at the runtime on end-user device and compiled to platform-specific **Native code** using the **React Native bridge** to display the UI and respond to user interaction. It happens all the time, but it's optimised in a way that the application will run smoothly in 60 fps, so its performance is much better than so-called hybrid apps. 
 
-### References
-* [https://facebook.github.io/react-native/docs/getting-started.html](https://facebook.github.io/react-native/docs/getting-started.html)
-* [https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/](https://swiftwithjustin.co/2018/06/24/a-swift-developers-react-native-experience/)
+In terms of lay-outing your application, **layout engines** for iOS and Android Native apps are different. React Native unites it under one way to layout your application using a modern web technique called **flexbox**.
 
-##### Mobile features
-* [https://onesignal.com/what-are-push-notifications](https://onesignal.com/what-are-push-notifications)
-* [https://github.com/rebeccahughes/react-native-device-info](https://github.com/rebeccahughes/react-native-device-info)
-
-##### UI
-* [https://github.com/crazycodeboy/react-native-splash-screen](https://github.com/crazycodeboy/react-native-splash-screen)
-* [https://react-native-training.github.io/react-native-elements/](https://react-native-training.github.io/react-native-elements/)
-* [https://github.com/react-native-community/react-native-modal](https://github.com/react-native-community/react-native-modal)
-
-##### Navigation
-* [https://wix.github.io/react-native-navigation](https://wix.github.io/react-native-navigation)
-
-##### Trouble Shooting
-* [https://www.bugsnag.com/](https://www.bugsnag.com/)
-* [https://facebook.github.io/react-native/docs/troubleshooting](https://facebook.github.io/react-native/docs/troubleshooting)
+It currently supports iOS and Android and there are plans to expand to other platforms.
 
 ***
 <br />
@@ -40,21 +28,25 @@ React Native currently supports iOS and Android and there are plans to expand to
 
 
 
-# Architecture
+# How does it work?
+**React Native** deals with two realms, the JavaScript one and the Native one. Both of them are able to share information. They communicate using a **"bridge"**, which is definitely the very heart of the React Native architecture, the part that offers so much flexibility.
+
+The bridge is the concept that provides a way for bidirectional and asynchronous communications between these two universes. What’s important here is that they are completely written in different technologies, but they are able to communicate.
+
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/2b34794bb9c7e5fbfc2e243980f522b5da1d2a9b/images/react_native_architecture.png" />
 </div>
 
 ### Native
-It is the layer that is closest to the device itself. When an event is executed on the `Native` layer--it can be a touch, timer, or network request--basically, any event involving device Native modules. Its data is collected and is sent to the `Bridge` as a serialized message. The `Bridge` passes this message to the `JavaScript` layer.
+It is the layer that is closest to the device itself. When an event is executed on the **Native layer**--it can be a touch, timer, or network request--basically, any event involving device Native modules. Its data is collected and is sent to the **Bridge** as a serialized message. The **Bridge** passes this message to the **JavaScript layer**.
 
 ### Bridge
-The Bridge is the layer that connects `JavaScript` and `Native` modules and is basically a transport layer that transports asynchronous serialized batched response messages from `JavaScript` to `Native` modules.
+The Bridge is the layer that connects **JavaScript** and **Native** modules and is basically a transport layer that transports asynchronous serialized batched response messages across.
 
 ### JavaScript
-The `JavaScript` layer is an event loop. Once the `Bridge` passes `Serialized payload` to `JavaScript`, `Event` is processed and your application logic comes into play.
+The **JavaScript layer** is an event loop. Once the **Bridge** passes serialized payload to **JavaScript**, the event is processed and your application logic comes into play.
 
-If you update the state, triggering your UI to rerender, for example, React Native will batch `Update UI` and send it to the `Bridge`. `Bridge` will pass this `Serialized batched response` to the `Native` layer, which will process all commands that it can distinguish from a serialized batched response and will `Update UI` accordingly.
+If you update the state, triggering your UI to renderer, for example, React Native will batch **Update UI** and send it to the **Bridge**. It will pass this **Serialized batched response** to the **Native layer**, which will process all commands that it can distinguish from a serialized batched response and will update UI accordingly.
 
 ***
 <br />
