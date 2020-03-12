@@ -35,10 +35,10 @@ Expo means you can create React Native apps and deploy them to the app stores us
 > brew install watchman
 > ```
 
-#### Install Global Packages
+#### Install Expo
+> This installs the expo-cli globally. We'll be using this to create a new project.
 > ```
 > sudo npm install -g expo-cli
-> sudo npm install -g react-native-cli
 > ```
 
 ***
@@ -51,19 +51,23 @@ Expo means you can create React Native apps and deploy them to the app stores us
 
 
 # Build Your App
-#### Creating an App
-> This will create a directory called AwesomeProject inside the current working directory. Inside AwesomeProject, this will generate the initial project structure and install all of its dependencies.
+#### Create the project
+> This will create a directory called **my-new-project** inside the current working directory. Inside **my-new-project**, this will generate the initial project structure and install all of its dependencies.
 > ```
-> expo init AwesomeProject
-> cd AwesomeProject
+> expo init my-new-project
 > ```
 
-#### Run your app via Expo
-> This will start a development server for you.
+#### Run the project
 > ```
+> cd my-new-project
 > npm start
 > ```
-> Install the [Expo](https://expo.io/) client app on your iOS or Android phone and connect to the same wireless network as your computer. On Android, use the Expo app to scan the QR code from your terminal to open your project. On iOS, follow on-screen instructions to get a link.
+> Note that you can also use `expo start` or `yarn start` if you have yarn installed.
+
+#### Preview the project
+> Install the **Expo Client** app on your iOS or Android phone and connect to the same wireless network as your computer. This is the native shell Expo provides that lets you get started without having the build the native app yourself. You will also have to create an Expo account if you don't already have one.
+>
+> Scan the QR code printed by `npm start` in your terminal with Expo Client (Android) or Camera (iOS). You may have to wait a minute while your project bundles and loads for the first time.
 
 #### Eject
 > If you need to build IPAs and APKs for publishing to the App Store and/or Play Store, you can either eject and build them yourself using Xcode and Android Studio.
