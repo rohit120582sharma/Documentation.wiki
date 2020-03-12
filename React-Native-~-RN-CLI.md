@@ -4,6 +4,10 @@ If you are already familiar with mobile development, you may want to use the Rea
 
 For getting started, follow the React Native CLI quickstart in the [getting started guide](https://reactnative.dev/docs/getting-started).
 
+Or refer following links for the dev-env setup:
+* [iOS Setup](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
+* [Android Setup](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
+
 ***
 <br />
 
