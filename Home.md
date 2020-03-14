@@ -219,9 +219,8 @@ Welcome to the Documentation wiki!
 * Application Architecture
     * [Basic](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
 * Basic components
-    * UI components
-    * Styling
-    * Components
+    * [Components](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Basic-components#components)
+    * [Styling](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Basic-components#styling)
 * Network Requests
     * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Networking)
     * Adding Network requests
