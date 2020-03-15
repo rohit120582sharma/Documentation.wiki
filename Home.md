@@ -221,12 +221,12 @@ Welcome to the Documentation wiki!
 * Basic components
     * [Components](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Basic-components#components)
     * [Styling](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Basic-components#styling)
-* Network Requests
-    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Networking)
-    * Adding Network requests
 * Navigation
     * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Navigation)
     * [Adding RNN Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-RNN)
+* Network Requests
+    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Networking)
+    * [Making Network requests](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Networking#making-requests)
 * Forms
     * Overview of forms in React Native
     * Forms integration
