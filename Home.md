@@ -226,7 +226,7 @@ Welcome to the Documentation wiki!
     * Adding Network requests
 * Navigation
     * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Navigation)
-    * Adding Navigation
+    * [Adding RNN Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-RNN)
 * Forms
     * Overview of forms in React Native
     * Forms integration
