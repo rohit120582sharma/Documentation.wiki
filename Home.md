@@ -121,7 +121,13 @@ Welcome to the Documentation wiki!
 <br />
 
 
-## React
+
+
+
+
+
+## Front-end Applications
+### React
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
 * [React Internals](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Internals)
 * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React~Bootstrap)
@@ -154,11 +160,10 @@ Welcome to the Documentation wiki!
     * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
     * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
 
-***
 <br />
 
 
-## AngularJS 1.x
+### AngularJS 1.x
 * [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Bootstrapping-an-app)
 * [Project Structure & Style Guides](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
 * [MVC](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x#mvc)
@@ -172,8 +177,10 @@ Welcome to the Documentation wiki!
 #### External Resources
 * [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
 
+<br />
 
-## Angular
+
+### Angular
 * [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Bootstrapping-an-app)
 * [Packages](https://github.com/rohit120582sharma/Documentation/wiki/Angular--~-Packages)
 * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/Angular-~-Module)
@@ -216,6 +223,7 @@ Welcome to the Documentation wiki!
     * [Getting started with Expo](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Expo)
     * [Getting started with plain RN](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-RN-CLI)
     * [Adding a linter](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linting)
+    * [Fine Tune](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune)
 * Application Architecture
     * [Basic](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Application-Architecture)
 * Basic components
@@ -228,18 +236,11 @@ Welcome to the Documentation wiki!
     * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Networking)
     * [Making Network requests](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Networking#making-requests)
 * Forms
-    * Overview of forms in React Native
-    * Forms integration
+    * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Forms)
 * Testing
-    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React~Testing)
 * Performance
-* Bootstrap
-    * [RN-CLI - iOS](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-iOS-Setup)
-    * [RN-CLI - Android](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Android-Setup)
-    * Fine Tune
-        * [.gitignore](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune#gitignore)
-        * [packageName](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Fine-Tune#application)
-* [Linking Libraries](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-Libraries)
+* Linking Libraries
+    * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-Libraries)
     * [Custom Fonts](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Custom-fonts)
     * [Vector Icons](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Vector-Icons)
     * [React Native Navigation](https://github.com/rohit120582sharma/Documentation/wiki/React-Native-~-Linking-React-Native-Navigation)
@@ -280,46 +281,64 @@ Welcome to the Documentation wiki!
 
 
 ## Backend
-* Server
-    * Web Server
-        * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Web-Server)
-        * [Terminology](https://github.com/rohit120582sharma/Documentation/wiki/Server-~-Terminology)
-        * [HTTP](https://github.com/rohit120582sharma/Documentation/wiki/HTTP)
-    * [Shell command]()
-    * [SSH]()
-    * [Setting up a VPS (Digital Ocean)]()
-    * [Nginx]()
-    * [Create & set up a node application on server]()
-    * [Security]()
-* Node
-    * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Node)
-    * [Features & Advantages](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Features-&-Advantages)
-    * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Architecture)
-    * [Modules](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Modules)
-    * [Events Module](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Events-Module)
-    * [Installing with NVM]()
-    * Express JS
-        * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Express-JS)
-        * [Env Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Environment-Configuration)
-        * [Middleware](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Middleware)
-        * [Templating](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Templating)
-        * [Auth](https://github.com/rohit120582sharma/Documentation/wiki/Authentication-&-Authorization)
-            * [JWT](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-JWT)
-        * [Sessions & Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Sessions-&-Cookies)
-        * [Scaling for performance optimization]()
-    * Publish JavaScript packages on NPM
-    * Node : Command Line Script
+### Server
+* Web Server
+    * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Web-Server)
+    * [Terminology](https://github.com/rohit120582sharma/Documentation/wiki/Server-~-Terminology)
+    * [HTTP](https://github.com/rohit120582sharma/Documentation/wiki/HTTP)
+* [Shell command]()
+* [SSH]()
+* [Setting up a VPS (Digital Ocean)]()
+* [Nginx]()
+* [Create & set up a node application on server]()
+* [Security]()
+
+
+### Node
+* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Node)
+* [Features & Advantages](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Features-&-Advantages)
+* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Architecture)
+* [Modules](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Modules)
+* [Events Module](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Events-Module)
+* [Installing with NVM]()
+* Trouble Shooting
+    * [NPM](https://github.com/rohit120582sharma/Documentation/wiki/Trouble-Shooting-~-NPM)
+* Express JS
+    * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Express-JS)
+    * [Env Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Environment-Configuration)
+    * [Middleware](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Middleware)
+    * [Templating](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Templating)
+    * Authentication & Authorization
+        * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/Authentication-&-Authorization)
+        * [JWT](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-JWT)
+    * [Sessions & Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Sessions-&-Cookies)
+    * [Scaling for performance optimization]()
+* Publish JavaScript packages on NPM
+* Node : Command Line Script
+
+***
+<br />
+
+
+
+
+
 
 
 ## Database
 * [DBMS & Database Designing](https://github.com/rohit120582sharma/Documentation/wiki/DBMS)
-* [MySQL]()
-* [MangoDB](https://github.com/rohit120582sharma/Documentation/wiki/MongoDB)
-* [Mongoose](https://github.com/rohit120582sharma/Documentation/wiki/MongoDB-~-Mongoose)
+
+
+### MySQL
+* [Intro]()
+
+
+### MangoDB
+* [Intro](https://github.com/rohit120582sharma/Documentation/wiki/MongoDB)
+* Mongoose
+    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/MongoDB-~-Mongoose)
     * [Schema & Model](https://github.com/rohit120582sharma/Documentation/wiki/Mongoose-~-Schema)
     * [Document](https://github.com/rohit120582sharma/Documentation/wiki/Mongoose-~-Document)
     * [CRUD Operations](https://github.com/rohit120582sharma/Documentation/wiki/Mongoose-~-CRUD-Operations)
 
-
-## Trouble Shooting
-* [NPM](https://github.com/rohit120582sharma/Documentation/wiki/Trouble-Shooting-~-NPM)
+<br />
