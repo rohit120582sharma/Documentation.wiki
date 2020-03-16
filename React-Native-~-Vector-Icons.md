@@ -1,4 +1,4 @@
-# Installation
+## Installation
 ```Console
 npm install react-native-vector-icons --save
 ```
@@ -16,8 +16,8 @@ npm install react-native-vector-icons --save
 
 
 
-# Linking
-## Automatic
+## Linking
+### Automatic
 
 ```Console
 react-native link react-native-vector-icons
@@ -26,7 +26,7 @@ react-native link react-native-vector-icons
 <br />
 
 
-## iOS Manually
+### iOS Manually
 If you want to use any of the bundled icons, you need to add the icon fonts to your Xcode project. Just follow these steps:
 
 * Add `RNVectorIcons.xcodeproj` to **Libraries**
@@ -43,7 +43,7 @@ If you want to use any of the bundled icons, you need to add the icon fonts to y
 <br />
 
 
-## Android Manually
+### Android Manually
 * Add the following in `android/app/build.gradle`:
 
     This method has the advantage of fonts being copied from this module at build time so that the fonts and JS are always in sync, making upgrades painless.
@@ -86,7 +86,7 @@ If you want to use any of the bundled icons, you need to add the icon fonts to y
 
 
 
-# Component
+## Component
 ### Icon
 You can either use one of the bundled icons above or roll your own custom font.
 
