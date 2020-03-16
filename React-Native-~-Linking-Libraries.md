@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 All the libraries we ship with React Native live on the Libraries folder in the root of the repository. Some of them are pure JavaScript, and you only need to require it. Other libraries also rely on some native code, in that case you'll have to add these files to your app, otherwise the app will throw an error as soon as you try to use the library.
 
 
@@ -22,7 +22,7 @@ All the libraries we ship with React Native live on the Libraries folder in the 
 
 
 
-# Automatic linking
+## Automatic linking
 #### Install a library with native dependencies:
 
 ```Console
@@ -46,7 +46,7 @@ Done! Library with native dependencies should be successfully linked to your iOS
 
 
 
-# Manual linking for iOS
+## Manual linking for iOS
 If the library has native code, there must be a `.xcodeproj` file inside it's folder. Drag this file to your project on Xcode (usually under the `Libraries` group on Xcode);
 
 <div align="center">
