@@ -1,4 +1,4 @@
-# Link Custom Fonts Manually for iOS
+## Link Custom Fonts Manually for iOS
 1. #### Open your project in Xcode and make a fonts folder
 
 <div align="center">
@@ -54,7 +54,7 @@ title: {
 
 
 
-# Link Custom Fonts Manually for Android
+## Link Custom Fonts Manually for Android
 In your `android/app/src/main` folder structure you will create an `assets` folder with the `fonts` folder inside. In the fonts folder you will place your font files here.
 
 Now you can state the fontFamily just as you did for iOS and just rebuild your Android emulator and you should see the custom font/fonts you just added!
@@ -68,7 +68,7 @@ Now you can state the fontFamily just as you did for iOS and just rebuild your A
 
 
 
-# Automatically
+## Automatically
 Now we’ll do the same thing of linking the fonts for both iOS and Android at the same time with `react-native link`.
 
 In your package.json specify where the custom fonts are located
