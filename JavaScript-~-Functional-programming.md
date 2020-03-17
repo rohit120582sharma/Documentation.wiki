@@ -126,6 +126,48 @@ const composeOutput = compose(divideBy5, add3, multiplyBy2)(11);
 
 
 
+### Closure
+Set up persistent permanent memories attached to the functions
+
+When a function is defined, it gets a bond to the surrounding Local Memory (**lexical environment**) of live data in which it has been defined also called **backpack**. In other words, A **closure** is the combination of a function and the scope object (the lexical environment) in which it was created.
+
+This **backpack** of live data that is attached to a function is known as the **closure**
+
+The **backpack** (or **closure**) of live data is attached to a function through a hidden property known as **`[[scope]]`** which persists when the inner function is returned out
+
+So when a function is run, it will first look in its own local memory for any data it needs, but then in its **backpack** before it looks in global memory
+
+**Function decoration** and **Partial Application** are best examples of **Closure**
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/image1.png">
+<br>
+</div>
+
+### Cons
+* Whenever JavaScript executes a function, a **scope** object is created to hold the local variables created within that function. It is initialised with any variables passed in as function parameters. Normally JavaScript's garbage collector would clean up the scope object created for outer-function, but if the returned inner-function maintains a reference back to that the object. Then, the **scope** object will not be garbage-collected until there are no more references to the inner-function that outer-function returned.
+
+### Pros
+* Closures have access to the outer function’s variable even after the outer function returns.
+* Closures are the primary mechanism used to enable **data privacy**. When closures are used for data privacy, the enclosed variables are only in scope within the containing (outer) function.
+
+```JavaScript
+const outer = () => {
+    let counter = 0;
+    const incrementCounter = () => {
+        counter ++;
+    }
+    return incrementCounter
+}
+const newFunction = outer();
+newFunction()
+newFunction()
+```
+
+<br />
+
+
+
 
 
 # this
@@ -142,33 +184,6 @@ The `this` keyword within methods is bound to what is to the left of the call ti
 The `this` property is most misunderstood when used in a borrowing method, a callback function, closure-an inner function, and a method that is assigned to a variable. By setting this value explicitly, these problems can be solved.
 
 The `call`, `apply`, and `bind` methods are function's methods for setting the `this` value explicitly. Use `bind()` when you want that function to later be called with a certain context, useful in events. It returns a new function. Use `call()` or `apply()` when you want to invoke the function immediately, and modify the context.
-
-<br />
-
-
-
-
-
-# Closures
-Each function is a **closure** in JavaScript.
-
-A **closure** consists of the function and the environment in which the function was created. In other words, A **closure** is the combination of a function and the scope object (the lexical environment) in which it was created.
-
-With respect to an inner-function, a closure is an inner-function that has access to the outer (enclosing) function’s variables—scope chain. The closure has access to three scopes from scope chains: own scope(variables defined between its curly brackets), outer-function’s variables, and the global variables.
-
-Scope objects form a chain called the scope chain, similar to the prototype chain used by JavaScript's object system.
-
-### Cons
-* Whenever JavaScript executes a function, a `scope` object is created to hold the local variables created within that function. It is initialised with any variables passed in as function parameters. Normally JavaScript's garbage collector would clean up the `scope` object created for outer-function, but if the returned inner-function maintains a reference back to that `scope` object. Then, the `scope` object will not be garbage-collected until there are no more references to the inner-function that outer-function returned.
-
-### Pros
-* Closures have access to the outer function’s variable even after the outer function returns.
-* Closures are the primary mechanism used to enable data privacy. When closures are used for data privacy, the enclosed variables are only in scope within the containing (outer) function.
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/image1.png">
-<br>
-</div>
 
 <br />
 
