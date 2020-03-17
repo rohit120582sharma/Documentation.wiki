@@ -1,24 +1,29 @@
-# Functional programming
-Functional programming is a programming paradigm, meaning that it is a way of thinking about software construction based on some fundamental, defining principles.
+Functional programming is a programming paradigm to structure your code, meaning that it is a way of thinking about software construction based on some fundamental, defining principles.
 
-Functional programming (often abbreviated FP) is the process of building software by composing pure functions, avoiding shared state, mutable data, and side-effects. Functional programming is declarative rather than imperative, and application state flows through pure functions.
-
-Functional programming favors:
+Functional programming favours:
 * Pure functions instead of shared state & side effects
 * Immutability over mutable data
 * Function composition over imperative flow control
 * Declarative rather than imperative
 
+***
 <br />
 
 
 
 
 
-# First class function
-A function is an object in JavaScript. It is a special object which has some default properties like name, code, and `bind()`, `call()`, `apply()` methods etc.
 
-Everything you can do with other types, you can do with functions. Asign them to variables, pass them around, create them on the fly.
+
+# Techniques
+### First Class Object
+Every function is an object in JavaScript. It is a combination of code-body and object. It is a special object which has some default properties like **name**, and **bind()**, **call()**, **apply()** methods etc.
+
+Everything you can do with other types, you can do with functions:
+* Create them on the fly
+* Assign them to variables and properties of other objects
+* Pass them as arguments into functions
+* Return them as values from functions
 
 <br />
 
