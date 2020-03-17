@@ -29,6 +29,103 @@ Everything you can do with other types, you can do with functions:
 
 
 
+### Higher order functions
+Higher-order functions keep our code dry by generalising the operations
+
+A Higher-Order function is a function that operate on other functions, either by receiving a function as an argument or by returning the function as output
+
+The function we pass in is a **Callback** function. In other words, a function you give to another function, to be run when the other function is finished is called **Callback** function.
+
+For example, `Array.prototype.map`, `Array.prototype.filter` and `Array.prototype.reduce` are some of the built-in Higher-Order functions
+
+```javascript
+/**
+ * Instead of writing same type of operations in `add3` and `multiplyBy2` functions separatly
+ * Generalize the operations into `copyArrayAndManipulate` function and pass in the specific functionality as a function argument
+ * Resemble the `Array.prototype.map` functionality
+ */
+const add3 = input => input + 3;
+const multiplyBy2 = input => input * 2;
+const copyArrayAndManipulate = (array, instructions) => {
+    const output = [];
+    for (let i = 0; i < array.length; i++) {
+        output.push(instructions(array[i]));
+    }
+    return output;
+}
+
+const addResult = copyArrayAndManipulate([1, 2, 3], add3);
+const multiplyResult = copyArrayAndManipulate([1, 2, 3], multiplyBy2);
+```
+
+<br />
+
+
+
+### Reducer
+The reduce() method accepts two parameters:
+* **Reducer function**: It is a function combining logic/code/functionality which is run on each member of the array resulting in a single output value
+* **Value**: It is an initial-value also called **accumulator** (array, string, number)
+
+Every time the reducer function is called on each value in the array, the accumulator keeps the result of previous operation returned from the reducer function, and the currentValue is set to the current value of the array.
+
+```javascript
+/**
+ * Flatten the array
+ */
+var flatten = (arr) => {
+    return arr.reduce((accumulator, item) => {
+        if (Array.isArray(item)) {
+            return accumulator.concat(...flatten(item));
+        }
+        accumulator.push(item);
+        return accumulator;
+    }, []);
+}
+console.log(flatten([1,2, [3, [4,5,[6]]]]));
+```
+
+<br />
+
+
+
+### Function composition
+Function composition is the process of combining two or more functions to produce a new function where each function receives input and hands over its output to the next function.
+
+Chaining with dots relies on JavaScript prototype feature. What if I want to chain functions that just return a regular output e.g. `multiplyBy2`, `add3`, `divideBy5` etc. So we’re combining a function with a value to get a result then combining that result with another function to get another result and so on.
+
+For example, **pipe**, **compose** etc. The pipe goes left-to-right, where compose goes right-to-left.
+
+```JavaScript
+const multiplyBy2 = x => x*2;
+const add3 = x => x+3;
+const divideBy5 = x => x/5;
+
+/**
+ * Pipe
+ */
+const pipe = (array, howToCombine, buildingUp) => {
+    for(let i=0; i<array.length; i++) {
+        buildingUp = howToCombine(buildingUp, array[i]);
+    }
+    return buildingUp;
+}
+const reducer = (input, fn) => fn(input);
+const pipeOutput = pipe([multiplyBy2, add3, divideBy5], reducer, 11);
+
+/**
+ * Compose
+ */
+const compose = (...fns) => (input) => {
+    return fns.reduceRight((accumulator, fn) => fn(accumulator), input);
+}
+const composeOutput = compose(divideBy5, add3, multiplyBy2)(11);
+```
+
+<br />
+
+
+
 
 
 # this
@@ -113,35 +210,6 @@ The curried effect can be achieved by some below ways:
 	var greetRohit = greet.bind(this, 'Hi');
 	greetRohit('Rohit');
 	```
-
-<br />
-
-
-
-
-
-# Function Composition
-Function composition is the process of combining two or more functions to produce a new function. Composing functions together is like snapping together a series of pipes for our data to flow through.
-
-```
-const compose = (...fns) => (val) => fns.reduce((v, f) => f(v), val);
-const fn1 = s => s.toLowerCase();
-const fn2 = s => s.split('').reverse().join('');
-const fn3 = s => `${s}!`;
-
-const resultFun = compose(fn1, fn2, fn3);
-const result = resultFun('Time');
-console.log(result);
-```
-
-<br />
-
-
-
-
-
-# Callback
-A function you give to another function, to be run when the other function is finished.
 
 <br />
 
