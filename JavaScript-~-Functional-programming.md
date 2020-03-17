@@ -300,22 +300,56 @@ console.log(output);
 
 
 
+### Recursion
+Refer currying example
+
+Proper Tail Call (PTC) or Tail Call Optimization (TCO)
+
+```javascript
+/**
+ * Reverse string
+ */
 
 
-# this
-Each time a function is invoked, a new execution context is created which gets the `this` property—a variable with the value of the object that invokes the function where this is used.
+/**
+ * Add number by chain call
+ */
+function curryGenerator(level, instruction) {
+    var counter = 0;
+    var arrArgs = [];
+    function recursion(input) {
+        counter++;
+        arrArgs.push(input);
+        if(counter === level) {
+            return instruction(...arrArgs);
+        }
+        return recursion;
+    }
+    return recursion;
+}
+var curry = curryGenerator(3, add);
+var output = curry(3)(4)(5);
+console.log(output);
+```
 
-The `this` keyword gets automatically defined in the scope of every function and it’s binding happens in three ways — default, implicit and explicit.
+<br />
 
-The `this` keyword used on the global object or within a free function is bound to the window object at call time. Note that in strict mode, this holds the value of `undefined` in global functions and anonymous functions that are not bound to any object.
 
-The `this` keyword used inside a constructor is bound to the object created in the background by JS when you use the `new` keyword to instantiate an object.
 
-The `this` keyword within methods is bound to what is to the left of the call time dot upon invocation of the method.
+### this
+Each time a function is invoked, a new execution context is created which gets the **`this`** property—a variable with the value of the object that invokes the function where this is used.
 
-The `this` property is most misunderstood when used in a borrowing method, a callback function, closure-an inner function, and a method that is assigned to a variable. By setting this value explicitly, these problems can be solved.
+The **this** keyword gets automatically defined in the scope of every function and it’s binding happens in three ways — default, implicit and explicit.
 
-The `call`, `apply`, and `bind` methods are function's methods for setting the `this` value explicitly. Use `bind()` when you want that function to later be called with a certain context, useful in events. It returns a new function. Use `call()` or `apply()` when you want to invoke the function immediately, and modify the context.
+The **this** keyword used on the global object or within a free function is bound to the window object at call time. Note that in strict mode, this holds the value of `undefined` in global functions and anonymous functions that are not bound to any object.
+
+The **this** keyword used inside a constructor is bound to the object created in the background by JS when you use the **new** keyword to instantiate an object.
+
+The **this** keyword within methods is bound to what is to the left of the call time dot upon invocation of the method.
+
+The **this** property is most misunderstood when used in a borrowing method, a callback function, closure-an inner function, and a method that is assigned to a variable. By setting this value explicitly, these problems can be solved.
+
+The 'call', 'apply', and 'bind' methods are function's methods for setting the **this** value explicitly. Use `bind()` when you want that function to later be called with a certain context, useful in events. It returns a new function. Use `call()` or `apply()` when you want to invoke the function immediately, and modify the context.
 
 <br />
 
