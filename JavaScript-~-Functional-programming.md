@@ -168,6 +168,138 @@ newFunction()
 
 
 
+### Function decoration
+A decorator is a function that takes another function and extends the behavior of the later function without explicitly modifying it.
+
+```javascript
+/**
+ * Memoization
+ */
+var worker = {
+    name: 'Rohit',
+    getName(greeting) {
+        console.log('context =', this);
+        return `${greeting} ${this.name}`;
+    }
+};
+function cachingDecorator(fn, context) {
+    let cache = new Map();
+
+    return function(x) {
+        if (cache.has(x)) {
+            return cache.get(x);
+        }
+        let result = fn.call(context, x);
+        cache.set(x, result);
+        return result;
+    }
+}
+var newGetNameFunc = cachingDecorator(worker.getName, worker);
+console.log(newGetNameFunc('Hi'));
+console.log(newGetNameFunc('Hi'));
+
+/**
+ * Debouncing
+ */
+function search() {
+    // Use fetch to make an API call
+}
+function debounce(fn, delay) {
+    let timer;
+    return function() {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+            fn.apply(this, arguments);
+        }, delay);
+    }
+}
+let betterSearchWithDebounce = debounce(search, 300);
+
+/**
+ * Trottling
+ */
+function search() {
+    // Use fetch to make an API call
+}
+function trottling(fn, limit) {
+    let flag = true;
+    return function() {
+        if (flag) {
+            flag = false;
+            fn.apply(this, arguments);
+            setTimeout(() => {
+                flag = true;
+            }, limit);
+        }
+    }
+}
+let betterSearchWithTrottling = trottling(search, 300);
+```
+
+<br />
+
+
+
+### Partial application and currying
+Both are specialisation techniques
+
+Partial application presets some arguments now, receives the rest on the next call
+
+Currying doesn’t presets any arguments, receives each argument one at a time
+
+Currying is a special form of partial application. Currying is a process in which we can transform a function with multiple arguments into a sequence of nesting functions each taking a single argument of function and eventually resolve to a value.
+
+In other words, when a function, instead of taking all arguments at one time, takes the first one and return a new function that takes the second one and returns a new function which takes the third one, and so forth, until all arguments have been fulfilled.
+
+The arguments are kept "alive"(via closure) and all are used in execution when the final function in the currying chain is returned and executed.
+
+Currying doesn’t call a function. It just transforms it.
+
+Why it’s useful ?
+* Currying helps you to avoid passing the same variable again and again.
+* It helps to create a higher order function. It extremely helpful in event handling.
+* Little pieces can be configured and reused with ease.
+
+```javascript
+/**
+ * Partial application
+ */
+const multiply = (a, b) => a * b;
+function prefillFunction(instruction, prefilledValue) {
+    return (liveInput) => {
+        return instruction(liveInput, prefilledValue);
+    }
+}
+const multiplyBy2 = prefillFunction(multiply, 2);
+const result = multiplyBy2(5);
+console.log(result);
+
+
+/**
+ * Currying
+ */
+function add(values) {
+    return values.reduce((acc, item) => (acc + item), 0);
+}
+function curryFun(input, arrArgs=[]) {
+    arrArgs.push(input);
+    function recursion(nextInput) {
+        if(!nextInput) {
+            return add(...arrArgs);
+        }
+        arrArgs.push(nextInput);
+        return recursion;
+    }
+    return recursion;
+}
+var output = curryFun(3)(4)(5)();
+console.log(output);
+```
+
+<br />
+
+
+
 
 
 # this
@@ -184,47 +316,6 @@ The `this` keyword within methods is bound to what is to the left of the call ti
 The `this` property is most misunderstood when used in a borrowing method, a callback function, closure-an inner function, and a method that is assigned to a variable. By setting this value explicitly, these problems can be solved.
 
 The `call`, `apply`, and `bind` methods are function's methods for setting the `this` value explicitly. Use `bind()` when you want that function to later be called with a certain context, useful in events. It returns a new function. Use `call()` or `apply()` when you want to invoke the function immediately, and modify the context.
-
-<br />
-
-
-
-
-
-# Currying
-Currying is a process in functional programming in which we can transform a function with multiple arguments into a sequence of nesting functions each taking a single argument of the function.
-
-In other words, when a function, instead of taking all arguments at one time, takes the first one and return a new function that takes the second one and returns a new function which takes the third one, and so forth, until all arguments have been fulfilled.
-
-The arguments are kept "alive"(via closure) and all are used in execution when the final function in the currying chain is returned and executed.
-
-Currying doesn’t call a function. It just transforms it.
-
-Why it’s useful ?
-* Currying helps you to avoid passing the same variable again and again.
-* It helps to create a higher order function. It extremely helpful in event handling.
-* Little pieces can be configured and reused with ease.
-
-The curried effect can be achieved by some below ways:
-* By Closures
-	```JavaScript
-	function greet(greeting){
-		return function(name){
-			console.log(greeting + ' ' + name);
-		}
-	}
-	var greetRohit = greet('Hi');
-	greetRohit('Rohit');
-	```
-
-* By binding some of the arguments to the first function invoke, so that those values are fixed for the next invocation.
-	```JavaScript
-	function greet(greeting, name){
-		console.log(greeting + ' ' + name);
-	}
-	var greetRohit = greet.bind(this, 'Hi');
-	greetRohit('Rohit');
-	```
 
 <br />
 
