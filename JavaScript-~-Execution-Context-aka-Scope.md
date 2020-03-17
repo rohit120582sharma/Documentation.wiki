@@ -1,0 +1,66 @@
+Whenever any code is run (always by invoking a function) in JavaScript, it is run inside an execution context. In other words, whenever a function is invoked, a new execution context is created.
+
+Every execution context has its own **Scope** defined by **`this`**, **lexical environment**, and **variable environment**.
+
+When an execution context is created, its **lexical environment** and **variable environment** components initially have the same value.
+
+An execution context is created in two phases:
+* **Creation phase**:
+    * JavaScript engine sets up a specific environment before executing the code line by line.
+    * All function arguments and variables are declared with equal to `undefined` value.
+    * All functions are declared with the whole definition.
+    * Process of declaring variables and functions before executing the code line by line is called **Variable Hoisting**.
+    * A reference to an outer lexical environment is created. In other words, the scope chain is created which is used to resolve variables.
+    * Setting of the value of context (**`this`**)
+* **Execution phase**
+    * JavaScript engine executes/runs the code line by line.
+    * Values are assigned to function arguments and variables in the specific environment.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/execution_context.png">
+</div>
+
+<br />
+
+
+
+### Lexical Environment
+A lexical environment exists in programming languages in which where you write something or where something sits physically in the code is important.
+
+The lexical scope of a function is statically defined by the function’s physical placement within the written source code.
+
+A **Lexical Environment** is used to resolve identifiers and it consists of three parts:
+* **Environment-Record**: an object that has all local variables (like function arguments, variables, and functions etc.) as its properties. It is also called **variable environment**.
+* **`this`** property which refers to an object.
+* A reference to the outer lexical environment. The environment’s outer environment is the function’s scope. The outer lexical environment reference will be `null` only at the topmost level.
+
+<br />
+
+
+
+### Variable Environment
+A **Variable Environment** is just the part of a **Lexical Environment** within the execution context. It is used to declare all variables, functions, and arguments defined inside that function.
+
+<br />
+
+
+
+### Execution Stack and Function Invocation
+* Active execution contexts logically form a **Execution stack**.
+* Every time a function is invoked, a new execution context is created for that function and put on top of the **Execution stack**.
+* The browser always executes the execution context that is atop the execution stack, so the top execution context on this stack becomes the running execution context.
+* When the function finishes, it is removed from the top of the stack and control will return to the execution context below.
+* When JavaScript interpreter starts to execute/run a program, it first creates a **Global Execution Context** to execute the code not written inside a function. It is also called **Base Execution Context** which is created before any ECMAScript code is executed.
+
+<br />
+
+
+
+### Scope Chain
+Scope means, where can I access a variable and chain is links of outer environment references. The outer reference is the execution context in which the function was created.
+
+The scope chain of an execution context is the **internal chain of Lexical Environments** that is traversed during identifier resolution.
+
+Nested scopes are handled by chaining environments: each environment points to its outer environment (whose scope surrounds its scope). In order to enable lexical scoping, functions remember the scope (environment) they were defined in.
+
+The scope chain is created when the function is invoked after creating the execution context of that function. It is read-only and exposed as **`[[Scope]]`** by browser.
