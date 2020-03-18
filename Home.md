@@ -2,9 +2,18 @@ Welcome to the Documentation wiki!
 
 [Markdowns](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
+***
+<br />
 
-## Programming
-#### Algorithms
+
+
+
+
+
+
+<h1 align="center">Programming</h1>
+
+### Algorithms
 * [Big O Notation](https://github.com/rohit120582sharma/Documentation/wiki/Big-O-Notation)
 * Patterns
     * [Frequency Counters](https://github.com/rohit120582sharma/Documentation/wiki/Frequency-Counters)
@@ -32,7 +41,12 @@ Welcome to the Documentation wiki!
     * [Merge Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#merge-sort)
     * [Quick Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#quick-sort)
     * [Radix Sort](https://github.com/rohit120582sharma/Documentation/wiki/Sorting-Algorithms#radix-sort)
-#### Data Structure
+
+<br />
+
+
+
+### Data Structure
 * [Singly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Singly-Linked-Lists)
 * [Doubly Linked Lists](https://github.com/rohit120582sharma/Documentation/wiki/Doubly-Linked-Lists)
 * [Stacks](https://github.com/rohit120582sharma/Documentation/wiki/Stacks)
@@ -43,12 +57,22 @@ Welcome to the Documentation wiki!
 <br />
 
 
-## Web Development
+
+
+
+
+
+<h1 align="center">Web Development</h1>
+
+### Overview
 * [Beginner’s Guide](https://github.com/rohit120582sharma/Documentation/wiki/Beginner%E2%80%99s-Guide-to-Web-Development)
 * [Stack of Development Need](https://github.com/rohit120582sharma/Documentation/wiki/Stack-of-Development-Need)
 
+<br />
 
-## Workflow tools
+
+
+### Workflow tools
 #### Git
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Introduction)
 * [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
@@ -67,6 +91,7 @@ Welcome to the Documentation wiki!
 * Advanced
     * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Advanced#git-hooks)
     * [Git prune](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Advanced#garbage-collection)
+
 #### Webpack
 * [Webpack 4](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
 * [Setup Babel 7](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Babel)
@@ -78,6 +103,7 @@ Welcome to the Documentation wiki!
     * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Code-Splitting)
 * [Final](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Final)
 * [Own Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Build-Your-Own)
+
 #### ESLint
 * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/ESLint)
 * [Installation](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#installation)
@@ -90,7 +116,14 @@ Welcome to the Documentation wiki!
 <br />
 
 
-## JavaScript
+
+
+
+
+
+<h1 align="center">Languages</h1>
+
+### JavaScript
 #### Concepts
 * [A Brief overview of Browser](https://github.com/rohit120582sharma/Documentation/wiki/Browser)
 * Environment Overview
@@ -108,6 +141,7 @@ Welcome to the Documentation wiki!
 * [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
 * [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
 * [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
+
 #### ES6 / ES7
 * [Data Types & Structure](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Data-Types-&-Structure)
 * [New Syntax](https://github.com/rohit120582sharma/Documentation/wiki/ES6~Basic)
@@ -116,14 +150,14 @@ Welcome to the Documentation wiki!
 * [Generators](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Generators)
 * [Async and Await](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Async-and-Await)
 * [Proxy API](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Proxy-API)
+
+#### Internals
+* [JavaScript](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Stuff)
+* [React](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Stuff)
+
 #### Libraries
 * [Immutable](https://github.com/immutable-js/immutable-js/wiki/Immutable-as-React-state)
 * [RxJS-Essentials](https://github.com/rohit120582sharma/Documentation/wiki/RxJS-Essentials)
-
-
-## Internals
-* [JavaScript](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Stuff)
-* [React](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Stuff)
 
 ***
 <br />
@@ -134,7 +168,8 @@ Welcome to the Documentation wiki!
 
 
 
-## Front-end Applications
+<h1 align="center">Frontend</h1>
+
 ### React
 * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
 * [React Internals](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Internals)
@@ -171,6 +206,7 @@ Welcome to the Documentation wiki!
 <br />
 
 
+
 ### AngularJS 1.x
 * [Bootstrap an app](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Bootstrapping-an-app)
 * [Project Structure & Style Guides](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-Architecture)
@@ -186,6 +222,7 @@ Welcome to the Documentation wiki!
 * [UI Router](https://github.com/rohit120582sharma/Documentation/wiki/AngularJS-1.x-~-UI-Router)
 
 <br />
+
 
 
 ### Angular
@@ -221,7 +258,8 @@ Welcome to the Documentation wiki!
 
 
 
-## Mobile Applications
+<h1 align="center">Mobile</h1>
+
 ### React Native
 * Introduction
     * [About React Native](https://github.com/rohit120582sharma/Documentation/wiki/React-Native)
@@ -288,7 +326,8 @@ Welcome to the Documentation wiki!
 
 
 
-## Backend
+<h1 align="center">Backend</h1>
+
 ### Server
 * Web Server
     * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Web-Server)
@@ -300,6 +339,9 @@ Welcome to the Documentation wiki!
 * [Nginx]()
 * [Create & set up a node application on server]()
 * [Security]()
+
+<br />
+
 
 
 ### Node
@@ -333,12 +375,16 @@ Welcome to the Documentation wiki!
 
 
 
-## Database
+<h1 align="center">Database</h1>
+
+### Overview
 * [DBMS & Database Designing](https://github.com/rohit120582sharma/Documentation/wiki/DBMS)
+
 
 
 ### MySQL
 * [Intro]()
+
 
 
 ### MangoDB
