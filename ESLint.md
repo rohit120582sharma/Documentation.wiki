@@ -57,6 +57,8 @@ $ ./node_modules/.bin/eslint --init
 # Instead of navigating to `./node_modules/.bin/` you may also use `npx` to run eslint:
 $ npx eslint --init
 ```
+<br />
+
 
 #### Base configuration
 ```json
@@ -79,6 +81,30 @@ $ npx eslint --init
     "rules": {}
 }
 ```
+<br />
+
+
+#### ES6/7 configuration
+ESLint allows you to specify the JavaScript language options you want to support. By default, ESLint expects ECMAScript 5 syntax. You can override that setting to enable support for other ECMAScript versions as well as **JSX** by using parser options.
+
+```json
+{
+    "parser": "babel-eslint",
+    "parserOptions": {
+        "ecmaVersion": 2018,
+        "sourceType": "module",
+        "ecmaFeatures": {
+            "jsx": true,
+            "experimentalObjectRestSpread": true
+        }
+    },
+    "env": {
+        "es6": true
+    }
+}
+```
+<br />
+
 
 #### Configuration for React
 ```json
@@ -97,6 +123,15 @@ $ npx eslint --init
             "version": "detect"
         }
     },
+    "rules": {}
+}
+```
+<br />
+
+
+#### Rules configuration
+```json
+{
     "rules": {
         "no-alert": "error",
         "no-console": ["error", { "allow": ["error", "warn"] }],
@@ -124,6 +159,13 @@ $ npx eslint --init
     }
 }
 ```
+<br />
+
+
+#### ESLint - VSCode Integration
+The ESLint plugin can be installed from the Visual Studio Marketplace, and gives easy integration with Visual Studio Code.
+
+With the plugin set up, rather than having the ESLint as a task that needs to be invoked manually, it runs automatically, displays the results inline with your code, and updates as you type so you get the kind of user experience you’d expect from a spell-checker but with the complexity of your ESLint rules.
 
 ***
 <br />
@@ -148,55 +190,6 @@ To make things a little easier to run, we can also add this command to the scrip
 	"lint": "eslint \"src/**/*.{js,jsx}\" --quiet"
 }
 ```
-
-***
-<br />
-
-
-
-
-
-
-
-## Common ESLint Use Cases
-#### Linting ES6/7 JavaScript
-ESLint allows you to specify the JavaScript language options you want to support. By default, ESLint expects ECMAScript 5 syntax. You can override that setting to enable support for other ECMAScript versions as well as **JSX** by using parser options.
-
-```JSON
-{
-	"env": {
-		"es6": true
-	},
-	"parser": "babel-eslint",
-	"parserOptions": {
-		"sourceType": "module",
-		"ecmaFeatures": {
-			"modules": true,
-			"experimentalObjectRestSpread": true
-		}
-	}
-}
-```
-
-<br />
-
-
-#### Linting React Code
-```JSON
-{
-	"extends": [
-		"plugin:react/recommended"
-	]
-}
-```
-
-<br />
-
-
-#### ESLint Editor Integration
-The ESLint plugin can be installed from the Visual Studio Marketplace, and gives easy integration with Visual Studio Code.
-
-With the plugin set up, rather than having the ESLint as a task that needs to be invoked manually, it runs automatically, displays the results inline with your code, and updates as you type so you get the kind of user experience you’d expect from a spell-checker but with the complexity of your ESLint rules.
 
 ***
 <br />
