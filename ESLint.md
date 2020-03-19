@@ -92,7 +92,6 @@ ESLint allows you to specify the JavaScript language options you want to support
         "ecmaVersion": 2018,
         "sourceType": "module",
         "ecmaFeatures": {
-            "jsx": true,
             "experimentalObjectRestSpread": true
         }
     },
@@ -116,6 +115,13 @@ ESLint allows you to specify the JavaScript language options you want to support
         "prettier/react"
     ],
     "plugins": ["react", "import", "jsx-a11y"],
+    "parserOptions": {
+        "ecmaVersion": 2018,
+        "sourceType": "module",
+        "ecmaFeatures": {
+            "jsx": true
+        }
+    },
     "settings": {
         "react": {
             "version": "detect"
@@ -126,6 +132,15 @@ ESLint allows you to specify the JavaScript language options you want to support
     }
 }
 ```
+
+This particular configuration has a lot of rules to help you quickly catch common bugs like:
+* The import plugin helps ESLint catch commons bugs around imports, exports, and modules in general
+* jsx-a11y catches many bugs around accessibility that can accidentally arise using React, like not having an **alt** attribute on an **img** tag.
+* react is mostly common React things, like making sure you import React anywhere you use React.
+* babel-lint allows ESLint to use the same transpiling library, Babel, that Parcel uses under the hood. Without it, ESLint can't understand JSX.
+* **eslint-plugin-react** requires you to inform of it what version of React you're using. We're telling it here to look at the **package.json** to figure it out.
+
+
 <br />
 
 
