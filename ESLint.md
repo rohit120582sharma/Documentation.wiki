@@ -24,9 +24,6 @@ In many ways, it is similar to **JSLint** and **JSHint** with a few exceptions:
 ## Installation
 First, we should install the package. For this, open your terminal, navigate to the root directory of your project and run the following:
 ```bash
-# Prettier to format the code
-$ npm install --save-dev prettier
-
 # For base
 $ npm install --save-dev eslint eslint-config-prettier
 
@@ -36,7 +33,8 @@ $ npm install --save-dev eslint-plugin-import
 $ npm install --save-dev eslint-plugin-react
 $ npm install --save-dev eslint-plugin-jsx-a11y
 
-# For react hooks
+# For react-hooks
+$ npm install --save-dev eslint-plugin-react-hooks
 ```
 
 ***
@@ -123,13 +121,28 @@ ESLint allows you to specify the JavaScript language options you want to support
             "version": "detect"
         }
     },
-    "rules": {}
+    "rules": {
+        "react/prop-types": 1
+    }
 }
 ```
 <br />
 
 
-#### Rules configuration
+#### Configuration for React Hooks
+```json
+{
+    "plugins": ["react-hooks"],
+    "rules": {
+        "react-hooks/rules-of-hooks": 2,
+        "react-hooks/exhaustive-deps": 1
+    }
+}
+```
+<br />
+
+
+#### General rules configuration
 ```json
 {
     "rules": {
@@ -154,8 +167,7 @@ ESLint allows you to specify the JavaScript language options you want to support
             "as-needed",
             { "requireReturnForObjectLiteral": true }
         ],
-        "comma-dangle": [1, "always-multiline"],
-        "react/prop-types": 1
+        "comma-dangle": [1, "always-multiline"]
     }
 }
 ```
