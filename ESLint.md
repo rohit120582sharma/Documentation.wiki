@@ -24,25 +24,19 @@ In many ways, it is similar to **JSLint** and **JSHint** with a few exceptions:
 ## Installation
 First, we should install the package. For this, open your terminal, navigate to the root directory of your project and run the following:
 ```bash
-$ npm install eslint --save-dev
+# Prettier to format the code
+$ npm install --save-dev prettier
 
-# web app packages
+# For base
+$ npm install --save-dev eslint eslint-config-prettier
+
+# For react
 $ npm install --save-dev babel-eslint
-$ npm install --save-dev eslint-config-airbnb
-$ npm install --save-dev eslint-config-babel
-$ npm install --save-dev eslint-config-prettier
 $ npm install --save-dev eslint-plugin-import
 $ npm install --save-dev eslint-plugin-react
-```
+$ npm install --save-dev eslint-plugin-jsx-a11y
 
-You should then setup a configuration file:
-```bash
-$ ./node_modules/.bin/eslint --init
-```
-
-Instead of navigating to **./node_modules/.bin/** you may also use **npx** to run eslint:
-```bash
-$ npx eslint --init
+# For react hooks
 ```
 
 ***
@@ -55,58 +49,79 @@ $ npx eslint --init
 
 
 ## Configuration
-It is intended for setting up and configuring ESLint on a per-project basis and will perform a local installation of ESLint and its plugins in the directory in which it is run.
+It is intended for setting up and configuring ESLint on a per-project basis. You can setup a configuration file manually or by **eslint** cli and you’ll have a **.eslintrc.json** file in your directory.
 
-After running `eslint --init`, you’ll have a **.eslintrc** file in your directory. In it, you’ll see some rules configured like this:
+```bash
+$ ./node_modules/.bin/eslint --init
 
-```JSON
+# Instead of navigating to `./node_modules/.bin/` you may also use `npx` to run eslint:
+$ npx eslint --init
+```
+
+#### Base configuration
+```json
 {
-	"root": true,
-	"env": {
-		"browser": true,
-		"es6": true,
-		"node": true,
-		"jest": true
-	},
-	"extends": [
-		"airbnb",
-		"plugin:react/recommended",
-		"plugin:jsx-a11y/recommended"
-	],
-	"parser": "babel-eslint",
-	"parserOptions": {
-		"ecmaVersion": 7,
-		"sourceType": "module",
-		"ecmaFeatures": {
-			"modules": true,
-			"experimentalObjectRestSpread": true
-		}
-	},
-	"plugins": [
-		"redux-saga",
-		"react-native",
-		"jsx-a11y"
-	],
-	"rules": {
-		"no-alert": "error",
-		"no-console": ["error", { "allow": ["error", "warn"] }],
-		"no-confusing-arrow": 0,
-		"no-use-before-define": 0,
-		"no-bitwise":["error", {"allow":[">>>", "&", ">>" , "<<"]}],
-		"no-unused-expressions": ["error", { "allowTernary": true }],
-		"no-trailing-spaces": ["error", { "skipBlankLines": true }],
-		"indent": ["error", 4, {"SwitchCase": 1}],
-		"linebreak-style": ["error", "unix"],
-		"quotes": ["error", "single", { "allowTemplateLiterals": true }],
-		"semi": ["error", "always", { "omitLastInOneLineBlock": true }],
-		"max-len": 0,
-		"newline-per-chained-call": 0,
-		"prefer-template": 2,
-		"class-methods-use-this": 0,
-		"arrow-parens": ["error", "always"],
-		"arrow-body-style": [2, "as-needed", { "requireReturnForObjectLiteral": true }],
-		"comma-dangle": [1, "always-multiline"],
-	}
+    "extends": ["eslint:recommended", "prettier", "prettier/react"],
+    "plugins": [],
+    "parserOptions": {
+        "ecmaVersion": 2018,
+        "sourceType": "module",
+        "ecmaFeatures": {
+            "jsx": true
+        }
+    },
+    "env": {
+        "es6": true,
+        "node": true,
+        "browser": true,
+        "jest": true
+    },
+    "rules": {}
+}
+```
+
+#### Configuration for React
+```json
+{
+    "extends": [
+        "eslint:recommended",
+        "plugin:import/errors",
+        "plugin:react/recommended",
+        "plugin:jsx-a11y/recommended",
+        "prettier",
+        "prettier/react"
+    ],
+    "plugins": ["react", "import", "jsx-a11y"],
+    "settings": {
+        "react": {
+            "version": "detect"
+        }
+    },
+    "rules": {
+        "no-alert": "error",
+        "no-console": ["error", { "allow": ["error", "warn"] }],
+        "no-confusing-arrow": 0,
+        "no-use-before-define": 0,
+        "no-bitwise": ["error", { "allow": [">>>", "&", ">>", "<<"] }],
+        "no-unused-expressions": ["error", { "allowTernary": true }],
+        "no-trailing-spaces": ["error", { "skipBlankLines": true }],
+        "indent": ["error", 4, { "SwitchCase": 1 }],
+        "linebreak-style": ["error", "unix"],
+        "quotes": ["error", "single", { "allowTemplateLiterals": true }],
+        "semi": ["error", "always", { "omitLastInOneLineBlock": true }],
+        "max-len": 0,
+        "newline-per-chained-call": 0,
+        "prefer-template": 2,
+        "class-methods-use-this": 0,
+        "arrow-parens": ["error", "always"],
+        "arrow-body-style": [
+            2,
+            "as-needed",
+            { "requireReturnForObjectLiteral": true }
+        ],
+        "comma-dangle": [1, "always-multiline"],
+        "react/prop-types": 1
+    }
 }
 ```
 
@@ -130,7 +145,7 @@ To make things a little easier to run, we can also add this command to the scrip
 
 ```JSON
 "script": {
-	"lint": "eslint src"
+	"lint": "eslint \"src/**/*.{js,jsx}\" --quiet"
 }
 ```
 
