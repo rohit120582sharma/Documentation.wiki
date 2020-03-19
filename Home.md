@@ -168,8 +168,12 @@ Welcome to the Documentation wiki!
     * [React Internals](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Internals)
 * Setup
     * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Bootstrap)
-    * [ESLint - Adding a linter](https://github.com/rohit120582sharma/Documentation/wiki/ESLint)
-    * [Webpack - Module Bundler](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
+    * [Prettier: Code formatting](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Prettier)
+    * [ESLint: Adding a linter](https://github.com/rohit120582sharma/Documentation/wiki/ESLint)
+    * Module bundler
+        * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
+        * [Parcel]()
+    * [.gitignore](https://github.com/rohit120582sharma/Documentation/wiki/React-~-.gitignore)
 * Components
     * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React~Component)
     * [API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~API)
