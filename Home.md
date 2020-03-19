@@ -104,14 +104,6 @@ Welcome to the Documentation wiki!
 * [Final](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Final)
 * [Own Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Build-Your-Own)
 
-#### ESLint
-* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/ESLint)
-* [Installation](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#installation)
-* [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#configuration)
-* [Run](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#run)
-* [Use cases](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#common-eslint-use-cases)
-* [Ignore file](https://github.com/rohit120582sharma/Documentation/wiki/ESLint#ingoring-files)
-
 ***
 <br />
 
@@ -171,17 +163,23 @@ Welcome to the Documentation wiki!
 <h1 align="center">Frontend</h1>
 
 ### React
-* [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
-* [React Internals](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Internals)
-* [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React~Bootstrap)
-* [Components](https://github.com/rohit120582sharma/Documentation/wiki/React~Component)
+* Introduction
+    * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
+    * [React Internals](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Internals)
+* Setup
+    * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Bootstrap)
+    * [ESLint - Adding a linter](https://github.com/rohit120582sharma/Documentation/wiki/ESLint)
+    * [Webpack - Module Bundler](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
+* Components
+    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React~Component)
     * [API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~API)
     * [Advance API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Advance-API)
     * [Patterns](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Patterns)
 * Networking
     * [Axios](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
     * [Fetch](https://www.npmjs.com/package/whatwg-fetch)
-* [Redux](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux)
+* Redux - State Management
+    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux)
     * [Combine-Reducers](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Combine-Reducers)
     * [Dynamic Reducer](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Code-splitting)
     * [Selectors](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Selector)
@@ -198,8 +196,7 @@ Welcome to the Documentation wiki!
     * [Mocking Functions](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-Functions)
     * [Mocking API Calls](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-API)
     * [Component Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Component)
-* Tools
-    * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
+* Debugging
     * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
     * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
 
