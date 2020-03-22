@@ -27,8 +27,10 @@ First, we should install the package. For this, open your terminal, navigate to 
 # For base
 $ npm install --save-dev eslint eslint-config-prettier
 
-# For react
+# For ES6/7
 $ npm install --save-dev babel-eslint
+
+# For react
 $ npm install --save-dev eslint-plugin-import
 $ npm install --save-dev eslint-plugin-react
 $ npm install --save-dev eslint-plugin-jsx-a11y
@@ -55,6 +57,15 @@ $ ./node_modules/.bin/eslint --init
 # Instead of navigating to `./node_modules/.bin/` you may also use `npx` to run eslint:
 $ npx eslint --init
 ```
+
+This particular configuration has a lot of rules to help you quickly catch common bugs like:
+* Take global variables from the environment of browser and node.
+* The import plugin helps ESLint catch commons bugs around imports, exports, and modules in general
+* jsx-a11y catches many bugs around accessibility that can accidentally arise using React, like not having an **alt** attribute on an **img** tag.
+* react is mostly common React things, like making sure you import React anywhere you use React.
+* Parse the code using **babel-eslint** before you're checking it. It is a parser that allows ESLint to use the same transpiling library, Babel, that Parcel uses under the hood. Without it, ESLint can't lint all valid ES6+ codes and understand JSX.
+* **eslint-plugin-react** requires you to inform of it what version of React you're using. We're telling it here to look at the **package.json** to figure it out.
+
 <br />
 
 
@@ -132,14 +143,6 @@ ESLint allows you to specify the JavaScript language options you want to support
     }
 }
 ```
-
-This particular configuration has a lot of rules to help you quickly catch common bugs like:
-* The import plugin helps ESLint catch commons bugs around imports, exports, and modules in general
-* jsx-a11y catches many bugs around accessibility that can accidentally arise using React, like not having an **alt** attribute on an **img** tag.
-* react is mostly common React things, like making sure you import React anywhere you use React.
-* babel-lint allows ESLint to use the same transpiling library, Babel, that Parcel uses under the hood. Without it, ESLint can't understand JSX.
-* **eslint-plugin-react** requires you to inform of it what version of React you're using. We're telling it here to look at the **package.json** to figure it out.
-
 
 <br />
 
