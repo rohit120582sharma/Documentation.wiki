@@ -94,7 +94,7 @@ Welcome to the Documentation wiki!
 
 #### Webpack
 * [Webpack 4](https://github.com/rohit120582sharma/Documentation/wiki/Webpack)
-* [Setup Babel 7](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Babel)
+* [Setup Babel 7](https://github.com/rohit120582sharma/Documentation/wiki/Babel)
 * [Configure ESLint](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-ESLint)
 * [Loading Assets](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Loading-Assets)
 * Features
@@ -170,6 +170,7 @@ Welcome to the Documentation wiki!
     * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Bootstrap)
     * [Prettier: Code formatting](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Prettier)
     * [ESLint: Adding a linter](https://github.com/rohit120582sharma/Documentation/wiki/ESLint)
+    * [Babel: Transpiler](https://github.com/rohit120582sharma/Documentation/wiki/Babel)
     * Module bundler
         * [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack~React)
         * [Parcel]()
