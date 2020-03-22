@@ -118,7 +118,7 @@ Welcome to the Documentation wiki!
 ### JavaScript
 #### Concepts
 * [A Brief overview of Browser](https://github.com/rohit120582sharma/Documentation/wiki/Browser)
-* Environment Overview
+* Architecture Overview
     * [JavaScript Runtime Environment](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#javascript-runtime-environment)
     * [JavaScript Engine](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#javascript-engine)
     * [Call Stack](https://github.com/rohit120582sharma/Documentation/wiki/An-overview-of-JavaScript-Engine,-Runtime,-and-Call-Stack#the-call-stack)
@@ -130,9 +130,8 @@ Welcome to the Documentation wiki!
     * [Scope Chain](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Execution-Context-aka-Scope#scope-chain)
     * [this](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Execution-Context-aka-Scope#this)
 * [Functional Programming](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Functional-programming)
-* [Prototype](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-Prototype)
+* [Object Oriented Programming](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Object-Oriented-Programming)
 * [Core Implementation](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Core-Implementation)
-* [Summary](https://github.com/rohit120582sharma/Documentation/wiki/JavaScript-~-Summary)
 
 #### ES6 / ES7
 * [Data Types & Structure](https://github.com/rohit120582sharma/Documentation/wiki/ES6-~-Data-Types-&-Structure)
