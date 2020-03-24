@@ -35,14 +35,12 @@ export default Welcome;
 
 ### Class Component
 Instead of function, ES6 class can be used to create component which have some advantages over Functional component.
-* Component supports State Management via **state** property inherited by Component.
-* Component supports References via **ref** attribute.
-* Component gets **Lifecycle** hooks inherited by Component.
-* Component accepts **props** in **constructor()** method as argument. Also it needs to call **super(props)** in constructor.
-* Component also supports validating Props using third-party package **prop-types**.
-* Component uses **render()** method which returns a JSX (React element).
+* Every class component extends **React.Component**. Every class component must have a render method that returns some sort of JSX / markup / call to **React.createElement**.
+* Not every component needs to have a constructor. If you have a constructor, you have to do the **super(props)** to make sure that the props are passed up to React so React can keep track of them.
+* Component supports state management via instance property **this.state** inherited by Component.
+* Component gets props from the instance variables **this.props**.
 
-```JavaScript
+```javascript
 import React, { Component } from 'react';
 
 class Welcome extends Component {
@@ -76,6 +74,7 @@ class Welcome extends Component {
 }
 export default Welcome;
 ```
+
 ***
 <br />
 
