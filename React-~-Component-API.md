@@ -1,7 +1,7 @@
-# DefaultProps
-Default values can be assigned to the props using `defaultProps`. When a component does not receive it’s props, then it resorts to the defaultProps that has been assigned.
+## DefaultProps
+Default values can be assigned to the props using **defaultProps**. When a component does not receive it’s props, then it resorts to the **defaultProps** that has been assigned.
 
-```JavaScript
+```javascript
 MyComponent.defaultProps = {
 	text: 'Sample Deafult Text',
 	content: [],
@@ -21,20 +21,18 @@ MyComponent.defaultProps = {
 
 
 
-# PropTypes
+## PropTypes
 PropTypes ensure that the right type of props is passed to a component — and, conversely, that the receiving component is receiving the right type of props.
 
-We can use the `propType` for validating any data we are receiving from props. But before using it we will have to import it.
+We can use the **propType** for validating any data we are receiving from props.
 
-```JavaScript
+Just like **defaulProps**, **propTypes** are also objects where keys are the prop names and values are their types.
+
+By default the props for a component are optional. By adding the **isRequired** keyword, we are making sure a warning is generated if the prop is not provided to the component.
+
+```javascript
 import PropTypes from 'prop-types';
-```
 
-Just like `defaulProps`, `propTypes` are also objects where keys are the prop names and values are their types.
-
-By default the props for a component are optional. By adding the `isRequired` keyword, we are making sure a warning is generated if the prop is not provided to the component.
-
-```JavaScript
 MyComponent.propTypes = {
 	// By default, all are optional.
 	optionalArray: PropTypes.array,
