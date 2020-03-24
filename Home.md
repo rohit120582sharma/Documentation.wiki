@@ -175,10 +175,10 @@ Welcome to the Documentation wiki!
         * [Parcel]()
     * [.gitignore](https://github.com/rohit120582sharma/Documentation/wiki/React-~-.gitignore)
 * Components
-    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React~Component)
-    * [API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~API)
-    * [Advance API](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Advance-API)
-    * [Patterns](https://github.com/rohit120582sharma/Documentation/wiki/React~Component~Patterns)
+    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component)
+    * [Basic API](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-API)
+    * [Advance API](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Advance-API)
+    * [Patterns](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Patterns)
 * Networking
     * [Axios](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
     * [Fetch](https://www.npmjs.com/package/whatwg-fetch)
