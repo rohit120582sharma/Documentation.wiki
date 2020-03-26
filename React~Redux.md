@@ -3,6 +3,15 @@ Redux is a great pattern for centralizing state management with immutable data s
 Redux is all about simplyfying how we store and update application state. It also ensures a one-directional flow, by making the state read-only.
 
 
+#### Install
+We need to install **redux** package to build the store and **react-redux** package that will help us to tie together **react** and **redux**.
+
+```bash
+$ npm install --save redux
+$ npm install --save react-redux
+```
+
+
 #### References
 * [https://redux.js.org/introduction](https://redux.js.org/introduction)
 * [https://github.com/markerikson/react-redux-links](https://github.com/markerikson/react-redux-links)
@@ -43,6 +52,7 @@ Reducers should be written as **pure** functions, a function with the following 
 * Its return value depends solely on the values of its parameters.
 * Its arguments should be considered **"immutable"**, meaning they should not be changed.
 * Calling a pure function with the same set of arguments will always return the same value.
+
 ***
 <br />
 
@@ -52,80 +62,76 @@ Reducers should be written as **pure** functions, a function with the following 
 
 
 
-# Install
-We need to install **redux** package to build the store and **react-redux** package that will help us tie together **react** and **redux**.
-
-```Console
-npm install --save redux
-npm install --save react-redux
-```
-***
-<br />
-
-
-
-
-
-
-
-# Configuration and setup (Connecting React to Redux)
+# Setup
 The different parts of the app need to be wired up together. This happens in setup.
 
-## Define actions
+### Define actions
 Actions are plain objects describing what happens in the app, and serve as the sole way to describe an intention to mutate the data.
 
-The only way to modify the state is through emitting an `action` to `store`, which is an object that describes what should change.
+The only way to modify the state is through emitting an **action** to **store**, which is an object that describes what should change.
+
+<br />
 
 
-## Define reducers
+
+### Define reducers
 The reducer function is responsible to return a representation of the state of the application.
 
-When an `action` is dispatched, a `Reducer` is the function that actually changes the `state` appropriate to that `action` – or returns the existing `state` if the `action` is not applicable to that reducer. The `reducer` function will be called with the current state of the application and the action that causes the state to update.
+When an action is dispatched, a **Reducer** is the function that actually changes the state appropriate to that action – or returns the existing state if the action is not applicable to that reducer. The reducer function will be called with the current state of the application and the action that causes the state to update.
 
-Individual reducers are combined into a single `rootReducer` to create the discrete properties of the state. each `reducer` manages independent parts of the state. The `combineReducers` helper function turns an object whose values are different reducing functions into a single reducing function you can pass to `createStore`.
+Individual reducers are combined into a single **rootReducer** to create the discrete properties of the state. each reducer manages independent parts of the state. The **combineReducers** helper function turns an object whose values are different reducing functions into a single reducing function you can pass to **createStore**.
 
-The resulting reducer calls every child reducer, and gathers their results into a single `state` object. The `state` produced by `combineReducers()` namespaces the states of each reducer under their keys as passed to `combineReducers()`.
+The resulting reducer calls every child reducer, and gathers their results into a single **state** object. The **state** produced by **combineReducers()** namespaces the states of each reducer under their keys as passed to it.
 
-
-
-## Create a store
-Then needs to create the store, telling it what root reducer to use, using `createStore()`. This root reducer already has a team of reducers which report to it.
-
-The `Store` is the thing that brings it all together: it represents the state by using the `rootReducer`, any middleware (`Thunk` in our case), and allows you to actually dispatch actions.
+<br />
 
 
 
-## Create action creators
+### Create a store
+Then needs to create the store, telling it what root reducer to use, using **createStore()**. This root reducer already has a team of reducers which report to it.
+
+The **Store** is the thing that brings it all together: it represents the state by using the **rootReducer**, any middleware (**Thunk** in our case), and allows you to actually dispatch actions.
+
+<br />
+
+
+
+### Create action creators
 It is another common convention that, instead of creating action objects inline in the places where you dispatch the actions, you would create functions generating them.
 
-Action Creators are the functions that are dispatched to emit a change – all they do is return an action. Action creators let you decouple additional logic around dispatching an action, from the actual components emitting those actions.
+**Action Creators** are the functions that are dispatched to emit a change – all they do is return an action. Action creators let you decouple additional logic around dispatching an action, from the actual components emitting those actions.
 
 Handle side-effects outside of the reducer in the action creators.
 
-
-
-## Tie the store to our React views
-To connect the `store` to the views, Redux needs something to bind the two together. The view layer binding introduces three concepts:
-
-### Provider component
-If we want to link our React application with the redux store, we first have to let our app know that this store exists. This is where we come to the first major part of the `react-redux` library, which is the `Provider`.
-
-`Provider` is a React component given to us by the `react-redux` library. It serves just one purpose : to “provide” the store to its child components. So we put our `<App>` component within `<Provider>` component.
-
-### Connect component
-Now that we have “provided” the redux store to our application, we can now connect our components to it using `connect()`.
-
-It is a function provided by react-redux. If a smart component wants to get state updates, it wraps itself using `connect()`. Then the connect function will set up all the wiring for it, using the selector.
-
-It’s important to note that only components within the `Provider` can be connected.
-
-### Selector functions
-These functions uses `connect()` to map the stores state and dispatch to the props of a component. The `mapStateToProps` and `mapDispatchToProps` are both pure functions that are provided the stores “state” and “dispatch” respectively.
+<br />
 
 
 
-## Prepare the action callbacks
-To make it easier for dumb components to work with actions, the smart components can setup action callbacks by using `bindActionCreators()`. This way, they can just pass down a callback to the dumb component. The action will be automatically dispatched after it is formatted.
+### Tie the store to our React views
+To connect the **store** to the views, Redux needs something to bind the two together. The view layer binding introduces three concepts:
+
+#### Provider component
+If we want to link our React application with the redux store, we first have to let our app know that this store exists. This is where we come to the first major part of the react-redux library, which is the **Provider**.
+
+**Provider** is a React component given to us by the **react-redux** library. It serves just one purpose : to “provide” the store to its child components. So we put our **<App>** component within **<Provider>** component.
+
+#### Connect component
+Now that we have “provided” the redux store to our application, we can now connect our components to it using **connect()**.
+
+It is a function provided by react-redux. If a smart component wants to get state updates, it wraps itself using **connect()**. Then the connect function will set up all the wiring for it, using the selector.
+
+It’s important to note that only components within the **Provider** can be connected.
+
+#### Selector functions
+These functions uses **connect()** to map the stores state and dispatch to the props of a component. The **mapStateToProps** and **mapDispatchToProps** are both pure functions that are provided the stores “state” and “dispatch” respectively.
+
+<br />
+
+
+
+### Prepare the action callbacks
+To make it easier for dumb components to work with actions, the smart components can setup action callbacks by using **bindActionCreators()**. This way, they can just pass down a callback to the dumb component. The action will be automatically dispatched after it is formatted.
+
 ***
 <br />
 
