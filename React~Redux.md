@@ -1,10 +1,9 @@
-# Introduction
-Redux is a great pattern for centralizing state management with immutable data structures. This concept is called `Single Source of Truth`.
+Redux is a great pattern for centralizing state management with immutable data structures. This concept is called **Single Source of Truth**.
 
 Redux is all about simplyfying how we store and update application state. It also ensures a one-directional flow, by making the state read-only.
 
 
-### References
+#### References
 * [https://redux.js.org/introduction](https://redux.js.org/introduction)
 * [https://github.com/markerikson/react-redux-links](https://github.com/markerikson/react-redux-links)
 * [https://github.com/markerikson/redux-ecosystem-links](https://github.com/markerikson/redux-ecosystem-links)
@@ -19,17 +18,25 @@ Redux is all about simplyfying how we store and update application state. It als
 
 # Principals
 ### Single Source of Truth
-Redux uses only one store for all its application state. Since all state resides in one place, Redux calls this the `single source of truth`.
+Redux uses only one store for all its application state. Since all state resides in one place, Redux calls this the **single source of truth**.
 
-The `store` is created with one `reducer`.
+The **store** is created with one **reducer**.
+
+<br />
+
+
 
 ### State is Read-Only
-The only way to mutate the state is to emit an `action`, an object describing what happened.
+The only way to mutate the state is to emit an **action**, an object describing what happened.
 
-This means the application cannot modify the state directly. Instead, `actions` are dispatched to express an intent to change the state in the store.
+This means the application cannot modify the state directly. Instead, **actions** are dispatched to express an intent to change the state in the store.
+
+<br />
+
+
 
 ### Changes are made with Pure Functions
-Reducers are functions which handle dispatched actions and can actually change the state. Reducer is also called each time actions are dispatched. Since the returned state from a reducer will become our new state in the store, Redux always expects reducers to return state.
+**Reducers** are functions which handle dispatched actions and can actually change the state. **Reducer** is also called each time actions are dispatched. Since the returned state from a reducer will become our new state in the store, Redux always expects reducers to return state.
 
 Reducers should be written as `pure` functions, a function with the following characteristics:
 * It does not make outside network or database calls.
