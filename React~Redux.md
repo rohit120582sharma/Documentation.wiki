@@ -38,10 +38,10 @@ This means the application cannot modify the state directly. Instead, **actions*
 ### Changes are made with Pure Functions
 **Reducers** are functions which handle dispatched actions and can actually change the state. **Reducer** is also called each time actions are dispatched. Since the returned state from a reducer will become our new state in the store, Redux always expects reducers to return state.
 
-Reducers should be written as `pure` functions, a function with the following characteristics:
+Reducers should be written as **pure** functions, a function with the following characteristics:
 * It does not make outside network or database calls.
 * Its return value depends solely on the values of its parameters.
-* Its arguments should be considered "immutable", meaning they should not be changed.
+* Its arguments should be considered **"immutable"**, meaning they should not be changed.
 * Calling a pure function with the same set of arguments will always return the same value.
 ***
 <br />
@@ -53,7 +53,7 @@ Reducers should be written as `pure` functions, a function with the following ch
 
 
 # Install
-We need to install `redux` package to build the store and `react-redux` package that will help us tie together `react` and `redux`.
+We need to install **redux** package to build the store and **react-redux** package that will help us tie together **react** and **redux**.
 
 ```Console
 npm install --save redux
