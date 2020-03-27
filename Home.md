@@ -183,9 +183,9 @@ Welcome to the Documentation wiki!
     * [Axios](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
     * [Fetch](https://www.npmjs.com/package/whatwg-fetch)
 * Redux - State Management
-    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux)
-    * [Combine-Reducers](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Combine-Reducers)
-    * [Dynamic Reducer](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Code-splitting)
+    * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/Redux)
+    * [Combine-Reducers](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Combine-Reducers)
+    * [Dynamic Reducer](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Code-splitting)
     * [Selectors](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Selector)
     * [Middleware Pattern](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Middleware)
     * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Thunk)
