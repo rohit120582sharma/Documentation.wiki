@@ -163,7 +163,7 @@ Welcome to the Documentation wiki!
 
 ### React
 * Introduction
-    * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React~Architecture)
+    * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Architecture)
     * [React Internals](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Internals)
 * Setup
     * [Bootstrap](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Bootstrap)
