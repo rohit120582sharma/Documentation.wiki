@@ -184,10 +184,12 @@ Welcome to the Documentation wiki!
     * [Fetch](https://www.npmjs.com/package/whatwg-fetch)
 * Redux - State Management
     * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/Redux)
-    * [Combine-Reducers](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Combine-Reducers)
+    * Store
+        * [Create Store](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Create-Store)
+        * [Combine Reducers](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Combine-Reducers)
+        * [Middleware](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Middleware)
     * [Dynamic Reducer](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Code-splitting)
     * [Selectors](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Selector)
-    * [Middleware Pattern](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Middleware)
     * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Thunk)
     * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
     * [React-Redux-Form](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux-Form)
