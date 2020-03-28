@@ -1,4 +1,3 @@
-# Introduction
 React is not a full MVC framework and used to manage specific parts of an application's UI and not others. React provides a virtual DOM implemented entirely as JavaScript classes. React will periodically diff the virtual DOM against the browser DOM, and make the minimal set of changes needed to bring the browser DOM into sync.
 
 
