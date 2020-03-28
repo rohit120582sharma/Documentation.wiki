@@ -188,10 +188,11 @@ Welcome to the Documentation wiki!
         * [Create Store](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Create-Store)
         * [Combine Reducers](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Combine-Reducers)
         * [Middleware](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Middleware)
-    * [Dynamic Reducer](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Code-splitting)
+        * [Dynamic Reducer](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Code-splitting)
     * [Selectors](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Selector)
-    * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Thunk)
-    * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
+    * Side Effects
+        * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Thunk)
+        * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
     * [React-Redux-Form](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux-Form)
 * Routing
     * [React Router](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router)
