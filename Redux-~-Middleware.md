@@ -42,12 +42,3 @@ const store = createStore(rootReducer, applyMiddleware(loggingMiddleware));
 
 ***
 <br />
-
-
-
-
-
-
-
-## Usage with React Router
-* [https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#router-redux](https://github.com/rohit120582sharma/Documentation/wiki/React~Routing#router-redux)
