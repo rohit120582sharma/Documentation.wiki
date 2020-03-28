@@ -44,14 +44,17 @@ This means the application cannot modify the state directly. Instead, **actions*
 
 
 
-### Changes are made with Pure Functions
-**Reducers** are functions which handle dispatched actions and can actually change the state. **Reducer** is also called each time actions are dispatched. Since the returned state from a reducer will become our new state in the store, Redux always expects reducers to return state.
+### Changes are made with Reducers (Pure functions)
+**Reducers** are functions which handle dispatched actions and can actually change the state.
 
-Reducers should be written as **pure** functions, a function with the following characteristics:
-* It does not make outside network or database calls.
-* Its return value depends solely on the values of its parameters.
-* Its arguments should be considered **"immutable"**, meaning they should not be changed.
-* Calling a pure function with the same set of arguments will always return the same value.
+**Reducer** is called each time actions are dispatched. Since the returned state from a reducer will become our new state in the store, Redux always expects reducers to return state.
+
+Rules of **Reducers**:
+* Must not make outside network or database calls
+* Must return any value besides **undefined**
+* Produces state/data to be used inside of your app using only previous state and the action (reducers are pure)
+* Must not mutate its input **state** argument
+* Calling a pure function with the same set of arguments will always return the same value
 
 ***
 <br />
