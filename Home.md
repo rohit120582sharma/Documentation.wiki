@@ -192,7 +192,7 @@ Welcome to the Documentation wiki!
     * [Selectors](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Selector)
     * Side Effects
         * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Thunk)
-        * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Saga)
+        * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Saga)
     * [React-Redux-Form](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux-Form)
 * Routing
     * [React Router](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router)
