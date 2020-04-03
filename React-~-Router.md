@@ -30,18 +30,18 @@ $ npm install --save react-router-dom
 
 # Primary Components
 There are three primary categories of components in React Router:
-* routers, like `<BrowserRouter>` and `<HashRouter>`
-* route matchers, like `<Route>` and `<Switch>`
-* and navigation, like `<Link>`, `<NavLink>`, and `<Redirect>`
+* routers, like **\<BrowserRouter>** and **\<HashRouter>**
+* route matchers, like **\<Route>** and **\<Switch>**
+* and navigation, like **\<Link>**, **\<NavLink>**, and **\<Redirect>**
 
 <br />
 
 
 
 ### Routers
-The `<BrowserRouter>` uses the HTML5 History API to keep track of your router history. Do use a `<BrowserRouter>` if you have a server that responds to requests.
+The **\<BrowserRouter>** uses the HTML5 History API to keep track of your router history. Do use a **\<BrowserRouter>** if you have a server that responds to requests.
 
-Wrap the `<BrowserRouter>` component around the **App** component.
+Wrap the **\<BrowserRouter>** component around the **App** component.
 
 ```javascript
 /* -----------------------
@@ -61,19 +61,20 @@ ReactDOM.render((
 
 
 ### Route Matching
-There are two route matching components: `<Route>` and `<Switch>`.
+There are two route matching components: **\<Route>** and **\<Switch>**.
 
 #### Route Component
-The `<Route>` component is the most important component in React router. It renders some UI if the current location matches the route’s path. Ideally, a `<Route>` component should have a prop named path, and if the pathname is matched with the current location, it gets rendered.
+The **\<Route>** component is the most important component in React router. It renders some UI if the current location matches the route’s path. Ideally, a **\<Route>** component should have a prop named path, and if the pathname is matched with the current location, it gets rendered.
 
 The path is used to identify the portion of the URL that the router should match. It uses the Path-to-RegExp library to turn a path string into a regular expression. It will then be matched against the current location.
 
-The `<Route>` has three props that you can you use to define what gets rendered: <Route component>, <Route render>, <Route children>
+The **\<Route>** has three props that you can you use to define what gets rendered: **\<Route component>**, **\<Route render>**, **\<Route children>**
+
 
 #### Switch Component
-When multiple `<Route>`s are used together, all the routes that match are rendered inclusively.
+When multiple **\<Route>** are used together, all the routes that match are rendered inclusively.
 
-The <Switch> component is used to group <Route>s together. With `<Switch>`, only the first child `<Route>` that matches the location gets rendered.
+The **\<Switch>** component is used to group **\<Route>** together. With **\<Switch>**, only the first child **\<Route>** that matches the location gets rendered.
 
 ```javascript
 /* -----------------------
@@ -82,39 +83,33 @@ App.js
 import { Route, Switch } from 'react-router-dom';
 
 <Switch>
-	<Route exact path="/" exact={true} component={Home}/>
-	<Route path="/category" component={Category}/>
-	<Route path="/products" component={Products}/>
-	<Route path="/products/:id" component={ProductDetail}/>
+  <Route exact path="/" exact={true} component={Home}/>
+  <Route path="/category" component={Category}/>
+  <Route path="/products" component={Products}/>
+  <Route path="/products/:id" component={ProductDetail}/>
 
-	{/* when none of the above match, <NoMatch> will be rendered */}
-	<Route component={NoMatch}/>
+  {/* when none of the above match, <NoMatch> will be rendered */}
+  <Route component={NoMatch}/>
 </Switch>
 ```
 
-***
 <br />
 
 
 
+### Navigation
+There are three navigation components: **\<Link>**, **\<NavLink>**, and **\<Redirect>**
 
+#### Link
+A **\<Link>** component creates a link in the application. Wherever you render a **\<Link>**, an anchor (\<a>) will be rendered in your application’s HTML. However, using anchor links would result in a browser refresh, which we don’t want. So instead, we can use **\<Link>** to navigate to a particular URL and have the view re-rendered without a browser refresh.
 
+#### NavLink
+The **\<NavLink>** is a special type of **\<Link>** that can style itself as “active” when its to prop matches the current location.
 
+#### Redirect
+Any time that you want to force navigation, you can render a **\<Redirect>**. When a **\<Redirect>** renders, it will navigate using its prop.
 
-# Navigation
-## Template
-There are three navigation components: `<Link>`, `<NavLink>`, and `<Redirect>`
-
-### `Link`
-> A `<Link>` component creates a link in the application. Wherever you render a `<Link>`, an anchor (`<a>`) will be rendered in your application’s HTML. However, using anchor links would result in a browser refresh, which we don’t want. So instead, we can use `<Link>` to navigate to a particular URL and have the view re-rendered without a browser refresh.
-
-### `NavLink`
-> The `<NavLink>` is a special type of `<Link>` that can style itself as “active” when its to prop matches the current location.
-
-### `Redirect`
-> Any time that you want to force navigation, you can render a `<Redirect>`. When a `<Redirect>` renders, it will navigate using its prop.
-
-```JavaScript
+```javascript
 /* -----------------------
 Header.js
 ----------------------- */
@@ -122,34 +117,36 @@ import { Link, NavLink } from 'react-router-dom';
 
 <Link to='/'>Home</Link>
 <NavLink
-	to={{
-		pathname: '/react',
-		hash: '#submit',
-		search: '?querySubmit=true'
-	}}
-	activeClassName='hurray'>
-		React
+  to={{
+    pathname: '/react',
+    hash: '#submit',
+    search: '?querySubmit=true'
+  }}
+  activeClassName='hurray'
+>
+  React
 </NavLink>
 ```
 
-```JavaScript
+```javascript
 /* -----------------------
 Child.js
 ----------------------- */
 import { Redirect } from 'react-router-dom';
 
-<Redirect to='/login'/>
+<Redirect to='/login' />
 ```
 
 
-## Programmatically
-The `history` is a JavaScript library that lets you easily manage session history anywhere JavaScript runs. This object is provided by `this.props.history` object in React components. It provides a minimal API that lets you manage the history stack, navigate, confirm navigation, and persist state between sessions.
+#### Programmatically
+The **history** is a JavaScript library that lets you easily manage session history anywhere JavaScript runs. This object is provided by **this.props.history** object in React components. It provides a minimal API that lets you manage the history stack, navigate, confirm navigation, and persist state between sessions.
 
-```JavaScript
+```javascript
 navigateHandler = ()=>{
-	this.props.history.push('/home');
+  this.props.history.push('/home');
 }
 ```
+
 ***
 <br />
 
