@@ -100,13 +100,10 @@ import { Route, Switch } from 'react-router-dom';
 ### Navigation
 There are three navigation components: **\<Link>**, **\<NavLink>**, and **\<Redirect>**
 
-#### Link
-A **\<Link>** component creates a link in the application. Wherever you render a **\<Link>**, an anchor (\<a>) will be rendered in your application’s HTML. However, using anchor links would result in a browser refresh, which we don’t want. So instead, we can use **\<Link>** to navigate to a particular URL and have the view re-rendered without a browser refresh.
+A **\<Link>** component creates a link in the application. Wherever you render a **\<Link>**, an anchor (**\<a>**) will be rendered in your application’s HTML. However, using anchor links would result in a browser refresh, which we don’t want. So instead, we can use **\<Link>** to navigate to a particular URL and have the view re-rendered without a browser refresh.
 
-#### NavLink
 The **\<NavLink>** is a special type of **\<Link>** that can style itself as “active” when its to prop matches the current location.
 
-#### Redirect
 Any time that you want to force navigation, you can render a **\<Redirect>**. When a **\<Redirect>** renders, it will navigate using its prop.
 
 ```javascript
