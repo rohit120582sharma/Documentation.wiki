@@ -190,7 +190,7 @@ Welcome to the Documentation wiki!
         * [Combine Reducers](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Combine-Reducers)
         * [Middleware](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Middleware)
         * [Dynamic Reducer](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Code-splitting)
-    * [Selectors](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux~Selector)
+    * [Selectors](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Selector)
     * Side Effects
         * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Thunk)
         * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Saga)
