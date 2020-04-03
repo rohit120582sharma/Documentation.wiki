@@ -1,12 +1,24 @@
-# Introduction
-An SPA might have multiple views (aka pages), and unlike the conventional multi-page apps, navigating through these views shouldn’t result in the entire page being reloaded.
+An Single-page application (SPA) might have multiple views (aka pages), and unlike the conventional multi-page apps, navigating through these views shouldn’t result in the entire page being reloaded.
 
-Routing is the process of keeping the browser URL in sync with what’s being rendered on the page.
+A router allows your application to navigate between different components, changing the browser URL, modifying the browser history, and keeping the UI state in sync.
+
+React is a popular library for building SPAs. However, as React focuses only on building user interfaces, it doesn’t have a built-in solution for routing.
+
+React Router is the most popular routing library for React. It’s a third-party library that’s widely popular for its design and simplicity.
+
+It comprises three packages: **react-router**, **react-router-dom**, and **react-router-native**.
+
+**react-router** is the core package for the router, whereas the other two are environment specific. You should use **react-router-dom** if you’re building a website, and **react-router-native** if you’re on a mobile app development environment using React Native.
+
+```bash
+$ npm install --save react-router-dom
+```
 
 ### References
 * [https://reacttraining.com/react-router/web/guides/basic-components](https://reacttraining.com/react-router/web/guides/basic-components)
 * [https://www.sitepoint.com/react-router-v4-complete-guide/](https://www.sitepoint.com/react-router-v4-complete-guide/)
 * [https://github.com/ReactTraining/react-router/tree/master/packages/react-router-redux](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-redux)
+
 ***
 <br />
 
@@ -16,72 +28,54 @@ Routing is the process of keeping the browser URL in sync with what’s being re
 
 
 
-# Basic Setup
-## Install package
-The React Router library comprises three packages: `react-router`, `react-router-dom`, and `react-router-native`. `react-router` is the core package for the router, whereas the other two are environment specific. You should use `react-router-dom` if you’re building a website, and `react-router-native` if you’re on a mobile app development environment using React Native.
+# Primary Components
+There are three primary categories of components in React Router:
+* routers, like `<BrowserRouter>` and `<HashRouter>`
+* route matchers, like `<Route>` and `<Switch>`
+* and navigation, like `<Link>`, `<NavLink>`, and `<Redirect>`
 
-It’s a third-party library that’s widely popular for its design and simplicity.
-
-```Console
-npm install --save react-router-dom
-```
-
-
-## Core Building Blocks
-
-There are three types of components in React Router: router components, route matching components, and navigation components. They are used to set up a basic route from the React Router API.
-***
 <br />
 
 
 
-
-
-
-
-# Routers
-At the core of every React Router application should be a router component. For web projects, `react-router-dom` provides `<BrowserRouter>` and `<HashRouter>` routers.
-
+### Routers
 The `<BrowserRouter>` uses the HTML5 History API to keep track of your router history. Do use a `<BrowserRouter>` if you have a server that responds to requests.
 
-Wrap the `<BrowserRouter>` component around the `App` component.
+Wrap the `<BrowserRouter>` component around the **App** component.
 
-```JavaScript
+```javascript
 /* -----------------------
 index.js
 ----------------------- */
 import { BrowserRouter } from 'react-router-dom';
+
 ReactDOM.render((
-	<BrowserRouter basename="/">
-		<App/>
-	</BrowserRouter>
-), holder)
+  <BrowserRouter basename="/">
+    <App/>
+  </BrowserRouter>
+), document.getElementById('root'));
 ```
-***
+
 <br />
 
 
 
-
-
-
-
-# Route Matching
+### Route Matching
 There are two route matching components: `<Route>` and `<Switch>`.
 
-## Route Component
+#### Route Component
 The `<Route>` component is the most important component in React router. It renders some UI if the current location matches the route’s path. Ideally, a `<Route>` component should have a prop named path, and if the pathname is matched with the current location, it gets rendered.
 
 The path is used to identify the portion of the URL that the router should match. It uses the Path-to-RegExp library to turn a path string into a regular expression. It will then be matched against the current location.
 
 The `<Route>` has three props that you can you use to define what gets rendered: <Route component>, <Route render>, <Route children>
 
-## Switch Component
+#### Switch Component
 When multiple `<Route>`s are used together, all the routes that match are rendered inclusively.
 
 The <Switch> component is used to group <Route>s together. With `<Switch>`, only the first child `<Route>` that matches the location gets rendered.
 
-```JavaScript
+```javascript
 /* -----------------------
 App.js
 ----------------------- */
@@ -97,6 +91,7 @@ import { Route, Switch } from 'react-router-dom';
 	<Route component={NoMatch}/>
 </Switch>
 ```
+
 ***
 <br />
 
