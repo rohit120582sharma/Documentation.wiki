@@ -142,7 +142,7 @@ Child.js
 ----------------------- */
 import { Redirect } from 'react-router-dom';
 
-<Redirect to='/login' />
+<Redirect from='/' to='/login' />
 ```
 
 
