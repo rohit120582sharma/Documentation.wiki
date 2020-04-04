@@ -197,6 +197,7 @@ Welcome to the Documentation wiki!
     * [React-Redux-Form](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux-Form)
 * Routing
     * [React Router](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router)
+    * [Features](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Features)
     * [Lazy Loading](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Lazy-Loading)
 * Testing
     * [Jest](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Jest)
