@@ -10,6 +10,22 @@ componentDidMount(){
 ```
 
 
+#### Extract Route Params
+We can use the **useParams** hook here to access the dynamic pieces of the URL in functional component.
+
+```javascript
+function Child() {
+  let { id } = useParams();
+
+  return (
+    <div>
+      <h3>ID: {id}</h3>
+    </div>
+  );
+}
+```
+
+
 #### withRouter
 It is a higher-order component. You can get access to the **history** object’s properties and the closest **\<Route>'s match** via the **withRouter** higher-order component. It will pass updated **match**, **location**, and **history** props to the wrapped component whenever it renders.
 
