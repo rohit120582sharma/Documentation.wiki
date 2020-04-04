@@ -4,7 +4,7 @@ A router allows your application to navigate between different components, chang
 
 React is a popular library for building SPAs. However, as React focuses only on building user interfaces, it doesn’t have a built-in solution for routing.
 
-React Router is the most popular routing library for React. It’s a third-party library that’s widely popular for its design and simplicity.
+**React Router** is the most popular routing library for React. It’s a third-party library that’s widely popular for its design and simplicity.
 
 It comprises three packages: **react-router**, **react-router-dom**, and **react-router-native**.
 
@@ -39,9 +39,16 @@ There are three primary categories of components in React Router:
 
 
 ### Routers
-The **\<BrowserRouter>** uses the HTML5 History API to keep track of your router history. Do use a **\<BrowserRouter>** if you have a server that responds to requests.
+**react-router-dom** provides **\<BrowserRouter>** and **\<HashRouter>** routers. The main difference between the two is the way they store the URL and communicate with your web server.
 
-Wrap the **\<BrowserRouter>** component around the **App** component.
+#### \<BrowserRouter>
+* A **\<BrowserRouter>** uses regular URL paths. These are generally the best-looking URLs, but they require your server to be configured correctly. Specifically, your web server needs to serve the same page at all URLs that are managed client-side by React Router.
+* The **\<BrowserRouter>** uses the HTML5 History API to keep track of your router history. Do use it if you have a server that responds to requests.
+
+#### \< HashRouter >
+* A **\<HashRouter>** stores the current location in the hash portion of the URL, so the URL looks something like `http://example.com/#/your/page`. Since the hash is never sent to the server, this means that no special server configuration is needed.
+
+To use a router, just make sure it is rendered at the root of your element hierarchy. Typically you’ll wrap your top-level **\<App>** element in a router, like this:
 
 ```javascript
 /* -----------------------
