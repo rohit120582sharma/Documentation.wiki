@@ -1,4 +1,4 @@
-## Getting route parameters
+## Route Parameters
 When a **\<Route>** matches, it passes the **location**, **match**, and **history** objects to the rendered component as props.
 
 ```javascript
