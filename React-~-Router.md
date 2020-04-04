@@ -61,20 +61,21 @@ ReactDOM.render((
 
 
 ### Route Matching
-There are two route matching components: **\<Route>** and **\<Switch>**.
+There are two route matching components: **\<Route>** and **\<Switch>**
 
-#### Route Component
-The **\<Route>** component is the most important component in React router. It renders some UI if the current location matches the route’s path. Ideally, a **\<Route>** component should have a prop named path, and if the pathname is matched with the current location, it gets rendered.
-
-The path is used to identify the portion of the URL that the router should match. It uses the Path-to-RegExp library to turn a path string into a regular expression. It will then be matched against the current location.
-
-The **\<Route>** has three props that you can you use to define what gets rendered: **\<Route component>**, **\<Route render>**, **\<Route children>**
+#### \<Route>
+* The **\<Route>** component is the most important component in React router. It renders some UI if the current location matches the route’s path. Ideally, a **\<Route>** component should have a prop named path, and if the pathname is matched with the current location, it gets rendered.
+* The path is used to identify the portion of the URL that the router should match. It uses the Path-to-RegExp library to turn a path string into a regular expression. It will then be matched against the current location.
+* The **\<Route>** has three props that you can you use to define what gets rendered: **\<Route component>**, **\<Route render>**, **\<Route children>**
 
 
-#### Switch Component
-When multiple **\<Route>** are used together, all the routes that match are rendered inclusively.
+#### \<Switch>
+* When multiple **\<Route>** are used together, all the routes that match are rendered inclusively.
+* The **\<Switch>** component is used to group **\<Route>** together. With **\<Switch>**, only the first child **\<Route>** that matches the location gets rendered.
 
-The **\<Switch>** component is used to group **\<Route>** together. With **\<Switch>**, only the first child **\<Route>** that matches the location gets rendered.
+
+#### Route Params
+* Params are placeholders in the URL that begin with a colon, like the **:id** param defined in the route in this example. A similar convention is used for matching dynamic segments in other popular web frameworks like Rails and Express.
 
 ```javascript
 /* -----------------------
@@ -100,11 +101,14 @@ import { Route, Switch } from 'react-router-dom';
 ### Navigation
 There are three navigation components: **\<Link>**, **\<NavLink>**, and **\<Redirect>**
 
-A **\<Link>** component creates a link in the application. Wherever you render a **\<Link>**, an anchor (**\<a>**) will be rendered in your application’s HTML. However, using anchor links would result in a browser refresh, which we don’t want. So instead, we can use **\<Link>** to navigate to a particular URL and have the view re-rendered without a browser refresh.
+#### \<Link>
+* A **\<Link>** component creates a link in the application. Wherever you render a **\<Link>**, an anchor (**\<a>**) will be rendered in your application’s HTML. However, using anchor links would result in a browser refresh, which we don’t want. So instead, we can use **\<Link>** to navigate to a particular URL and have the view re-rendered without a browser refresh.
 
-The **\<NavLink>** is a special type of **\<Link>** that can style itself as “active” when its to prop matches the current location.
+#### \<NavLink>
+* The **\<NavLink>** is a special type of **\<Link>** that can style itself as “active” when its to prop matches the current location.
 
-Any time that you want to force navigation, you can render a **\<Redirect>**. When a **\<Redirect>** renders, it will navigate using its prop.
+#### \<Redirect>
+* Any time that you want to force navigation, you can render a **\<Redirect>**. When a **\<Redirect>** renders, it will navigate using its prop.
 
 ```javascript
 /* -----------------------
