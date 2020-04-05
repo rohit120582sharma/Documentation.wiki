@@ -45,7 +45,7 @@ There are three primary categories of components in React Router:
 * A **\<BrowserRouter>** uses regular URL paths. These are generally the best-looking URLs, but they require your server to be configured correctly. Specifically, your web server needs to serve the same page at all URLs that are managed client-side by React Router.
 * The **\<BrowserRouter>** uses the HTML5 History API to keep track of your router history. Do use it if you have a server that responds to requests.
 
-#### \< HashRouter >
+#### \<HashRouter>
 * A **\<HashRouter>** stores the current location in the hash portion of the URL, so the URL looks something like `http://example.com/#/your/page`. Since the hash is never sent to the server, this means that no special server configuration is needed.
 
 To use a router, just make sure it is rendered at the root of your element hierarchy. Typically you’ll wrap your top-level **\<App>** element in a router, like this:
