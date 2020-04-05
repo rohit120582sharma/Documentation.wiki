@@ -31,25 +31,25 @@ Do use a \<HashRouter> if you are using a static file server.
 
 
 ## Route Matching
-### Route Component
+### \<Route>
 Its most basic responsibility is to render some UI when a location matches the route’s path.
 
 * There are 3 ways to render something with a \<Route>. Each is useful in different circumstances. You should use only one of these props on a given \<Route>.
-    * **component** - A React component to render only when the location matches. It will be rendered with `route props`. When you use component (instead of render or children, below) the router uses `React.createElement` to create a new `React element` from the given component. This results in the existing component unmounting and the new component mounting instead of just updating the existing component.
+    * **component** - A React component to render only when the location matches. It will be rendered with **route props**. When you use component (instead of render or children, below) the router uses React.createElement to create a new "React element" from the given component. This results in the existing component unmounting and the new component mounting instead of just updating the existing component.
     * **render** - This expects a function that returns a JSX when the location matches the route’s path. This allows for convenient inline rendering and wrapping without the undesired remounting explained above.
     * **children** - It is similar to render. However, children gets rendered regardless of whether the path is matched with the location or not.
 
 * **path: string**
-    * Any valid URL path that path-to-regexp understands. Routes without a path always match.
+    * Any valid URL path that **path-to-regexp** understands. Routes without a path always match.
 
 * **exact: bool**
-    * When true, will only match if the path matches the location.pathname exactly.
+    * When true, will only match if the path matches the **location.pathname** exactly.
 
 * **sensitive: bool**
     * When true, will match if the path is case sensitive.
 
 * **strict: bool**
-    * When true, a path that has a trailing slash will only match a location.pathname with a trailing slash. This has no effect when there are additional URL segments in the location.pathname.
+    * When true, a path that has a trailing slash will only match a **location.pathname** with a trailing slash. This has no effect when there are additional URL segments in the location.pathname.
 
 ```javascript
 # Path		location.pathname	matches
@@ -87,11 +87,11 @@ Provides declarative, accessible navigation around your application.
 
 
 
-### NavLink Component
+### \<NavLink>
 A special version of the \<Link> that will add styling attributes to the rendered element when it matches the current URL.
 
 * **activeClassName: string**
-    * The class to give the element when it is active. The default given class is `active`. This will be joined with the className prop.
+    * The class to give the element when it is active. The default given class is "active". This will be joined with the className prop.
 
 * **activeStyle: object**
     * The styles to apply to the element when it is active.
@@ -106,7 +106,7 @@ A special version of the \<Link> that will add styling attributes to the rendere
 
 
 
-### Redirect Component
+### \<Redirect>
 Rendering a \<Redirect> will navigate to a new location. The new location will override the current location in the history stack, like server-side redirects (HTTP 3xx) do.
 
 * **to: string / to: object**
@@ -134,7 +134,7 @@ Rendering a \<Redirect> will navigate to a new location. The new location will o
 
 
 ### match
-A match object contains information about how a <Route path> matched the URL. match objects contain the following properties:
+A match object contains information about how a \<Route path> matched the URL. match objects contain the following properties:
 
 * **params** - (object) Key/value pairs parsed from the URL corresponding to the dynamic segments of the path
 * **isExact** - (boolean) true if the entire URL was matched (no trailing characters)
