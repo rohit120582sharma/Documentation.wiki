@@ -199,7 +199,7 @@ Welcome to the Documentation wiki!
     * [React Router](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router)
     * [Router Features](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Features)
     * [Router APIs](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-API)
-    * [Router Redux](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Redux)
+    * [Redux Integration](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Redux-Integration)
     * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Code-Splitting)
 * Testing
     * [Jest](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Jest)
