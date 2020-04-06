@@ -197,8 +197,10 @@ Welcome to the Documentation wiki!
     * [React-Redux-Form](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux-Form)
 * Routing
     * [React Router](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router)
-    * [Features](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Features)
-    * [Lazy Loading](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Lazy-Loading)
+    * [Router Features](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Features)
+    * [Router APIs](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-API)
+    * [Router Redux](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Redux)
+    * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Code-Splitting)
 * Testing
     * [Jest](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Jest)
     * [Enzyme](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Enzyme)
