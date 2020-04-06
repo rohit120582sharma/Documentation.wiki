@@ -1,6 +1,6 @@
 Instead of downloading the entire app before users can use it, code splitting allows you to split your code into small chunks which you can then load on demand.
 
-It is also referred as _**lazy loading_**. So lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints, and then loading it once the user has done something that requires, or will require, a new block of code. This speeds up the initial load of the application and lightens its overall weight as some blocks may never even be loaded.
+It is also referred as **lazy loading**. So lazy loading is a great way to optimize your site, and it does that by splitting your code at logical breakpoints, and then loading it once the user has done something that requires, or will require, a new block of code. This speeds up the initial load of the application and lightens its overall weight as some blocks may never even be loaded.
 
 <br />
 
@@ -25,61 +25,51 @@ We have 2 options for loading components with dynamic imports:
 * Component level splitting
 
 
-```JavaScript
-// LazyLoad.js
+```javascript
+// asyncComponent.js
 import React, { Component } from 'react';
 
-class LazyLoad extends Component {
-	let state = {
-		AsyncComponent: null
-	}
-
-	componentDidMount(){
-		this.props
-			.loadComponent()
-			.then((module)=>{
-				this.setState((prevState, prevProps)=>{
-					return {
-						AsyncComponent: module.default
-					};
-				});
-			});
-	}
-	render(){
-		const {AsyncComponent} = this.state;
-		const {loader, ...childProps} = this.props;
-
-		if(AsyncComponent){
-			return (<AsyncComponent {...childProps} />);
-		}
-		if(loader){
-			const Loader = loader;
-			return (<Loader />);
-		}
-		return null;
-	}
+const asyncComponent = (importComponent) => {
+  return class extends Component {
+    state = {
+      component: null
+    }
+    componentDidMount(){
+      importComponent()
+        .then(cmp => {
+          this.setState({component: cmp.default});
+        })
+        .catch(e => console.error);
+    }
+    render(){
+      const Component = this.state.component;
+      return (Component) ? <Component {...this.props} /> : null;
+    }
+  }
 }
-export default LazyLoad;
+
+export default asyncComponent;
 ```
 
-```JavaScript
+```javascript
 // App.js
 import React, { Component } from 'react';
-import LazyLoad from './LazyLoad';
+import asyncComponent from './asyncComponent';
 import Loader from './Loader';
 
+const AsyncComponent = asyncComponent(() => {
+  return import('./someFile.js');
+});
+
 class App extends Component {
-	render(){
-		return (
-			<LazyLoad
-				loadComponent={
-					() => import('./someFile.js')
-				}
-				loader = {Loader} />
-		);
-	}
+  render(){
+    return (
+      <AsyncComponent loader={Loader} />
+    );
+  }
 }
 export default App;
 ```
+
 ***
 <br />
