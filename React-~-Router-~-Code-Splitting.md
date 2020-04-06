@@ -7,15 +7,23 @@ It is also referred as **lazy loading**. So lazy loading is a great way to optim
 
 ## Setup
 
-First we would require to configure [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Code-Splitting#dynamic-imports--lazy-loading) & [Babel](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Babel) and then provide to support dynamic _**import()**_ with following presets and plugins for transpiling the code:
-* [babel-plugin-syntax-dynamic-import](https://babeljs.io/docs/en/babel-plugin-syntax-dynamic-import)
-* [babel-preset-stage-2](https://babeljs.io/docs/en/babel-preset-stage-2)
+First we would require to configure [Webpack](https://github.com/rohit120582sharma/Documentation/wiki/Webpack-~-Code-Splitting#dynamic-imports--lazy-loading) & [Babel](https://github.com/rohit120582sharma/Documentation/wiki/Babel) and then provide with following presets and plugins for transpiling the code to support dynamic **import()**:
+* [@babel/preset-react](https://babeljs.io/docs/en/babel-preset-react)
+* [@babel/plugin-syntax-dynamic-import](https://babeljs.io/docs/en/babel-plugin-syntax-dynamic-import/)
+    * This is a syntax-only plugin, meaning Babel won’t do any additional transformations. The plugin simply allows Babel to parse dynamic imports so webpack can bundle them as a code split.
 
-Now the project setup supports code splitting via dynamic _**import()**_. The _**import()**_ function-like form takes the _module_ name as an argument and returns a _Promise_ which always resolves to the namespace object of the module.
+Your **.babelrc** should look something like this:
+```json
+{
+  "presets": ["@babel/preset-react"],
+  "plugins": ["@babel/plugin-syntax-dynamic-import"]
+}
+```
+
+Now the project setup supports code splitting via dynamic **import()**. The import() function-like form takes the **module** name as an argument and returns a **Promise** which always resolves to the namespace object of the module.
 
 We have 2 options for loading components with dynamic imports:
-
-* **[react-loadable](https://github.com/jamiebuilds/react-loadable)** - It is a small library that makes component-centric code splitting incredibly easy in React. `Loadable` is a higher-order component (a function that creates a component) which lets you dynamically load any module before rendering it into your app.
+* **[loadable-components](https://github.com/gregberge/loadable-components)** - It  is a library for loading components with dynamic imports. It handles all sorts of edge cases automatically and makes code splitting simple!
 * Custom higher order component
 
 <br />
