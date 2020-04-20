@@ -200,6 +200,11 @@ Welcome to the Documentation wiki!
     * [Router Features](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Features)
     * [Router APIs](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-API)
     * [Redux Integration](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Redux-Integration)
+* Performance
+    * Avoid Reconciliation
+        * [Overview]()
+        * [shouldComponentUpdate]()
+        * [React.memo()]()
     * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Code-Splitting)
 * Testing
     * [Jest](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Jest)
