@@ -85,6 +85,7 @@ function Example() {
       setY(e.clientY);
     }
     window.addEventListener('mousemove', logMousePosition);
+
     // Treated as componentWillUnmount
     return () => {
       console.log('Component unmounting code');
