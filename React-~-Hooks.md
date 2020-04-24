@@ -37,6 +37,7 @@ function Example() {
     <div>
       <p>You clicked {count} times</p>
       <button onClick={() => setCount(count + 1)}>Click me</button>
+      <button onClick={() => setCount(prevCount => (prevCount + 2))}>Click me to add count+2</button>
     </div>
   );
 }
