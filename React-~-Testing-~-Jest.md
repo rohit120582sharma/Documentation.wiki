@@ -1,7 +1,6 @@
-# Introduction
-Jest is a JavaScript unit testing framework which is a super version of Jasmine.
+**Jest** is a JavaScript unit testing framework which is a super version of Jasmine.
 
-Jest is a framework and not a library. It comes with a test runner, assertion library, and good mocking support. A pretty comprehensive all-in-one testing framework which is kind of equivalent to Mocha (test runner) + Chai (assertion library) + Sinon (spies, mocks) + Istanbul (coverage).
+**Jest** is a framework and not a library. It comes with a test runner, assertion library, and good mocking support. A pretty comprehensive all-in-one testing framework which is kind of equivalent to Mocha (test runner) + Chai (assertion library) + Sinon (spies, mocks) + Istanbul (coverage).
 
 Place your tests in a **__tests__** folder, or name your test files with a **.spec.js** or **.test.js** extension. Whatever you prefer, Jest will find and run your tests.
 
@@ -21,32 +20,25 @@ Place your tests in a **__tests__** folder, or name your test files with a **.sp
 
 
 # Setup
+### Installation
+```bash
+$ npm i --save-dev jest jest-dashboard
 
-## Installation
-Install Jest and dependencies:
-```console
-npm i --save-dev jest jest-dashboard
-```
+# If using "React-Native":
+$ npm i --save-dev jest-react-native
 
-If using React-Native:
-```console
-npm i --save-dev jest-react-native
-```
+# If using babel, install as below and don't forget to add a ".babelrc" file in your project's root folder.
+$ npm i --save-dev babel-jest babel-core regenerator-runtime
 
-If using babel, install as below and don't forget to add a **.babelrc** file in your project's root folder.
-```console
-npm i --save-dev babel-jest babel-core regenerator-runtime
-```
-
-If using enzyme:
-```console
-npm i --save-dev jest-enzyme
+# If using enzyme:
+$ npm i --save-dev jest-enzyme
 ```
 <br />
 
 
-## Configuration
-```JavaScript
+
+### Configuration
+```javascript
 /**
  * jest.config.js
  * Remove jest configuration from package.json and create this config file
@@ -74,19 +66,16 @@ module.exports = {
 <br />
 
 
-## Run
-```console
-npm run jest
-```
 
-Watch mode
-```console
-npm run jest --watch
-```
+### Run
+```bash
+$ npm run jest
 
-Coverage Reporting. Also check **coverage/lcov-report/index.html** file for report
-```console
-npm run jest --coverage
+# Watch mode
+$ npm run jest --watch
+
+# Coverage Reporting. Also check "coverage/lcov-report/index.html" file for report
+$ npm run jest --coverage
 ```
 
 ***
@@ -100,20 +89,20 @@ npm run jest --coverage
 
 # Jest API
 The Jest API focusses more on the ability to define tests, make assertions, and create mocks.
-* `describe`: defines a test suite.
-* `it`: defines a test.
-* `beforeEach`: defines an entry hook before running each test.
-* `expect`: makes an assertion.
-* `jest.fn()`: creates a mock function.
+* **describe**: defines a test suite.
+* **it**: defines a test.
+* **beforeEach**: defines an entry hook before running each test.
+* **expect**: makes an assertion.
+* **jest.fn()**: creates a mock function.
 
 Several methods are available for assertions.
-* `toEqual`: checks if two objects have the same value.
-* `toBe`: checks if two objects have the same value and type.
-* `toBeDefined`: checks if the object is defined.
-* `toContain`: checks if an item is present in a list.
-* `toBeCalled`: checks if a mock function is called.
+* **toEqual**: checks if two objects have the same value.
+* **toBe**: checks if two objects have the same value and type.
+* **toBeDefined**: checks if the object is defined.
+* **toContain**: checks if an item is present in a list.
+* **toBeCalled**: checks if a mock function is called.
 
 There are useful methods on the mock.
-* `mockImplementation`: provides an implementation for the mock function.
-* `mockReturnValue`: returns a value when the mock function is called.
+* **mockImplementation**: provides an implementation for the mock function.
+* **mockReturnValue**: returns a value when the mock function is called.
 
