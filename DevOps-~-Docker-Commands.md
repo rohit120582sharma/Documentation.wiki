@@ -22,6 +22,7 @@ $ docker rmi <image-name>
 $ docker rmi $(docker images -q -f dangling=true)
 ```
 
+***
 <br />
 
 
