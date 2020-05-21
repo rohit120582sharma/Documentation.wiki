@@ -70,12 +70,12 @@ It is a Software Development approach which involves **Continuous Development**,
 ### Continuous Deployment
 * It is basically a combination of two parts: **Configuration Management** and **Containerization**.
 * It is responsible to deploy the application latest version on test or production environment.
-* Configuration Management
+* **Configuration Management**
     * Establish and maintain the configuration of your server which will be compatible with your application functional requirements and performance.
     * Releasing deployments to the server.
     * Scheduling updates on all servers.
     * Maintain configuration consistency on all servers.
-* Containerization
+* **Containerization**
     * It is a set of tools which will maintain the consistency across the environments.
     * It is a set of tools which is required to run my application in a single container on all my servers.
     * **Docker** is the first containerization tool.
