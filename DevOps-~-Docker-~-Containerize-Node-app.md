@@ -1,4 +1,4 @@
-## Create a "Dockerfile" file in the project
+### Create a "Dockerfile" file in the project
 ```
 FROM node:alpine
 
@@ -17,11 +17,7 @@ CMD ["npm", "run", "start"]
 
 
 
-
-
-
-
-## Create a "docker-compose.yml" file to build an image in the project
+### Create a "docker-compose.yml" file to build an image in the project
 ```
 version: '3'
 services:
@@ -54,11 +50,7 @@ volumes:
 
 
 
-
-
-
-
-## Run the app
+### Run the app
 ```bash
 $ docker-compose up --build
 ```
