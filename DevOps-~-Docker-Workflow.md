@@ -43,12 +43,12 @@ $ docker rmi $(docker images -q -f dangling=true)
 
 ```bash
 # Creating and starting a container from an image
-$ docker run <image-name>
 # --name: to tag the container name
 # -it: to make an interaction with a container
 # -d: to detach a container on start
 # -p: to publish the host IP and the host port to the container port
 # -v: to define and share the volume across containers
+$ docker run <image-name>
 $ docker run --name <container-name> -p 3000:3000 <image-name>
 $ docker run -it <image-name> sh
 
@@ -85,5 +85,6 @@ $ docker exec -it <container-id> <command>
 $ docker exec -it <container-id> sh
 
 # Creating image out of a container. It will return a newly created image-id
-$ docker commit -c 'CMD ["<command-name>"]' <container-id>
+# $ docker commit -c <startup-command> <container-id>
+$ docker commit -c 'CMD ["redis-server"]' <container-id>
 ```
