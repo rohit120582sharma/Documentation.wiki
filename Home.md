@@ -437,10 +437,10 @@ Welcome to the Documentation wiki!
     * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker)
     * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker#docker-architecture)
     * [Local Workflow](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Workflow)
-    * [Basic Commands](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Workflow#docker-commands)
+    * [CLI Commands](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Commands)
     * [Dockerise an app (Build a custom image)](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Dockerise-an-app)
-    * Data management in Docker container
-        * [Volumes](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Data-Management)
-        * [Bind Mounts](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Data-Management)
+    * [Data management in Docker container](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Data-Management)
+        * [Volumes](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Data-Management#volumes)
+        * [Bind Mounts](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Data-Management#bind-mounts)
 
 <br />
