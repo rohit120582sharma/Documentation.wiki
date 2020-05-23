@@ -8,6 +8,9 @@ PM2 has many features including:
 * Monitoring capabilities of the process.
 * An auto restart if the system reaches max memory limit or it crashes.
 
+#### References
+* [Never run directly against Node in production](https://www.freecodecamp.org/news/you-should-never-ever-run-directly-against-node-js-in-production-maybe-7fdfaed51ec6/)
+
 <br />
 
 
