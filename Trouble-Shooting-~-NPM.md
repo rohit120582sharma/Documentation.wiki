@@ -18,7 +18,7 @@ Use `sudo` (superhero) prefix for permission
 
 # ENOTFOUND
 ### Problem
-```Console
+```
 error code ENOTFOUND
 18 error errno ENOTFOUND
 19 error network request to https://registry.npmjs.org/create-react-native-app failed, reason: getaddrinfo ENOTFOUND proxy.corp.globant.com proxy.corp.globant.com:3128
@@ -32,9 +32,9 @@ error code ENOTFOUND
 ### Solution
 clear/comment the below code from `C:\Users\<user-name>\.npmrc` file
 
-````
+```
 proxy=http://proxy.corp.globant.com:3128/
 https-proxy=http://proxy.corp.globant.com:3128
-````
+```
 
 
