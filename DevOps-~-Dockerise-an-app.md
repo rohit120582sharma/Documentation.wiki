@@ -10,14 +10,14 @@ FROM node:alpine as builder
 # Set the working directory
 WORKDIR /usr/src/app
 
-# Copy the file from your host to your current location in image filesystem
-COPY package.json .
+# Copy the file from your host to current location in image filesystem
+COPY package.json ./
 
 # Run the command inside your image filesystem to install dependencies
 RUN npm install
 
 # Copy the rest of your app's source code from your host to your image filesystem
-COPY . .
+COPY ./ ./
 
 # Inform Docker that the container is listening on the specified port at runtime
 EXPOSE 8080
