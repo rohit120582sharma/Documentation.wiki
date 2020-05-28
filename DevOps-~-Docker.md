@@ -9,6 +9,7 @@ Docker is more lightweight and fast than **VM (Virtual machines)** and boots up 
 ### References
 * [Docker Tutorial in Hindi](https://www.youtube.com/watch?v=Gw2Jrid4SaQ)
 * [Docker for beginners](https://intellipaat.com/blog/tutorial/devops-tutorial/docker-tutorial/)
+* [Docker blog](https://www.linode.com/docs/applications/containers/)
 
 ***
 <br />
