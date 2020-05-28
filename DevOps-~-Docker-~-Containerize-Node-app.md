@@ -17,7 +17,7 @@ CMD ["npm", "run", "start"]
 
 
 
-### Create a "docker-compose.yml" file to build an image in the project
+### Create a "docker-compose.yml" file
 ```
 version: '3'
 services:
@@ -51,11 +51,12 @@ volumes:
 
 
 ### Run the app
+Run Docker Compose from the same directory:
 ```bash
 $ docker-compose up --build
 ```
 
-Then you can hit [http://localhost:3000](http://localhost:3000) in your browser.
+You now have a MongoDB container and Node container running on your host. Navigate to [http://localhost:3000](http://localhost:3000) in a web browser to see your application. You can also use `docker ps` to further explore the resulting configuration.
 
 
 
