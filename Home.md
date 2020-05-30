@@ -342,7 +342,10 @@ Welcome to the Documentation wiki!
 * Web Server
     * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Web-Server)
     * [Terminology](https://github.com/rohit120582sharma/Documentation/wiki/Server-~-Terminology)
-    * [HTTP](https://github.com/rohit120582sharma/Documentation/wiki/HTTP)
+    * APIs
+        * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction)
+        * [REST](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction#rest)
+        * [HTTP](https://github.com/rohit120582sharma/Documentation/wiki/HTTP)
 * [Shell command]()
 * [SSH]()
 * [Setting up a VPS (Digital Ocean)]()
