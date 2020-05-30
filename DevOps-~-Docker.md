@@ -29,6 +29,10 @@ The Docker client and daemon can run on the same system, or you can connect a Do
 
 <br />
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/docker-architecture.png" />
+</div>
+
 
 
 ## Docker Client
