@@ -344,8 +344,12 @@ Welcome to the Documentation wiki!
     * [Terminology](https://github.com/rohit120582sharma/Documentation/wiki/Server-~-Terminology)
     * APIs
         * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction)
-        * [REST](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction#rest)
-        * [HTTP](https://github.com/rohit120582sharma/Documentation/wiki/HTTP)
+        * [REST API](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction#rest)
+    * HTTP
+        * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/HTTP)
+        * [Message Structure](https://github.com/rohit120582sharma/Documentation/wiki/HTTP#http-message)
+        * [Headers](https://github.com/rohit120582sharma/Documentation/wiki/HTTP#http-headers)
+        * [Status code](https://github.com/rohit120582sharma/Documentation/wiki/HTTP#http-status-code)
 * [Shell command]()
 * [SSH]()
 * [Setting up a VPS (Digital Ocean)]()
