@@ -28,16 +28,22 @@
 1. Start the MongoDB server on a local server
 ```bash
 $ mongod --config /usr/local/etc/mongod.conf --fork
+
+# Get the list of all running process
+$ ps aux | grep -v grep | grep mongod
+
+# Kill any running process by PID
+$ kill -9 <PID>
 ```
 
 <br />
 
 2. You can use **Shell** to connect to running server
 ```bash
-## start the Shell
+# start the Shell
 $ mongo --port 27017
 
-## Shell commands to use the database
+# Shell commands to use the database
 > show dbs
 > use <database>
 > show collections
