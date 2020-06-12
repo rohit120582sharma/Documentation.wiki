@@ -4,6 +4,10 @@
 * MongoDB is a **schemaless** document store, but you should always use schemas if you don't want to go crazy.
 * **MongoDB Atlas** is a cloud solution and **Compass** is a GUI tool to connect to database and look into it.
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/mongodb_architecture.png" alt="MongoDB Architecture" />
+</div>
+
 ***
 <br />
 
