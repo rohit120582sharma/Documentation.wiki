@@ -15,38 +15,13 @@
 
 
 
-## Setup MongoDB Server
-1. First be sure you have the right MongoDB version from [MongoDB](https://www.mongodb.org/downloads) and [Node.js](http://nodejs.org/) installed. You can install MongoDB via Homebrew as well.
-
-```bash
-$ brew install mongodb
-```
-
-2. Create a database directory to store MongoDB data
-
-```bash
-## create a directory
-$ sudo mkdir -p /data/db
-
-## configure the path. If you get permission issue, then add Sudo before the command
-$ mongod --dbpath "/data/db"
-
-## set the right permission on this directory
-$ sudo chown -R `id -un` /data/db
-```
-
-***
-<br />
-
-
-
-
-
-## Start MongoDB Server
+## Connect to MongoDB
 1. Start the MongoDB server on a local server
 ```bash
-$ mongod
+$ mongod --config /usr/local/etc/mongod.conf --fork
 ```
+
+<br />
 
 2. You can use **Shell** to connect to running server
 ```bash
@@ -60,15 +35,9 @@ $ mongo --port 27017
 > db.<collection>.find()
 ```
 
-***
 <br />
 
-
-
-
-
-## Connect to MongoDB
-Use **MongoDB driver** for Node to connect to running MongoDB server from the node application
+3. Use **MongoDB driver** for Node to connect to running MongoDB server from the node application
 
 ```bash
 $ npm install mongodb --save
@@ -76,14 +45,23 @@ $ npm install mongodb --save
 ```javascript
 const MongoClient = require('mongodb').MongoClient;
 
+// Connection URL
 const url = 'mongodb://localhost:27017';
+
+// Database Name
 const dbName = 'myproject';
+
+// Create a new MongoClient
 const client = new MongoClient(url);
 
+// Use connect method to connect to the Server
 client.connect(function(err) {
-	console.log("Connected successfully to server");
-	const db = client.db(dbName);
-	client.close();
+  assert.equal(null, err);
+  console.log("Connected successfully to server");
+
+  const db = client.db(dbName);
+
+  client.close();
 });
 ```
 
