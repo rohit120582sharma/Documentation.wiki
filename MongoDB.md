@@ -6,6 +6,13 @@
 * It is a cross platform database and can be installed across different platforms like Windows, Linux etc.
 * **MongoDB Atlas** is a cloud solution and **Compass** is a GUI tool to connect to database and look into it.
 
+<br />
+
+### Features
+* MongoDB supports multiple **Storage Engines**. Storage Engines manages how data is saved in memory and on disk when we save data in form of documents.
+* **Sharding** is a major feature of MongoDB. Horizontal Scalability is possible due to sharding.
+* It provides an automatic failover mechanism, as data is restored through backup(replica) copy if server fails.
+
 <div align="center">
 <img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/mongodb_architecture.png" alt="MongoDB Architecture" />
 </div>
