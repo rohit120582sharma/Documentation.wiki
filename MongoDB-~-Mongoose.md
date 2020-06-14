@@ -1,8 +1,14 @@
-Mongoose is an **"Object Document Mapper" (ODM)** library that is commonly used in a Node.js application with a MongoDB database.
+Mongoose is an **"Object Data Modeling" (ODM)** library for MongoDB and Node.js.
 
-Mongoose provides a straight-forward, schema-based solution to model your application data. It includes built-in type casting, validation, query building, business logic hooks and more, out of the box.
+Mongoose provides a straight-forward, **schema-based** solution to model your application data. It includes built-in type casting, validation, query building, business logic hooks and more, out of the box.
 
-The core concepts are that we work with **schemas** and **models** where we define how our data should look like. This means that Mongoose allows you to define schemas with strongly typed data. Once a schema is defined, Mongoose lets you create a model based on a specific schema. A Mongoose Model is then mapped to a MongoDB Document via the Model's schema definition.
+The core concepts are that we work with **schemas** and **models** where we define how our data should look like.
+
+A Mongoose model is a wrapper on the Mongoose schema. A Mongoose schema defines the structure of the document with type casting, default values, validators, etc., whereas a Mongoose model provides an interface to the database for creating, querying, updating, deleting records, etc.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/mongodb_mongoose_architect.jpg" alt="Mongoose Architecture" />
+</div>
 
 ***
 <br />
