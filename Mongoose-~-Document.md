@@ -27,13 +27,13 @@ Population is the process of automatically replacing the specified paths in the 
 
 ```javascript
 async function getBookById() {
-    const author = await Author.create({
+    const author = await new Author({
         name: {
             firstName: 'Rohit',
             lastName: 'Sharma'
         }
     });
-    const book = await Book.create({
+    const book = await new Book({
         title: 'Hum log',
         author: author._id
     });
@@ -55,7 +55,8 @@ async function getBookById() {
 It is like getter/setter method. The field is not saved in database instead it is computed when used.
 
 ```javascript
-authorSchema.virtual('fullName')
+authorSchema
+    .virtual('fullName')
     .get(function() {
         return `${this.name.firstName} ${this.name.lastName}`;
     });
@@ -65,21 +66,18 @@ authorSchema.virtual('fullName')
 ### 2. Middlewares
 
 ```javascript
+// It will run before the validation
 authorSchema.pre('validate', function() {
     console.log('Calls before validation...');
 });
 
-/**
- * It will run before saving the document in collection
- * It will not run before the validation
- */
+// It will run before saving the document in collection
+// It will not run before the validation
 authorSchema.pre('save', function() {
     console.log('Calls before save...');
 });
 
-/**
- * It will run after saving the document in collection
- */
+// It will run after saving the document in collection
 authorSchema.post('save', function() {
     console.log('Calls after save...');
 });
