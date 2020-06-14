@@ -64,9 +64,10 @@ The created object has a method called **save()**. Here we're dealing with an as
 MongoDB assigns a unique identifier to the object when saved as document in the collection.
 
 ```javascript
+// Create Author model
 const Author = mongoose.model('author', authorSchema);
 
-// Create Author
+// Create a document (an instance) using Author model
 const author = new Author({
     name: {
         firstName: 'Rohit',
@@ -75,6 +76,8 @@ const author = new Author({
     biography: 'My story',
     tags: ['vaporizing', 'talking']
 });
+
+// Save the document
 author.save()
     .then(data => console.log(data))
     .catch(err => console.error(err));
