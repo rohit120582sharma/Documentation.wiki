@@ -1,8 +1,7 @@
 * MongoDB is an open-source **NoSql** database.
 * It is a document-oriented database and stores data in **Binary JSON (BSON)** format.
-* In relational databases we have tables and rows, in MongoDB we have **collections** and **documents**. A document can contain sub-documents.
-* We don’t have relationships between documents.
 * It is a **schemaless** document store, but you should always use schemas if you don't want to go crazy.
+* In relational databases we have tables and rows, in MongoDB we have **collections** and **documents**. A document can contain sub-documents.
 * It is a cross platform database and can be installed across different platforms like Windows, Linux etc.
 * **MongoDB Atlas** is a cloud solution and **Compass** is a GUI tool to connect to database and look into it.
 
