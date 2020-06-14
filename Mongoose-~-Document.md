@@ -1,5 +1,5 @@
 ## Querying documents
-### 1. Logical queries, Regular expression, Pagination, Counting etc.
+#### 1. Logical queries, Regular expression, Pagination, Counting etc.
 
 ```javascript
 async function getAuthors(){
@@ -21,7 +21,7 @@ async function getAuthors(){
 }
 ```
 
-### 2. Querying association with populates
+#### 2. Querying association with populates
 
 Population is the process of automatically replacing the specified paths in the document with document(s) from other collection(s).
 
@@ -51,7 +51,7 @@ async function getBookById() {
 
 
 ## Defining methods for documents
-### 1. Virtual
+#### 1. Virtual
 It is like getter/setter method. The field is not saved in database instead it is computed when used.
 
 ```javascript
@@ -63,7 +63,7 @@ authorSchema
 ```
 
 
-### 2. Middlewares
+#### 2. Middlewares
 
 ```javascript
 // It will run before the validation
@@ -84,7 +84,7 @@ authorSchema.post('save', function() {
 ```
 
 
-### 3. Instance methods
+#### 3. Instance methods
 Functions added to the **methods** property of a schema get compiled into the **Model** prototype and exposed on each document instance. But we still haven't saved anything to MongoDB. Each document can be saved to the database by calling its save method.
 
 ```javascript
