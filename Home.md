@@ -447,6 +447,7 @@ Welcome to the Documentation wiki!
 * Docker
     * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker)
     * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker#docker-architecture)
+    * [Installation](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Installation)
     * [Local Workflow](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Workflow)
     * [CLI Commands](https://github.com/rohit120582sharma/Documentation/wiki/DevOps-~-Docker-Commands)
     * Build a custom image
