@@ -58,8 +58,8 @@ It is a Software Development approach which involves **Continuous Development**,
 
 
 ### Continuous Delivery
-* It is related to Continuous Integration and refers to keeping your application deployable at any point.
-* It is the practice of keeping your codebase deployable at any point. Beyond making sure your application passes automated tests it has to have all the configuration necessary to push it into production.
+* CI + the entire software release process is automated, it may be composed of multiple stages, and deployment to production is manual.
+* It is the practice of keeping your application deployable at any point. Beyond making sure your application passes automated tests it has to have all the configuration necessary to push it into production.
 
 <br />
 
@@ -68,8 +68,9 @@ It is a Software Development approach which involves **Continuous Development**,
 
 
 ### Continuous Deployment
-* It is basically a combination of two parts: **Configuration Management** and **Containerization**.
+* CI + CD + fully automated deployment to production.
 * It is responsible to deploy the application latest version on test or production environment.
+* It is basically a combination of two parts: **Configuration Management** and **Containerization**.
 * **Configuration Management**
     * Establish and maintain the configuration of your server which will be compatible with your application functional requirements and performance.
     * Releasing deployments to the server.
