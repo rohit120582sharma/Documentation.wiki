@@ -17,7 +17,8 @@ HTTP is stateless that means each individual request is unique and no request is
 
 
 
-## HTTP Message
+## HTTP Components
+### HTTP Message
 When client sends a message to server using HTTP, we refer to the message as HTTP request and the response sent by the server is called HTTP response.
 
 HTTP request message structure:
