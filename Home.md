@@ -338,18 +338,19 @@ Welcome to the Documentation wiki!
 
 <h1 align="center">Backend</h1>
 
-### Server
-* Web Server
+### Web Server
+* Overview
     * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Web-Server)
     * [Terminology](https://github.com/rohit120582sharma/Documentation/wiki/Server-~-Terminology)
-    * APIs
-        * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction)
-        * [REST API](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction#rest)
     * HTTP
         * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/HTTP)
         * [Message Structure](https://github.com/rohit120582sharma/Documentation/wiki/HTTP#http-message)
         * [Headers](https://github.com/rohit120582sharma/Documentation/wiki/HTTP#http-headers)
         * [Status code](https://github.com/rohit120582sharma/Documentation/wiki/HTTP#http-status-code)
+    * APIs
+        * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction)
+        * [API styles and standards](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction)
+        * [REST API](https://github.com/rohit120582sharma/Documentation/wiki/APIs-~-Introduction#rest)
 * [Shell command]()
 * [SSH]()
 * [Setting up a VPS (Digital Ocean)]()
