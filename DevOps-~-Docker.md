@@ -1,5 +1,7 @@
 **Docker** is a platform for developers and sysadmins to **build**, **run**, and **share** applications with containers. It allows developers to package up an application with all the parts it needs in a container, and then ship it out as one package.
 
+It makes really easy and really straightforward to install and run a software/program on any given computer.
+
 It is a computer program that performs operating-system-level virtualization, also known as **"containerization"**.
 
 Also it is an engine which is providing the execution environment to the containers.
