@@ -1,12 +1,8 @@
-**Nginx** is the open source web server. It is defined as an HTTP and reverse proxy server, a mail proxy server, and a generic TCP/UDP proxy server.
+**Nginx** is the open source web server. This is not just a robust, fast, high-performance web server that can work on low-profile, cheap hardware. It is also a **reverse-proxy**, **load balancer** server.
 
 It can work alongside other web serves (like Apache) as a reverse proxy. A **reverse proxy** is a service that stands between the client and the web servers. It receives the request from the client on behalf of real web server and sends it to the real web servers behind it for processing. When the response is received from the web servers after processing, it replies it back to the requesting client. Reverse proxies are used for performance and security reasons because it involves caching and other algorithms.
 
-Every feature can be activated/deactivated using modules. This makes it easier for the administrator to work with the required functionality only. Again, this provides security and performance enhancements.
-
-It uses the asynchronous way of serving requests. In traditional web servers (like IIS or Apache), a new thread is created for every request received. So if you have 1000 requests at the same time, that's 1000 threads working concurrently. If the maximum number of threads the server can handle is 1000, any further requests will have to wait till one of the previous requests has finished before it can get served. That means increasing the wait time. With Nginx, only one thread is used but it is based on events (more on that later) which greatly improves speed.
-
-It allows you to serve many protocols not just HTTP and HTTPS. You can use it to serve IMAP, POP3 and SMTP for mail protocols. Also the latest full-duplex WebSocket protocol is supported.
+**Nginx** was created for managing huge number of concurrent requests. It uses the asynchronous way of serving requests. In traditional web servers (like IIS or Apache), a new thread is created for every request received. So if you have 1000 requests at the same time, that's 1000 threads working concurrently. If the maximum number of threads the server can handle is 1000, any further requests will have to wait till one of the previous requests has finished before it can get served. That means increasing the wait time. With Nginx, only one thread is used but it is based on events (more on that later) which greatly improves speed.
 
 When using SSL, an extra overhead is required by the web server to decrypt/encrypt the content it receives and sends. With **Nginx** acting as a reverse proxy, you can offload this SSL work to be done on Nginx. The backend web server no longer has to work with SSL encrypted data; as reverse proxy will do that.
 
