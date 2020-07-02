@@ -1,35 +1,39 @@
 **Nginx** is the open source web server. This is not just a robust, fast, high-performance web server that can work on low-profile, cheap hardware. It is also a **reverse-proxy**, **load balancer** server.
 
-It can work alongside other web serves (like Apache) as a reverse proxy. A **reverse proxy** is a service that stands between the client and the web servers. It receives the request from the client on behalf of real web server and sends it to the real web servers behind it for processing. When the response is received from the web servers after processing, it replies it back to the requesting client. Reverse proxies are used for performance and security reasons because it involves caching and other algorithms.
-
-**Nginx** was created for managing huge number of concurrent requests. It uses the asynchronous way of serving requests. In traditional web servers (like IIS or Apache), a new thread is created for every request received. So if you have 1000 requests at the same time, that's 1000 threads working concurrently. If the maximum number of threads the server can handle is 1000, any further requests will have to wait till one of the previous requests has finished before it can get served. That means increasing the wait time. With Nginx, only one thread is used but it is based on events (more on that later) which greatly improves speed.
-
-When using SSL, an extra overhead is required by the web server to decrypt/encrypt the content it receives and sends. With **Nginx** acting as a reverse proxy, you can offload this SSL work to be done on Nginx. The backend web server no longer has to work with SSL encrypted data; as reverse proxy will do that.
-
-**Nginx** excels when it comes to serving large files or streaming media. As mentioned, other web servers create a thread for each new request. What is the request was to serve a 1 hour long video or download a several-gigabytes file? That will certainly block the thread till the download/stream is complete. Several thousands similar requests are enough to make further requests wait in a queue. However, because of the asynchronous nature of Nginx, this is never a problem.
+It is defined as an HTTP and reverse proxy server, a mail proxy server, and a generic TCP/UDP proxy server.
 
 In order to use and enjoy the power of Nginx, you don't have to drop your existing web server or to totally change your infrastructure. It can nicely fit into your setup and enhance it.
 
-***
 <br />
 
 
 
-
-
-
-
-## Nginx provides
-* **Speed**
-
-* **Acceleration**
-    * If you already have two or more web servers running the same application, Nginx can accelerate performance by routing traffic to those web servers in a way that enhances the overall speed.
+### What can Nginx do?
+* **Reverse Proxy**
+    * It can work alongside other web serves (like Apache) as a reverse proxy. A **reverse proxy** is a service that stands between the client and the web servers. It receives the request from the client on behalf of real web server and sends it to the real web servers behind it for processing. When the response is received from the web servers after processing, it replies it back to the requesting client. Reverse proxies are used for performance and security reasons because it involves caching and other algorithms.
 
 * **Load balancing**
     * A load balancer is a device/service that distributes traffic load on two or more web servers. That provides fault tolerance and increases performance. There are commercial hardware load balancers available but they are very expensive and somewhat complex to setup and service. Nginx can easily act as a robust load balancer that will cut off costs yet give you the needed load distribution.
 
 * **Scalable concurrent connections handling**
-    * Traditional web servers (like Apache and IIS) can serve incoming requests without a problem, until the number of concurrent requests reaches a certain limit (say 1000). Here concurrent requests refer to connections that are all using the server resources at the same time. Whenever this number rises, performance starts to degrade. That is because the way those servers were designed and the model by which they server web requests. Unfortunately, increasing the installed CPU cores and RAM will not give you the intended results. If 4 GB of RAM are sufficient for serving 1K of concurrent requests, 8 GB will not enable the server to handle 2K at the same level. Nginx does not suffer from this problem and it can easily handle increasing number of concurrent requests.
+    * Nginx was created for managing huge number of concurrent requests.
+    * It uses the asynchronous way of serving requests.
+    * In traditional web servers (like IIS or Apache), a new thread is created for every request received. So if you have 1000 requests at the same time, that's 1000 threads working concurrently. If the maximum number of threads the server can handle is 1000, any further requests will have to wait till one of the previous requests has finished before it can get served. That means increasing the wait time. With Nginx, only one thread is used but it is based on events (more on that later) which greatly improves speed.
+    * Traditional web servers (like Apache and IIS) can serve incoming requests without a problem, until the number of concurrent requests reaches a certain limit (say 1000). Here concurrent requests refer to connections that are all using the server resources at the same time. Whenever this number rises, performance starts to degrade. Nginx does not suffer from this problem and it can easily handle increasing number of concurrent requests.
+
+* **Serving large files or streaming media**
+    * As mentioned, other web servers create a thread for each new request. What is the request was to serve a 1 hour long video or download a several-gigabytes file? That will certainly block the thread till the download/stream is complete. Several thousands similar requests are enough to make further requests wait in a queue. However, because of the asynchronous nature of Nginx, this is never a problem.
+
+* **SSL encryption**
+    * When using SSL, an extra overhead is required by the web server to decrypt/encrypt the content it receives and sends. With **Nginx** acting as a reverse proxy, you can offload this SSL work to be done on Nginx. The backend web server no longer has to work with SSL encrypted data; as reverse proxy will do that.
+
+<br />
+
+
+
+### Some more advantages?
+* **Acceleration**
+    * If you already have two or more web servers running the same application, Nginx can accelerate performance by routing traffic to those web servers in a way that enhances the overall speed.
 
 * **The ability to operate on relatively cheap hardware**
     * Nginx can be deployed on servers with very limited hardware capabilities and still perform much better that its counterparts on the same hardware.
