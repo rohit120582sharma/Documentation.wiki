@@ -1,15 +1,15 @@
 ## Dev environment
 ### Create a "Dockerfile.dev" file to run in local machine
 ```
-FROM node:alpine
+FROM node:14.4.0
 
 WORKDIR /usr/src/app
 
-COPY package*.json ./
+COPY ./package*.json ./
 
 RUN npm install
 
-COPY . .
+COPY ./ ./
 
 CMD ["npm", "run", start"]
 ```
@@ -24,6 +24,7 @@ version: '3'
 services:
 	web:
 		container_name: react-dev-app
+		stdin_open: true
 		build:
 			context: .
 			dockerfile: Dockerfile.dev
@@ -33,19 +34,19 @@ services:
 			# don't try to map node_modules inside the container
 			- /usr/src/app/node_modules
 			# map current working directory in host machine to container
-			- .:/usr/src/app
-		stdin_open: true
+			- ./:/usr/src/app
 		# for Windows to detect changes
 		environment:
 			- CHOKIDAR_USEPOLLING=true
 	tests:
 		container_name: react-test-app
+		stdin_open: true
 		build:
 			context: .
 			dockerfile: Dockerfile.dev
 		volumes:
 			- /usr/src/app/node_modules
-			- .:/usr/src/app
+			- ./:/usr/src/app
 		# override the default command
 		command: ["npm", "run", "test"]
 ```
@@ -73,15 +74,15 @@ Then you can hit [http://localhost:3000](http://localhost:3000) in your browser.
 ### Create a "Dockerfile" file to run in the server
 ```bash
 # prepare the container for building react app
-FROM node:alpine
+FROM node:14.4.0
 
 WORKDIR /usr/src/app
 
-COPY package*.json ./
+COPY ./package*.json ./
 
 RUN npm install
 
-COPY . .
+COPY ./ ./
 
 RUN npm run build
 
