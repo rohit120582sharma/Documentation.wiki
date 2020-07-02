@@ -354,7 +354,21 @@ Welcome to the Documentation wiki!
 * [Shell command]()
 * [SSH]()
 * [Setting up a VPS (Digital Ocean)]()
-* [Nginx]()
+* **Nginx**
+    * Overview
+        * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Introduction)
+        * [Nginx vs. Apache](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Introduction#nginx-vs-apache)
+    * Setup
+        * [Local machine](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Setup#local-machine)
+        * [Remote machine (Server)](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Setup#remote-machine-server)
+        * [Controlling Nginx](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Controlling)
+    * Configuration
+        * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Configuration)
+        * [Configure Nginx as a Web Server](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Configuration#configure-nginx-as-a-web-server)
+    * Load balancing - Ensuring High Availability
+        * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Load-balancing)
+        * [Algorithms](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Load-balancing#how-load-balancing-occur)
+        * [Modifying the host headers](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Load-balancing#modifying-the-host-headers)
 * [Create & set up a node application on server]()
 * [Security]()
 
@@ -371,8 +385,8 @@ Welcome to the Documentation wiki!
 * [Installing with NVM]()
 * Trouble Shooting
     * [NPM](https://github.com/rohit120582sharma/Documentation/wiki/Trouble-Shooting-~-NPM)
-* ### Node : Web Server
-    * #### Express JS
+* **Node : Web Server**
+    * Express JS
         * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Express-JS)
         * [Env Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Environment-Configuration)
         * [Middleware](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-Middleware)
@@ -381,12 +395,12 @@ Welcome to the Documentation wiki!
             * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/Authentication-&-Authorization)
             * [JWT](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-JWT)
         * [Sessions & Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Sessions-&-Cookies)
-    * #### Scaling for performance optimization
+    * Scaling for performance optimization
         * [Clustering](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Clustering)
         * [PM2: Process Manager](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-PM2)
         * [Benchmarking Server Performance](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Benchmarking)
-* ### Publish JavaScript packages on NPM
-* ### Node : Command Line Script
+* **Node : Publish JavaScript packages on NPM**
+* **Node : Command Line Script**
 
 ***
 <br />
