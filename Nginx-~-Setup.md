@@ -1,5 +1,5 @@
-## Local machine
-#### Installing Nginx on Mac
+## Mac machine
+#### Install & Start
 ```bash
 # Install Nginx. It will install on the location /usr/local/cellar
 $ brew install nginx
@@ -40,40 +40,50 @@ $ sudo nginx -s reload
 
 
 
-## Remote machine (Server)
+## Ubunto machine (Remote machine - Server)
 #### Install & Start
 ```bash
 # Install nginx
 $ sudo apt update
 $ sudo apt install nginx
 
+# Confirm the installation
+$ sudo nginx -t
+
 # Start nginx
 $ sudo service nginx start
 ```
 
 #### Nginx configuration
-```bash
-# Show nginx configuration
-$ sudo less /etc/nginx/sites-available/default
+* Show and edit nginx configuration
+    ```bash
+    $ sudo less /etc/nginx/sites-available/default
+    $ sudo vi /etc/nginx/sites-available/default
+    ```
 
-# Edit nginx config
-$ sudo vi /etc/nginx/sites-available/default
+* Edit nginx config
+    ```bash
+    # Base directory for requests
+    root /var/www/html
 
-# Base directory for requests
-root /var/www/html
+    # Routing as reverse proxy
+    # Modify the headers
+    location / {
+        proxy_pass http://127.0.0.1:3000/;
+    }
+    ```
 
-# Routing as reverse proxy
-# Modify the headers
-location / {
-	proxy_pass http://127.0.0.1:3000/;
-}
+* Test the configuration file
+    ```bash
+    $ sudo nginx -t
+    ```
 
-# Test the configuration file
-$ sudo nginx -t
+* Restart
+    ```bash
+    $ sudo service nginx reload
+    ```
 
-# Restart
-$ sudo service nginx reload
-```
+<br />
 
 
 
