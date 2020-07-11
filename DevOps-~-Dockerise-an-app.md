@@ -5,7 +5,7 @@ Writing a **Dockerfile** is the first step to containerizing an application. You
 
 ```bash
 # Use the official image as a parent/base image
-FROM node:alpine as builder
+FROM node:alpine
 
 # Set the working directory
 WORKDIR /usr/src/app
