@@ -359,8 +359,8 @@ Welcome to the Documentation wiki!
         * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Introduction)
         * [Nginx vs. Apache](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Introduction#nginx-vs-apache)
     * Setup
-        * [Local machine](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Setup#local-machine)
-        * [Remote machine (Server)](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Setup#remote-machine-server)
+        * [Local machine](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Setup)
+        * [Remote machine (Server)](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Setup#ubunto-machine-remote-machine---server)
         * [Controlling Nginx](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Controlling)
     * Configuration
         * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/Nginx-~-Configuration)
