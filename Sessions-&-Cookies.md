@@ -11,9 +11,9 @@ Cookies are simple, small data stored on the client (browser) which belongs to a
 
 Cookies and URL parameters are both suitable ways to exchange data between the client and the server. But they are both readable and can be manipulate on the client side.
 
-Cookies are sent to client with a server request and stored on the client side, and then the cookie is sent with all subsequent requests made to the same server inside a `Cookie` HTTP header.
+Cookies are sent to client with a server request and stored on the client side, and then the cookie is sent with all subsequent requests made to the same server inside a **Cookie** HTTP header.
 
-The `Set-Cookie` HTTP response header is used to send cookies from the server to the user agent which is used by _Express.js_ under the hood.
+The **Set-Cookie** HTTP response header is used to send cookies from the server to the user agent which is used by _Express.js_ under the hood.
 
 Cookies can be configured to expire when the browser is closed ("Session Cookie") or when a certain age/expiry-date is reached.
 
@@ -37,9 +37,9 @@ app.use(cookieParser());
 
 
 ### Setting & configuring a Cookie
-The `res.clearCookie` and `res.cookie` methods are from Express.js. They are not parsing behaviors, which is why they are not in **cookie-parser** module.
+The **res.clearCookie** and **res.cookie** methods are from Express.js. They are not parsing behaviours, which is why they are not in **cookie-parser** module.
 
-When you set a cookie with the `HttpOnly` flag, it informs the browser that this special cookie should only be accessed by the server. Any try to access the cookie from client side script is strictly forbidden.
+When you set a cookie with the **HttpOnly** flag, it informs the browser that this special cookie should only be accessed by the server. Any try to access the cookie from client side script is strictly forbidden.
 
 ```javascript
 app.get('/', (req,res) => {
@@ -84,7 +84,7 @@ You store session-id on the client (user's browser). This session-id is passed t
 
 We can use [express-session](https://www.npmjs.com/package/express-session) middleware, this handles all things for us, i.e., creating the session, setting the session cookie and creating the session object in req object.
 
-You can use different storages for saving your sessions on the server. The default server-side session storage, `MemoryStore`, is purposely not designed for a production environment. We can use [connect-mongodb-session](https://www.npmjs.com/package/connect-mongodb-session) module to store sessions in MongoDB.
+You can use different storages for saving your sessions on the server. The default server-side session storage, **MemoryStore**, is purposely not designed for a production environment. We can use [connect-mongodb-session](https://www.npmjs.com/package/connect-mongodb-session) module to store sessions in MongoDB.
 
 
 ### Install
@@ -124,7 +124,7 @@ app.use(session({
 
 
 ### Setting & configuring a Session
-To store or access session data, simply use the request property `req.session`, which is (generally) serialized as JSON by the store, so nested objects are typically fine.
+To store or access session data, simply use the request property **req.session**, which is (generally) serialized as JSON by the store, so nested objects are typically fine.
 
 ```javascript
 app.get('/', function(req, res, next) {
