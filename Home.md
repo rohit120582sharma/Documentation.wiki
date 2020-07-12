@@ -394,6 +394,10 @@ Welcome to the Documentation wiki!
         * Authentication & Authorization
             * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/Authentication-&-Authorization)
             * [JWT](https://github.com/rohit120582sharma/Documentation/wiki/Express-~-JWT)
+            * OAuth
+                * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/OAuth-~-Introduction)
+                * [Passport](https://github.com/rohit120582sharma/Documentation/wiki/Auth-~-Passport)
+                * [Passport - Google OAuth](https://github.com/rohit120582sharma/Documentation/wiki/Auth-~-Passport---Google-OAuth)
         * [Sessions & Cookies](https://github.com/rohit120582sharma/Documentation/wiki/Sessions-&-Cookies)
     * Scaling for performance optimization
         * [Clustering](https://github.com/rohit120582sharma/Documentation/wiki/Node-~-Clustering)
