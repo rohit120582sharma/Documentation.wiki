@@ -1,10 +1,10 @@
-If your Docker application includes more than one container (for example, a webserver and database running in separate containers), building, running, and connecting the containers from separate Dockerfiles is cumbersome and time-consuming. Docker Compose solves this problem by allowing you to use a YAML file to define multi-container apps. You can configure as many containers as you want, how they should be built and connected, and where data should be stored. When the YAML file is complete, you can run a single command to build, run, and configure all of the containers.
+If your Docker application includes more than one container (for example, a webserver and database running in separate containers). So building, running, and connecting the containers from separate Dockerfiles is cumbersome and time-consuming. **Docker Compose** solves this problem by allowing you to use a YAML file to define multi-container apps. You can configure as many containers as you want, how they should be built and connected, and where data should be stored. When the YAML file is complete, you can run a single command to build, run, and configure all of the containers.
 
 **Docker Compose** is used to start up multiple Docker containers at the same time and automatically connect them together with some form of networking.
 
-Doctor compose **command-line** and docker compose the **.yml** file is the combination which is used to start the multiple containers as a single service.
+Each entry represents a container we want to create and can optionally build an image, can define the networking requirements (ports), can set volumes for persistent data-storage.
 
-It is a separate CLI tool that gets installed along with Docker and it automates some of the long-winded arguments we were passing to `docker run` command.
+Doctor compose **command-line** and docker compose the **.yml** file is the combination which is used to start the multiple containers as a single service. It is a separate CLI tool that gets installed along with Docker and it automates some of the long-winded arguments we were passing to `docker run` command.
 
 
 #### Docker Compose is a three step process:
