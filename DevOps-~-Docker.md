@@ -48,19 +48,19 @@ The Docker client and daemon can run on the same system, or you can connect a Do
 ## Docker Host
 In Docker host, we have Docker daemon and Docker objects such as containers and images.
 
-* ### Docker objects
-    * #### Docker Image
-        * A Docker image is a type of recipe/template that can be used for creating Docker containers. It includes steps for creating & running the necessary software.
-        * An **image** is created with a single file containing all required configuration. It includes everything needed to run an application - the application code (kind of a snapshot of the file system) or binary, runtimes, dependencies, any other filesystem objects required, and a very specific start up command as well.
-        * Often, an image is based on another image, with some additional customization.
-        * When you run **docker pull <image-name>** cli command it reaches out to **"docker-hub"** and it downloads a single file called an **image** onto your local machine. This is a single file that gets stored on your hard drive as **"Image Cache"** and at some point in time you can use this image to create a **container**.
+* ### Docker Image
+    * A Docker image is a ready-to-run software package, containing everything needed to run an application: the code and any runtime it requires, application and system libraries, default values for any essential settings, and a very specific start up command as well.
+    * An **image** is created with a single file containing all required configuration. It is a type of recipe/template that can be used for creating Docker containers.
+    * Often, an image is based on another image, with some additional customization.
+    * When you run **docker pull <image-name>** cli command it reaches out to **"docker-hub"** and it downloads a single file called an **image** onto your local machine. This is a single file that gets stored on your hard drive as **"Image Cache"** and at some point in time you can use this image to create a **container**.
 
-    * #### Docker Container
-        * A type of virtual machine created from the instructions found within the Docker image.
-        * It is a running instance of a Docker image that consists of the entire package required to run an application. You can create, start, stop, move, or delete a container using the Docker API or CLI.
-        * It is an isolated running process along with a subset of physical resources on your computer that are allocated to that process specifically. Basically, a container is an isolated place where an application can run without affecting the rest of the system and without the system affecting the application.
-        * When you are running docker on your machine every single container is run inside of a virtual machine running Linux. So these processes are really being executed inside of a Linux world.
-        * Containers include the application and all of its dependencies - but share the kernal with other containers, running as isolated processes in user space on the host operating system. Docker containers are not tied to any specific infrastructure: they run on any computer, on any infrastructure, and in any cloud.
+* ### Docker Container
+    * A type of virtual machine created from the instructions found within the Docker image.
+    * It is a running instance of a **Docker image** that consists of the entire package required to run an application. You can create, start, stop, move, or delete a container using the Docker API or CLI.
+    * It is an isolated running process along with a subset of physical resources on your computer that are allocated to that process specifically. Basically, a container is an isolated place where an application can run without affecting the rest of the system and without the system affecting the application.
+    * When you are running docker on your machine every single container is run inside of a virtual machine running Linux. So these processes are really being executed inside of a Linux world.
+    * Docker containers are not tied to any specific infrastructure: they run on any computer, on any infrastructure, and in any cloud.
+    * By design, a container is immutable: you cannot change the code of a container that is already running. If you have a containerized application and want to make changes, you need to build a new image that includes the change, then recreate the container to start from the updated image.
 
 
 * ### Docker daemon (Docker server)
