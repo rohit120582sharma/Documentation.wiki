@@ -37,17 +37,21 @@ CMD ["npm", "start"]
 ## Build image from Dockerfile
 Now that you have some source code and a Dockerfile, it’s time to build the Docker image.
 
-By running the following command, it passes the file to following pipeline:
+<br />
+<div align="center">
+<img alt="Dockerfile Pipeline" src="https://raw.githubusercontent.com/rohit120582sharma/Documentation/master/images/dockerfile_pipeline.png" />
+</div>
+<br />
+
+By running the following command, it passes the file to above pipeline:
+
 ```bash
-Dockerfile ––> Docker Client ––> Docker Server ––> Useable Image
+$ docker build -t <username/image-name> -f Dockerfile .
 ```
 
 Here the **`--tag`** or **`-t`** parameter is for tagging an image-name and **`.`** parameter is for build context.
 
 Finally, Docker-Server build a useable image that can be used to start up a container.
-```bash
-$ docker build -t <username/image-name> -f Dockerfile .
-```
 
 <br />
 
