@@ -178,7 +178,10 @@ Welcome to the Documentation wiki!
     * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component)
     * [Basic API](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-API)
     * [Advance API](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Advance-API)
-    * [Patterns](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Patterns)
+    * Patterns
+        * [High Order Component](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Patterns-~-HOC-(High-Order-Component))
+        * [Render Props](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Patterns-~-Render-Props)
+        * [Context API](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Patterns-~-React-Context)
     * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks)
 * Networking
     * [Axios](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
