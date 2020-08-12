@@ -1,4 +1,4 @@
-A **HOC** is just a pattern of components architecture in React and used to share common functionality between components without repeating code. When we want an abstraction that allows us to define this logic in a single place and share it across many components, this is where **HOC** excel.
+When we want an abstraction that allows us to define a logic in a single place and share it across many components, this is where **HOC** comes into the picture. A **HOC** is just a pattern of components architecture in React and used to share common functionality between components without repeating code.
 
 It is a function which takes a component as an argument and returns a new component. The component, it returns can render the original component that was passed in. It transforms a component into another component and adds additional data or functionality.
 
