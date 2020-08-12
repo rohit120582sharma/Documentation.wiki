@@ -182,7 +182,15 @@ Welcome to the Documentation wiki!
         * [High Order Component](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Patterns-~-HOC-(High-Order-Component))
         * [Render Props](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Patterns-~-Render-Props)
         * [Context API](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Component-Patterns-~-React-Context)
-    * [Hooks](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks)
+    * Hooks
+        * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks-~-Overview)
+        * [useState](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks-~-useState)
+        * [useEffect](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks-~-useEffect)
+        * [Custom Hooks](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks-~-Custom-Hooks)
+        * [Managing (Complex) State](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks-~-Managing-(Complex)-State)
+        * [useRef](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks-~-useRef)
+        * [React Context](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks-~-React-Context)
+        * [Performance](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Hooks-~-Performance)
 * Networking
     * [Axios](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
     * [Fetch](https://www.npmjs.com/package/whatwg-fetch)
