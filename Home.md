@@ -194,7 +194,7 @@ Welcome to the Documentation wiki!
 * Networking
     * [Axios](https://github.com/rohit120582sharma/Documentation/wiki/React~Axios)
     * [Fetch](https://www.npmjs.com/package/whatwg-fetch)
-* Redux - State Management
+* State Management - Redux
     * [Overview](https://github.com/rohit120582sharma/Documentation/wiki/Redux)
     * Store
         * [Create Store](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Create-Store)
@@ -206,10 +206,22 @@ Welcome to the Documentation wiki!
         * [Thunk](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Thunk)
         * [Saga](https://github.com/rohit120582sharma/Documentation/wiki/Redux-~-Saga)
     * [React-Redux-Form](https://github.com/rohit120582sharma/Documentation/wiki/React~Redux-Form)
-* Routing
-    * [React Router](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router)
-    * [Router Features](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Features)
-    * [Router APIs](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-API)
+* Routing - React Router
+    * [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Introduction)
+    * [Primary Components](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Primary-Components)
+    * [URL Parameters](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-URL-Parameters)
+    * [Nested Routes](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Nested-Routes)
+    * [Query Strings](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Query-Strings)
+    * [Passing Props](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Passing-Props)
+    * [Passing Props to Link](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Passing-Props-to-Link)
+    * [Programmatically navigate](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Programmatically-Navigate)
+    * [404 Pages](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-404-Pages)
+    * [Customizing Link](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Customizing-Link)
+    * [Animated Transitions](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Animated-Transitions)
+    * [Code Splitting](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Code-Splitting)
+    * [Protected Routes](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Protected-Routes)
+    * [Preventing Transitions](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Preventing-Transitions)
+    * [Events](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-~-Events)
     * [Redux Integration](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Router-Redux-Integration)
 * Performance
     * [Avoid Reconciliation](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Avoid-Reconciliation)
