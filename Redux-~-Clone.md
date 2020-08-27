@@ -271,9 +271,10 @@ class Todos extends React.Component {
         );
     }
 }
-const ConnectedTodos = connect((state) => ({
+const mapStateToProps = (state) => ({
     todos: state.todos
-}))(Todos);
+});
+const ConnectedTodos = connect(mapStateToProps)(Todos);
 
 
 /**
