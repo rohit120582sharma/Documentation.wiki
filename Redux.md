@@ -1,6 +1,6 @@
 An app is composed primarily of **UI** and **State**.
 
-The root cause for any bug you’ve ever written, odds are that bug was caused because of state mismanagement. By increasing the predictability of your state, you decrease the amount of bugs in your application and improve the overall user-experience of the app.
+The root cause for any bug you’ve ever written, odds are that bug was caused because of **state mismanagement**. By increasing the predictability of your state, you decrease the amount of bugs in your application and improve the overall user-experience of the app.
 
 <br />
 
