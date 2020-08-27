@@ -15,11 +15,7 @@ The different parts of the app need to be wired up together. This happens in set
 
 
 ### Reducers
-* A reducer function is a **Pure** function and responsible to return a state of the application.
-* Characteristics of a Pure Function:
-    * They always return the same result if the same arguments are passed in
-    * They depend only on the arguments passed into them
-    * Never produce any side effects
+* A [reducer](https://github.com/rohit120582sharma/Documentation/wiki/Redux#changes-are-made-with-reducers) function is responsible to return a state of the application.
 * When an action is dispatched, the reducer function will be invoked with the current state of the application and the action that causes the state to update. A Reducer function actually changes the state appropriate to that action – or returns the existing state if the action is not applicable to that reducer.
 
 #### Combine Reducers
