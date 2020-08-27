@@ -1,4 +1,4 @@
-## Library
+# Library
 
 ### Redux Library
 
@@ -122,7 +122,7 @@ function connect(mapStateToProps) {
 
 
 
-## Application
+# Application
 
 ### Redux code
 ```javascript
