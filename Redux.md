@@ -1,9 +1,15 @@
-Redux is a great pattern for centralizing state management with immutable data structures. This concept is called **Single Source of Truth**.
+An app is composed primarily of **UI** and **State**.
 
-Redux is all about simplyfying how we store and update application state. It also ensures a one-directional flow, by making the state read-only.
+The root cause for any bug you’ve ever written, odds are that bug was caused because of state mismanagement. By increasing the predictability of your state, you decrease the amount of bugs in your application and improve the overall user-experience of the app.
+
+<br />
 
 
-#### Install
+### Redux
+Redux is a great pattern for centralizing state management with immutable data structures. This concept is called **Single Source of Truth**. Redux is all about simplifying how we store and update application state. It also ensures a one-directional flow, by making the state read-only.
+
+The Store consists of our state tree and the three ways in which we’ll interact with it - getting it, updating it, and listening to its changes.
+
 We need to install **redux** package to build the store and **react-redux** package that will help us to tie together **react** and **redux**.
 
 ```bash
