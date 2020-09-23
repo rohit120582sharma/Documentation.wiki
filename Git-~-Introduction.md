@@ -1,6 +1,6 @@
 **Git** is an open source, distributed version control system that allow you to store your code or program on cloud. It also offers features that makes it easy for multiple people to work on same code base.
 
-Each Git repository is tied to a specific directory - the directory where you ran **git init**. Only files from that directory (and sub-directories inside that directory) will be contained in that repository, and you can have different repositories in different directories.
+Each Git repository is tied to a specific directory - the directory where you ran **`git init`**. Only files from that directory (and sub-directories inside that directory) will be contained in that repository, and you can have different repositories in different directories.
 
 #### References
 * [Git & Github - Youtube Series](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
