@@ -74,10 +74,11 @@ Welcome to the Documentation wiki!
 
 ### Workflow tools
 #### Git
-* [Introduction](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Introduction)
-* [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
-* [Setting up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Setting-up-a-repository)
-* [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
+* Introduction
+    * [Intro](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Introduction)
+    * [Configuration](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Configuration)
+    * [Set up a repository](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Set-up-a-repository)
+    * [Saving changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Saving-changes)
 * Undoing changes
     * [Check history](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Log)
     * [Undo local changes](https://github.com/rohit120582sharma/Documentation/wiki/Git-~-Checkout)
