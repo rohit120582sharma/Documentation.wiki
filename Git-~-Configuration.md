@@ -14,6 +14,7 @@ Git stores configuration options in three separate files:
 Define the author name and email to be used for all commits for every repository. Make sure it’s the same email you used when you signed up for GitHub or any other cloud storage for your codebase.
 
 ```bash
+$ git config --global --list
 $ git config --global user.name <name>
 $ git config --global user.email <email>
 ```
