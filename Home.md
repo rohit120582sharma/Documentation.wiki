@@ -237,6 +237,7 @@ Welcome to the Documentation wiki!
     * [Mocking Functions](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-Functions)
     * [Mocking API Calls](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Mocking-API)
     * [Component Testing](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Component)
+    * [Cypress](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Testing-~-Cypress)
 * Debugging
     * [React Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#react-dev-tool)
     * [Redux Dev Tool](https://github.com/rohit120582sharma/Documentation/wiki/React~Workflow-Tools#redux-dev-tool)
