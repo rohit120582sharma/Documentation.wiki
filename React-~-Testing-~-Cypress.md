@@ -37,7 +37,10 @@ module.exports = (on, config) => {
 }
 ```
 
-## 2. Intercept
+## 2. Visual testing
+With Cypress we can have a comparison of screenshots as output from the tests. Typically it takes an image snapshot of the entire application under test or a specific element, and then compare the image to a previously approved baseline image. If the images are the same (within a set pixel tolerance), it is determined that the web application looks the same to the user. If there are differences, then there has been some change to the DOM layout, fonts, colours or other visual properties that needs to be investigated.
+
+## 3. Network intercept
 With Cypress we can intercept network requests and stubbing the server response to test following things:
 * Application making a request to the correct URL
 * Application correctly processing the response
