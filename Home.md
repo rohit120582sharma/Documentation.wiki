@@ -162,7 +162,7 @@ Welcome to the Documentation wiki!
 
 <h1 align="center">Frontend</h1>
 
-### React
+### React - v1
 * Introduction
     * [Architecture](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Architecture)
     * [React Internals](https://github.com/rohit120582sharma/Documentation/wiki/React-~-Internals)
